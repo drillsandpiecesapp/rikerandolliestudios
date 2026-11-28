@@ -39,6 +39,26 @@
   ],
   "skins": [
     {
+      "item": "Armored Double Door",
+      "short": "door.double.hinged.toptier",
+      "name": "RO Armored Double Door",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3847609353",
+      "img": "https://images.steamusercontent.com/ugc/12862507877457775540/6A58F430255DF805E40693E2045B17678F0C8447/"
+    },
+    {
+      "item": "Garage Door",
+      "short": "wall.frame.garagedoor",
+      "name": "RO Wasteland Garaage",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3847603728",
+      "img": "https://images.steamusercontent.com/ugc/12067831439754041493/7108A4A46C095D8183270FD5A1728D9C0F83D81F/"
+    },
+    {
       "item": "Hoodie",
       "short": "hoodie",
       "name": "Rusty & Chill | Night Market Hoodie",
@@ -87,6 +107,26 @@
       "code": "Free",
       "id": "3829911366",
       "img": "https://images.steamusercontent.com/ugc/12682643457918069740/6EF1A78A4FD7B05CB44BE9C0290C4779F5D2F96B/"
+    },
+    {
+      "item": "Sheet Metal Door",
+      "short": "door.hinged.metal",
+      "name": "RO Sheet Metal Door",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3847608125",
+      "img": "https://images.steamusercontent.com/ugc/12676521174430066997/2B7E1AF73E03F753825A6C71E572BABCF8E9C148/"
+    },
+    {
+      "item": "Sheet Metal Double Door",
+      "short": "door.double.hinged.metal",
+      "name": "RO Sheet Metal Double",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3847611346",
+      "img": "https://images.steamusercontent.com/ugc/16632893333429338289/7FDFA010C779E024035605E8530F049776A32404/"
     },
     {
       "item": "Small Backpack",
