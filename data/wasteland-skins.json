@@ -619,6 +619,16 @@
       "img": "https://images.steamusercontent.com/ugc/2443855692529664159/B92911A69D2B4E7EF7D102E0C9B46A6090CC4CDB/"
     },
     {
+      "item": "Metal Chest Plate",
+      "short": "metal.plate.torso",
+      "name": "RO J1 Chest Plate",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3847555374",
+      "img": "https://images.steamusercontent.com/ugc/15184282470590425522/1068F34BB6932B0980C0019DEB16131D77C33E09/"
+    },
+    {
       "item": "Pants",
       "short": "pants",
       "name": "Fishing Pants (updated)",
