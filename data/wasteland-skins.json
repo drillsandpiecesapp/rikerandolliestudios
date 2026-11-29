@@ -749,6 +749,26 @@
       "img": "https://images.steamusercontent.com/ugc/15030167196112354839/15D0E073ECA0A451635AAF5BD5FAA88A067BE594/"
     },
     {
+      "item": "Table",
+      "short": "table",
+      "name": "Command Center v2 (Table)",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "2396768685",
+      "img": "https://images.steamusercontent.com/ugc/1753559636670720090/1D90939BC0A98155A026F30FE1894E89DDA7CB5D/"
+    },
+    {
+      "item": "Table",
+      "short": "table",
+      "name": "Wrought Iron | Table (Transparent)",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3714300673",
+      "img": "https://images.steamusercontent.com/ugc/9900783662880603047/C28672A836D6A1D712CD4F154D177EA2936B66AF/"
+    },
+    {
       "item": "Tactical Gloves",
       "short": "tactical.gloves",
       "name": "Quantum Strike (GLOW)",
