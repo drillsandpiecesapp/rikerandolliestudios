@@ -629,6 +629,16 @@
       "img": "https://images.steamusercontent.com/ugc/18196337381755872734/DB091F14B43124036C62108E9C2AA33FD1072A8A/"
     },
     {
+      "item": "Hoodie",
+      "short": "hoodie",
+      "name": "RO Mod Hoodie",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3847544579",
+      "img": "https://images.steamusercontent.com/ugc/13299585215648554025/9639C8A82593AC294AC8CEBA13D9C5C420F3CEB5/"
+    },
+    {
       "item": "M249",
       "short": "lmg.m249",
       "name": "Quantum Strike (GLOW)",
@@ -659,6 +669,16 @@
       "img": "https://images.steamusercontent.com/ugc/15184282470590425522/1068F34BB6932B0980C0019DEB16131D77C33E09/"
     },
     {
+      "item": "Metal Chest Plate",
+      "short": "metal.plate.torso",
+      "name": "RO Mod Metal Chest",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3847548963",
+      "img": "https://images.steamusercontent.com/ugc/16453520168246017348/B44D14A4540B98898B8F3125D7D8F75FA66A3A98/"
+    },
+    {
       "item": "Metal Facemask",
       "short": "metal.facemask",
       "name": "Quantum Strike (GLOW)",
@@ -667,6 +687,16 @@
       "code": "A",
       "id": "3847517569",
       "img": "https://images.steamusercontent.com/ugc/10196503915290771840/6C3E405B19BBEC51DCD9505C0AC9780D7563696F/"
+    },
+    {
+      "item": "Metal Facemask",
+      "short": "metal.facemask",
+      "name": "RO Mod Face Mask",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3847538087",
+      "img": "https://images.steamusercontent.com/ugc/18100584669809618499/7F76890061DF2C483C06BE4F05CE283F7E46B8DD/"
     },
     {
       "item": "Pants",
@@ -699,6 +729,16 @@
       "img": "https://images.steamusercontent.com/ugc/12093556567976987369/5F9082B02AFB9C5A29AEF9A188B31A3D96E2C870/"
     },
     {
+      "item": "Roadsign Pants",
+      "short": "roadsign.kilt",
+      "name": "RO Mods Kilt",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3847550974",
+      "img": "https://images.steamusercontent.com/ugc/15030167196112354839/15D0E073ECA0A451635AAF5BD5FAA88A067BE594/"
+    },
+    {
       "item": "Tactical Gloves",
       "short": "tactical.gloves",
       "name": "Quantum Strike (GLOW)",
@@ -707,6 +747,16 @@
       "code": "A",
       "id": "3847515095",
       "img": "https://images.steamusercontent.com/ugc/11706929610265499914/6156A22BEAB0FB740FF29C95F8DFF73BC4C6FA14/"
+    },
+    {
+      "item": "Tactical Gloves",
+      "short": "tactical.gloves",
+      "name": "RO Mod Gloves",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3847546461",
+      "img": "https://images.steamusercontent.com/ugc/15037436359058100803/D23A448466BFD4629AB33F3A9484D6A43450D705/"
     },
     {
       "item": "Tank Top",
@@ -727,6 +777,16 @@
       "code": "A",
       "id": "3847513240",
       "img": "https://images.steamusercontent.com/ugc/16993498364602547493/D483DA21E9C046D39713B5BE74C49D84B1CD0F10/"
+    },
+    {
+      "item": "Work Boots",
+      "short": "shoes.boots",
+      "name": "RO Mod Boots",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3847550068",
+      "img": "https://images.steamusercontent.com/ugc/13992676247895248978/C319FB8026AE1F17EE3F4E7487895AADA692157D/"
     }
   ]
 }
