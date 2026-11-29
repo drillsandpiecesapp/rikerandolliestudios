@@ -539,6 +539,56 @@
       "img": "https://images.steamusercontent.com/ugc/13432072691193159683/93F85C9C1BFC54078437C656B14993AD271B285A/"
     },
     {
+      "item": "Bearskin Rug",
+      "short": "rug.bear",
+      "name": "Bee Hug",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3831261014",
+      "img": "https://images.steamusercontent.com/ugc/16326719060189903130/63AC5DF7608A011DE02314BD0BAC9148C552B68F/"
+    },
+    {
+      "item": "Bearskin Rug",
+      "short": "rug.bear",
+      "name": "Diamant",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848318419",
+      "img": "https://images.steamusercontent.com/ugc/18260752706900004411/CD19F80C99DD14223394B39328A1BC413340444E/"
+    },
+    {
+      "item": "Bearskin Rug",
+      "short": "rug.bear",
+      "name": "Panda Bearskin Rug",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "871291370",
+      "img": "https://images.steamusercontent.com/ugc/159153656587710596/079E1E5AE98090D955106FDD9094F0D9B571A985/"
+    },
+    {
+      "item": "Bearskin Rug",
+      "short": "rug.bear",
+      "name": "Polar Bear Rug (v2)",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3299160566",
+      "img": "https://images.steamusercontent.com/ugc/2519285279351712369/1937E950EA00DD2C7ECD64E5D7F6515C8581B94B/"
+    },
+    {
+      "item": "Bearskin Rug",
+      "short": "rug.bear",
+      "name": "Teddy Bearskin Rug",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "897250295",
+      "img": "https://images.steamusercontent.com/ugc/81469728925760208/0D8F8445F7FF80FD15040D53C9967B5182948C26/"
+    },
+    {
       "item": "Boonie Hat",
       "short": "hat.boonie",
       "name": "Fishing Hat (updated)",
