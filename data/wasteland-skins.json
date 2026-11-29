@@ -699,6 +699,56 @@
       "img": "https://images.steamusercontent.com/ugc/13299585215648554025/9639C8A82593AC294AC8CEBA13D9C5C420F3CEB5/"
     },
     {
+      "item": "Locker",
+      "short": "locker",
+      "name": "CD_HR_Books",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "2828780137",
+      "img": "https://images.steamusercontent.com/ugc/1869572584869172196/7F683023C72987774D745D8F49C6F2A19551F846/"
+    },
+    {
+      "item": "Locker",
+      "short": "locker",
+      "name": "Elven Locker | GLOW",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "2866826485",
+      "img": "https://images.steamusercontent.com/ugc/1818914885991089742/9C174CB9EC85856A6A0CC58BADBE752F279E8F7D/"
+    },
+    {
+      "item": "Locker",
+      "short": "locker",
+      "name": "Modern Bookshelf",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3226057413",
+      "img": "https://images.steamusercontent.com/ugc/2466359105164835093/5E796E18F191FF2E3DC38DE67E16AD25B80E46AA/"
+    },
+    {
+      "item": "Locker",
+      "short": "locker",
+      "name": "RUST Wardrobe | GLOW",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3240030585",
+      "img": "https://images.steamusercontent.com/ugc/2462982673295046383/128A571E4673BE7ACED2B8430FB64B5FF2E45341/"
+    },
+    {
+      "item": "Locker",
+      "short": "locker",
+      "name": "Sauna Changing Locker",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3840340102",
+      "img": "https://images.steamusercontent.com/ugc/17665377564344525488/2B1240F0CFDBC0DC4BC74D98C09EAE8EDD674307/"
+    },
+    {
       "item": "M249",
       "short": "lmg.m249",
       "name": "Quantum Strike (GLOW)",
