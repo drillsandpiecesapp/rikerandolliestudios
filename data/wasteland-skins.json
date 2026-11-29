@@ -761,6 +761,16 @@
     {
       "item": "Rug",
       "short": "rug",
+      "name": "Purple Persian Rug",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3838501614",
+      "img": "https://images.steamusercontent.com/ugc/15797562835874067260/328CF6B951131A2A572E75EB105D7B329E68CED8/"
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
       "name": "Wrought Iron | Rug (Transparent)",
       "set": "admin",
       "setName": "Admin",
