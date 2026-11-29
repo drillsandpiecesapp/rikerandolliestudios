@@ -619,6 +619,36 @@
       "img": "https://images.steamusercontent.com/ugc/2443855692529664159/B92911A69D2B4E7EF7D102E0C9B46A6090CC4CDB/"
     },
     {
+      "item": "Hoodie",
+      "short": "hoodie",
+      "name": "Quantum Strike (GLOW)",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3847507344",
+      "img": "https://images.steamusercontent.com/ugc/18196337381755872734/DB091F14B43124036C62108E9C2AA33FD1072A8A/"
+    },
+    {
+      "item": "M249",
+      "short": "lmg.m249",
+      "name": "Quantum Strike (GLOW)",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848012004",
+      "img": "https://images.steamusercontent.com/ugc/14684831109660472821/3BE4C03FB1F89A5D7FA2ACB9B0BB7F0819ABA6CC/"
+    },
+    {
+      "item": "Metal Chest Plate",
+      "short": "metal.plate.torso",
+      "name": "Quantum Strike (GLOW)",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3847526026",
+      "img": "https://images.steamusercontent.com/ugc/9408713297661535890/EE114991C6A64E07CB29835ADDE40CC12D874757/"
+    },
+    {
       "item": "Metal Chest Plate",
       "short": "metal.plate.torso",
       "name": "RO J1 Chest Plate",
@@ -627,6 +657,16 @@
       "code": "A",
       "id": "3847555374",
       "img": "https://images.steamusercontent.com/ugc/15184282470590425522/1068F34BB6932B0980C0019DEB16131D77C33E09/"
+    },
+    {
+      "item": "Metal Facemask",
+      "short": "metal.facemask",
+      "name": "Quantum Strike (GLOW)",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3847517569",
+      "img": "https://images.steamusercontent.com/ugc/10196503915290771840/6C3E405B19BBEC51DCD9505C0AC9780D7563696F/"
     },
     {
       "item": "Pants",
@@ -639,6 +679,36 @@
       "img": "https://images.steamusercontent.com/ugc/1711915999684565209/41DC027067A29D407887740EB6563B1871BD7F4D/"
     },
     {
+      "item": "Pants",
+      "short": "pants",
+      "name": "Quantum Strike (GLOW)",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3847509425",
+      "img": "https://images.steamusercontent.com/ugc/14003725145292487956/371B2DC05928CCDBC64AC314A591EC5DB3D2A7E7/"
+    },
+    {
+      "item": "Roadsign Pants",
+      "short": "roadsign.kilt",
+      "name": "Quantum Strike (GLOW)",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3847520466",
+      "img": "https://images.steamusercontent.com/ugc/12093556567976987369/5F9082B02AFB9C5A29AEF9A188B31A3D96E2C870/"
+    },
+    {
+      "item": "Tactical Gloves",
+      "short": "tactical.gloves",
+      "name": "Quantum Strike (GLOW)",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3847515095",
+      "img": "https://images.steamusercontent.com/ugc/11706929610265499914/6156A22BEAB0FB740FF29C95F8DFF73BC4C6FA14/"
+    },
+    {
       "item": "Tank Top",
       "short": "shirt.tanktop",
       "name": "Fisherman's net",
@@ -647,6 +717,16 @@
       "code": "A",
       "id": "896808660",
       "img": "https://images.steamusercontent.com/ugc/155779454938086249/285695EFCA72B0BA3DACD92839A6E48EF04F141D/"
+    },
+    {
+      "item": "Work Boots",
+      "short": "shoes.boots",
+      "name": "Quantum Strike (GLOW)",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3847513240",
+      "img": "https://images.steamusercontent.com/ugc/16993498364602547493/D483DA21E9C046D39713B5BE74C49D84B1CD0F10/"
     }
   ]
 }
