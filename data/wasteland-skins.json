@@ -549,6 +549,16 @@
       "img": "https://images.steamusercontent.com/ugc/1711915999684547319/164511BAC53DFE4184B67214D7480AAE62B0BB7D/"
     },
     {
+      "item": "Chair",
+      "short": "chair",
+      "name": "Wrought Iron | Chair (Transparent)",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3714303888",
+      "img": "https://images.steamusercontent.com/ugc/17387974618223883720/09F6811F19E44D24562CA7D069F1B63FEF25A0F5/"
+    },
+    {
       "item": "Deployable, Wooden Door",
       "short": "door.hinged.wood",
       "name": "Swamp Door",
@@ -749,6 +759,16 @@
       "img": "https://images.steamusercontent.com/ugc/15030167196112354839/15D0E073ECA0A451635AAF5BD5FAA88A067BE594/"
     },
     {
+      "item": "Rug",
+      "short": "rug",
+      "name": "Wrought Iron | Rug (Transparent)",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3710853247",
+      "img": "https://images.steamusercontent.com/ugc/16634176748614153488/BFB0CEEE5761BD5F7302CE1022B51C2066610EF2/"
+    },
+    {
       "item": "Table",
       "short": "table",
       "name": "Command Center v2 (Table)",
@@ -757,6 +777,26 @@
       "code": "A",
       "id": "2396768685",
       "img": "https://images.steamusercontent.com/ugc/1753559636670720090/1D90939BC0A98155A026F30FE1894E89DDA7CB5D/"
+    },
+    {
+      "item": "Table",
+      "short": "table",
+      "name": "Fir Table | GLOW",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "2886541328",
+      "img": "https://images.steamusercontent.com/ugc/1905613451644916225/30A1715ADF51B9634D1D314A642AB22B5D8C3731/"
+    },
+    {
+      "item": "Table",
+      "short": "table",
+      "name": "Manufactured Table",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "2865322600",
+      "img": "https://images.steamusercontent.com/ugc/1784011403399068883/E9243CE80CB84770AE6738806C772D13C7BF9DCF/"
     },
     {
       "item": "Table",
@@ -797,6 +837,16 @@
       "code": "A",
       "id": "896808660",
       "img": "https://images.steamusercontent.com/ugc/155779454938086249/285695EFCA72B0BA3DACD92839A6E48EF04F141D/"
+    },
+    {
+      "item": "Wood Storage Box",
+      "short": "box.wooden",
+      "name": "Wrought Iron | Box (Transparent)",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3701233111",
+      "img": "https://images.steamusercontent.com/ugc/15171332160088376264/FB7BEE1B755A08D0B8F927A28F566CD20475C85A/"
     },
     {
       "item": "Work Boots",
