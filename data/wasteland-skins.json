@@ -719,6 +719,16 @@
       "img": "https://images.steamusercontent.com/ugc/14003725145292487956/371B2DC05928CCDBC64AC314A591EC5DB3D2A7E7/"
     },
     {
+      "item": "Pants",
+      "short": "pants",
+      "name": "RO Mod Pants",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3847545332",
+      "img": "https://images.steamusercontent.com/ugc/13092690636627951259/445522470E490E8D521B67C163B89F752A1A9D89/"
+    },
+    {
       "item": "Roadsign Pants",
       "short": "roadsign.kilt",
       "name": "Quantum Strike (GLOW)",
