@@ -761,6 +761,16 @@
     {
       "item": "Rug",
       "short": "rug",
+      "name": "Cow Rug",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3809714851",
+      "img": "https://images.steamusercontent.com/ugc/14719138989790560645/B2922FD594D69BD09E3FEBB14A486BE5D054A42E/"
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
       "name": "Fleur",
       "set": "admin",
       "setName": "Admin",
