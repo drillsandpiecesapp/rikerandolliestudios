@@ -761,12 +761,42 @@
     {
       "item": "Rug",
       "short": "rug",
+      "name": "Fleur",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848098154",
+      "img": "https://images.steamusercontent.com/ugc/13148152615482103603/080CFE8C8ADF6A4DB4D6CCA65EB94C03F9FC1D10/"
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
       "name": "Purple Persian Rug",
       "set": "admin",
       "setName": "Admin",
       "code": "A",
       "id": "3838501614",
       "img": "https://images.steamusercontent.com/ugc/15797562835874067260/328CF6B951131A2A572E75EB105D7B329E68CED8/"
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
+      "name": "rug - TOY TOWN",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3836602969",
+      "img": "https://images.steamusercontent.com/ugc/14247931486039845728/3044E2730A6F6CEF6D70A9922B92E332845D28AC/"
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
+      "name": "Starscape Rug V3 | (Glow) (Transparency)",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3645449897",
+      "img": "https://images.steamusercontent.com/ugc/12376857385874368938/D4808B48F375B1BAD9C3A2B562B04FBA1D5E6789/"
     },
     {
       "item": "Rug",
