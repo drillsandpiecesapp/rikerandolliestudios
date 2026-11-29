@@ -801,6 +801,16 @@
     {
       "item": "Rug",
       "short": "rug",
+      "name": "Sheep Hide Rug",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3810505237",
+      "img": "https://images.steamusercontent.com/ugc/14287107839815406439/4734A08ABC85F6D94452D0F3C9FD3FEE5DF47E66/"
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
       "name": "Starscape Rug V3 | (Glow) (Transparency)",
       "set": "admin",
       "setName": "Admin",
