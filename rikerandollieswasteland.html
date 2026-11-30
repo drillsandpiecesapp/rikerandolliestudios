@@ -260,7 +260,7 @@ tr:last-child td{border-bottom:0}
 <p><code>/titles</code> lists them, <code>/title buy &lt;id&gt;</code> buys one (buying again adds time), <code>/title &lt;id&gt;</code> shows one you own, and <code>/title off</code> hides it. Titles also sit in the Shop's Titles category. Treats also buy Treat-priced shop items, some kits, and raid bases (Easy 3, Medium 6, Hard 12, Nightmare 25 Treats).</p>
 
 <h3 id="vip-tab">VIP tab</h3>
-<p><code>/vip</code> opens it. It shows your tier and end dates, a preview of your chat name, your <b>Wastelander progress bar</b> (30 hours of active play), the name colour picker (Hound and Pack Leader), VIP prices with the store link, and the full perks table. An ended VIP tier stays listed in grey for 14 days. See <a href="#perks">Perks by tier</a>.</p>
+<p><code>/vip</code> opens it. It shows your tier and end dates, a preview of your chat name, your <b>Wastelander progress bar</b> (30 hours of active play), the name and chat text colour picker (Hound and Pack Leader), VIP prices with the store link, and the full perks table. An ended VIP tier stays listed in grey for 14 days. See <a href="#perks">Perks by tier</a>.</p>
 
 <h3 id="stats">Stats and leaderboards</h3>
 <p><code>/stats</code> opens the Stats tab: your stats this wipe and lifetime on the left, a top-10 leaderboard on the right with a button per stat and a This wipe / Lifetime switch. Your row is highlighted and your rank shown. Other players' stats only show on leaderboards.</p>
@@ -435,6 +435,7 @@ tr:last-child td{border-bottom:0}
 <tr><td>Teleports a day</td><td>10</td><td>15</td><td>20</td><td>30</td><td>50</td></tr>
 <tr><td>Stacking chests (<code>/stack</code>)</td><td>–</td><td>2 high</td><td>2 high</td><td>3 high</td><td>4 high</td></tr>
 <tr><td>Chat code</td><td>–</td><td>W, bronze name</td><td>T, sky-blue name</td><td>H, pick a name colour</td><td>PL, two-colour gradient name</td></tr>
+<tr><td>Chat text colour (<code>/textcolor</code>)</td><td>–</td><td>–</td><td>–</td><td>Solid</td><td>Gradient or solid</td></tr>
 <tr><td>Wastelander kit</td><td>–</td><td>✓</td><td>–</td><td>–</td><td>–</td></tr>
 <tr><td>Refrigerator backpack (food in backpack doesn't spoil)</td><td>&ndash;</td><td>Yes</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td></tr>
 
@@ -458,7 +459,7 @@ tr:last-child td{border-bottom:0}
 <tr><td><span class="tier t-h">H</span> Hound</td><td>$14.99</td><td>$12.99</td></tr>
 <tr><td><span class="tier t-pl">PL</span> Pack Leader</td><td>$22.99</td><td>$19.99</td></tr>
 </tbody></table></div>
-<p>When a paid tier ends you get a chat notice, and extra backpack pages lock (nothing is deleted). Name colours: <code>/namecolor #hex</code> (Hound), <code>/namecolor #hex #hex2</code> (Pack Leader), <code>/namecolor reset</code>, or the swatches on the VIP tab.</p>
+<p>When a paid tier ends you get a chat notice, and extra backpack pages lock (nothing is deleted). Name colours: <code>/namecolor #hex</code> (Hound), <code>/namecolor #hex #hex2</code> (Pack Leader), <code>/namecolor reset</code>, or the swatches on the VIP tab. Chat text colours: <code>/textcolor #hex</code> (Hound and Pack Leader), <code>/textcolor #hex #hex2</code> for a gradient (Pack Leader), <code>/textcolor reset</code>, or the TEXT button on the VIP tab. They show in global chat, team chat and PMs.</p>
 </section>
 
 <!-- skins:start -->
@@ -704,7 +705,7 @@ tr:last-child td{border-bottom:0}
 <tr><td><code>/coins</code> (<code>/pawcoins</code>, <code>/wallet</code>)</td><td>Your PawCoin balance</td></tr>
 <tr><td><code>/vote</code>, <code>/treats</code></td><td>Collect your vote reward; your Treats and streak</td></tr>
 <tr><td><code>/titles</code>, <code>/title buy|&lt;id&gt;|off</code></td><td>Chat titles bought with Treats</td></tr>
-<tr><td><code>/vip</code>, <code>/namecolor</code> <span class="tier t-h">H</span> <span class="tier t-pl">PL</span></td><td>VIP tab; your name colour</td></tr>
+<tr><td><code>/vip</code>, <code>/namecolor</code>, <code>/textcolor</code> <span class="tier t-h">H</span> <span class="tier t-pl">PL</span></td><td>VIP tab; your name colour; your chat text colour</td></tr>
 <tr><td><code>/stats</code>, <code>/top &lt;stat&gt; [life]</code></td><td>Your stats; a leaderboard in chat</td></tr>
 <tr><td><code>/grit</code> (<code>/skills</code>), <code>/grit me|top|forecast|journey</code></td><td>Progress > Skills tab; chat summary, Journey leaderboard, forecast, start a Journey</td></tr>
 <tr><td><code>/trades</code>, <code>/road</code>, <code>/hof</code></td><td>Trades, Road Markers, Hall of Fame</td></tr>
