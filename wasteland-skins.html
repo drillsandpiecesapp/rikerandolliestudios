@@ -28,6 +28,16 @@ code{font-family:Consolas,"Cascadia Mono","SFMono-Regular",Menlo,monospace;font-
 select.ctl{max-width:100%}
 input.ctl{flex:1 1 200px}
 .count{color:var(--muted);font-size:.92rem;margin-left:auto}
+.wiki .topbar{position:sticky;top:0;z-index:60;background:var(--bg-grad);background-attachment:fixed;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+@media(max-width:760px){.wiki .topbar{position:relative}}
+.stick{position:sticky;top:var(--hb,70px);z-index:40;background:var(--bg-grad);background-attachment:fixed;padding:10px 0 0;margin-bottom:18px;border-bottom:2px solid var(--brand)}
+.stick .row{margin-bottom:10px}
+.tabbar{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;gap:4px}
+.tabbar::-webkit-scrollbar{display:none}
+.tabbar .chip{flex:none;font-weight:700;color:var(--btn-ink);background:var(--btn-bg);box-shadow:var(--btn-shadow);border:1.5px solid transparent;border-bottom:0;border-radius:14px 14px 0 0;padding:10px 18px;margin-bottom:-2px;opacity:.45}
+.tabbar .chip:hover{opacity:.75}
+.tabbar .chip[aria-pressed="true"]{opacity:1;padding-top:13px;box-shadow:var(--btn-shadow)}
+
 .tier{display:inline-block;padding:0 8px;border-radius:999px;font-weight:800;font-size:.8rem;color:#1A0A44;line-height:1.6}
 .t-free{background:#d9d2ea}.t-w{background:#CD7F32}.t-t{background:#5BC0EB}.t-h{background:#B57EDC}.t-pl{background:#FFD700}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px;margin:0 0 30px}
@@ -54,17 +64,17 @@ input.ctl{flex:1 1 200px}
 </div></header>
 
 <main class="wrap" id="content">
-<section class="panel" aria-label="Filters">
+<section class="panel" aria-label="About">
   <p>Type <code>/skin</code> in game, put an item in the box and pick a skin. All skins are free Steam Workshop skins. Everyone gets the Base set, each tier adds its own set, and Hound and Pack Leader also get the VIP sets below them. Click a skin to open it on the Workshop.</p>
-  <div class="filters">
-    <div class="chips" id="tiers" role="group" aria-label="Filter by tier"></div>
-    <div class="row">
-      <select id="item" class="ctl" aria-label="Item type"><option value="">All items</option></select>
-      <input id="q" class="ctl" type="search" placeholder="Search skin names" aria-label="Search skin names">
-      <span class="count" id="count" aria-live="polite"></span>
-    </div>
-  </div>
 </section>
+<div class="stick" aria-label="Filters">
+  <div class="row">
+    <input id="q" class="ctl" type="search" placeholder="Search skin names" aria-label="Search skin names">
+    <select id="item" class="ctl" aria-label="Item type"><option value="">All items</option></select>
+    <span class="count" id="count" aria-live="polite"></span>
+  </div>
+  <div class="chips tabbar" id="tiers" role="tablist" aria-label="Skin tier"></div>
+</div>
 
 <div class="grid" id="skins"></div>
 <p class="empty" id="none" hidden>No skins match these filters.</p>
@@ -476,10 +486,11 @@ input.ctl{flex:1 1 200px}
     .then(function(d){ start(d && d.skins && d.sets ? d : embedded); }, function(){ start(embedded); });
 
   function start(data){
+  data = {sets: data.sets.filter(function(s){ return s.key !== "admin"; }), skins: data.skins.filter(function(k){ return k.set !== "admin"; })};
   var css = {free:"t-free", wastelander:"t-w", vip1:"t-t", vip2:"t-h", vip3:"t-pl"};
   var state = {set:"", item:"", q:""};
   var params = new URLSearchParams(location.search);
-  state.set = params.get("tier") || ""; state.item = params.get("item") || "";
+  state.set = params.get("tier") || ""; if (state.set && !data.sets.some(function(s){ return s.key === state.set; })) state.set = ""; state.item = params.get("item") || "";
 
   function el(tag, cls, text){ var e = document.createElement(tag); if(cls) e.className = cls; if(text != null) e.textContent = text; return e; }
   function badge(set){ return el("span", "tier " + (css[set.key] || ""), set.code); }
@@ -489,7 +500,7 @@ input.ctl{flex:1 1 200px}
   var all = [{key:"", name:"All tiers"}].concat(data.sets);
   all.forEach(function(s){
     var n = s.key ? data.skins.filter(function(k){ return k.set === s.key; }).length : data.skins.length;
-    var b = el("button", "chip"); b.type = "button"; b.dataset.set = s.key;
+    var b = el("button", "chip"); b.type = "button"; b.setAttribute("role", "tab"); b.dataset.set = s.key;
     if (s.key) { b.appendChild(badge(s)); b.appendChild(document.createTextNode(" ")); }
     b.appendChild(document.createTextNode(s.name + " (" + n + ")"));
     b.addEventListener("click", function(){ state.set = s.key; render(); });
@@ -533,5 +544,6 @@ input.ctl{flex:1 1 200px}
   }
 })();
 </script>
+<script>(function(){function hb(){var h=document.querySelector('.topbar');if(h)document.documentElement.style.setProperty('--hb',getComputedStyle(h).position=='sticky'?h.offsetHeight+'px':'0px')}hb();addEventListener('resize',hb)})();</script>
 <script src="site.js"></script>
 </body></html>
