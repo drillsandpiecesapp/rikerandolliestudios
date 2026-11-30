@@ -609,6 +609,16 @@
       "img": "https://images.steamusercontent.com/ugc/81469728925760208/0D8F8445F7FF80FD15040D53C9967B5182948C26/"
     },
     {
+      "item": "Bed",
+      "short": "bed",
+      "name": "RO Bed",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848428403",
+      "img": "https://images.steamusercontent.com/ugc/15374920581429069440/BDEAC5489A22F679342B0C5649E2ADE7C4909FCD/"
+    },
+    {
       "item": "Boonie Hat",
       "short": "hat.boonie",
       "name": "Fishing Hat (updated)",
@@ -939,6 +949,16 @@
       "img": "https://images.steamusercontent.com/ugc/13092690636627951259/445522470E490E8D521B67C163B89F752A1A9D89/"
     },
     {
+      "item": "Roadsign Gloves",
+      "short": "roadsign.gloves",
+      "name": "RO Roadsign Gloves",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848429198",
+      "img": "https://images.steamusercontent.com/ugc/14845662788472835792/9C517314813900D2566524872BB3A9F0C4F637FC/"
+    },
+    {
       "item": "Roadsign Pants",
       "short": "roadsign.kilt",
       "name": "Quantum Strike (GLOW)",
@@ -957,6 +977,26 @@
       "code": "A",
       "id": "3847550974",
       "img": "https://images.steamusercontent.com/ugc/15030167196112354839/15D0E073ECA0A451635AAF5BD5FAA88A067BE594/"
+    },
+    {
+      "item": "Roadsign Pants",
+      "short": "roadsign.kilt",
+      "name": "RO Roadsign Pants",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848429603",
+      "img": "https://images.steamusercontent.com/ugc/12093503192265225788/4B4C19FA054C5E7C978C53A88D4DF8DF6827E104/"
+    },
+    {
+      "item": "Roadsign Vest",
+      "short": "roadsign.jacket",
+      "name": "RO Roadsign Vest",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848429933",
+      "img": "https://images.steamusercontent.com/ugc/16547003689843341772/559D5F309C5B3739B71186907B0DEE685FF50DC8/"
     },
     {
       "item": "Rocket Launcher",
