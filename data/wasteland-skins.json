@@ -109,6 +109,16 @@
       "img": "https://images.steamusercontent.com/ugc/12682643457918069740/6EF1A78A4FD7B05CB44BE9C0290C4779F5D2F96B/"
     },
     {
+      "item": "Sandbag Barricade",
+      "short": "barricade.sandbags",
+      "name": "RO Sandbags",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3848408082",
+      "img": "https://images.steamusercontent.com/ugc/11988662954768835679/69E1E11552DCF9CA92C0B86EBED22DC5074EC6BF/"
+    },
+    {
       "item": "Sheet Metal Door",
       "short": "door.hinged.metal",
       "name": "RO Sheet Metal Door",
@@ -619,6 +629,16 @@
       "img": "https://images.steamusercontent.com/ugc/102851052177019675/AAD65632E5699F412F11F41980513913EBDC816B/"
     },
     {
+      "item": "Fridge",
+      "short": "fridge",
+      "name": "RO FRidge",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848404474",
+      "img": "https://images.steamusercontent.com/ugc/14359996676251453851/75A83F320B99BD6695DC6731812DDB1AC9C3CB61/"
+    },
+    {
       "item": "Garage Door",
       "short": "wall.frame.garagedoor",
       "name": "Deadman's Dawn",
@@ -679,6 +699,26 @@
       "img": "https://images.steamusercontent.com/ugc/2443855692529664159/B92911A69D2B4E7EF7D102E0C9B46A6090CC4CDB/"
     },
     {
+      "item": "Hammer",
+      "short": "hammer",
+      "name": "RO Hammer",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848404971",
+      "img": "https://images.steamusercontent.com/ugc/9345378554277020423/B35AB39E4E08FC7ABAD397072D0EC2AE0A4F5CFA/"
+    },
+    {
+      "item": "Hide Halterneck",
+      "short": "attire.hide.helterneck",
+      "name": "RO Halter",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848406295",
+      "img": "https://images.steamusercontent.com/ugc/13166039624364849899/088D5212EA5E8C39427C1A00879F5D946DAB3467/"
+    },
+    {
       "item": "Hoodie",
       "short": "hoodie",
       "name": "Quantum Strike (GLOW)",
@@ -691,12 +731,42 @@
     {
       "item": "Hoodie",
       "short": "hoodie",
+      "name": "RO Hoodie",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848405854",
+      "img": "https://images.steamusercontent.com/ugc/11146305140634880329/92DDB9DF666C9DF287E526B59501DE7EE6AC0F24/"
+    },
+    {
+      "item": "Hoodie",
+      "short": "hoodie",
       "name": "RO Mod Hoodie",
       "set": "admin",
       "setName": "Admin",
       "code": "A",
       "id": "3847544579",
       "img": "https://images.steamusercontent.com/ugc/13299585215648554025/9639C8A82593AC294AC8CEBA13D9C5C420F3CEB5/"
+    },
+    {
+      "item": "Large Backpack",
+      "short": "largebackpack",
+      "name": "RO Large Backpack",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848406759",
+      "img": "https://images.steamusercontent.com/ugc/11060796206878567768/39A213357DCF77622974FEEF652FC98051703CB0/"
+    },
+    {
+      "item": "Large Wood Box",
+      "short": "box.wooden.large",
+      "name": "RO Large Wood Box",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848411690",
+      "img": "https://images.steamusercontent.com/ugc/10152757055314490907/7AAEA9B2EEB8A6C2D980557D22721BCCF2A1BBA4/"
     },
     {
       "item": "Locker",
@@ -809,6 +879,16 @@
       "img": "https://images.steamusercontent.com/ugc/18100584669809618499/7F76890061DF2C483C06BE4F05CE283F7E46B8DD/"
     },
     {
+      "item": "Metal Shop Front",
+      "short": "wall.frame.shopfront.metal",
+      "name": "RO Shopfront",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848408925",
+      "img": "https://images.steamusercontent.com/ugc/10190701109288880770/9DD7C5614C32AD45560697516CC231352233BCB1/"
+    },
+    {
       "item": "Pants",
       "short": "pants",
       "name": "Fishing Pants (updated)",
@@ -857,6 +937,16 @@
       "code": "A",
       "id": "3847550974",
       "img": "https://images.steamusercontent.com/ugc/15030167196112354839/15D0E073ECA0A451635AAF5BD5FAA88A067BE594/"
+    },
+    {
+      "item": "Rocket Launcher",
+      "short": "rocket.launcher",
+      "name": "RO Launcher",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848411004",
+      "img": "https://images.steamusercontent.com/ugc/13491433784606860932/333D584A640BDAAAE94520CF2E1EFA8F908633CB/"
     },
     {
       "item": "Rug",
@@ -929,6 +1019,16 @@
       "img": "https://images.steamusercontent.com/ugc/16634176748614153488/BFB0CEEE5761BD5F7302CE1022B51C2066610EF2/"
     },
     {
+      "item": "Sleeping Bag",
+      "short": "sleepingbag",
+      "name": "RO Sleeping Bag",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848403630",
+      "img": "https://images.steamusercontent.com/ugc/16409988023929882852/E089D1630D61F1D6A2353180596265FC73C0A3FC/"
+    },
+    {
       "item": "Table",
       "short": "table",
       "name": "Command Center v2 (Table)",
@@ -957,6 +1057,16 @@
       "code": "A",
       "id": "2865322600",
       "img": "https://images.steamusercontent.com/ugc/1784011403399068883/E9243CE80CB84770AE6738806C772D13C7BF9DCF/"
+    },
+    {
+      "item": "Table",
+      "short": "table",
+      "name": "RO Table",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848409901",
+      "img": "https://images.steamusercontent.com/ugc/10610226692372929857/D051C26A3041107AD93AFAD8038BB0FFDD072524/"
     },
     {
       "item": "Table",
@@ -997,6 +1107,26 @@
       "code": "A",
       "id": "896808660",
       "img": "https://images.steamusercontent.com/ugc/155779454938086249/285695EFCA72B0BA3DACD92839A6E48EF04F141D/"
+    },
+    {
+      "item": "Vending Machine",
+      "short": "vending.machine",
+      "name": "RO Vending",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848410485",
+      "img": "https://images.steamusercontent.com/ugc/15874369301650786523/C2AAD04405BCA659096F4297A9BFB766204E24EF/"
+    },
+    {
+      "item": "Wood Storage Box",
+      "short": "box.wooden",
+      "name": "RO Small Box",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848409441",
+      "img": "https://images.steamusercontent.com/ugc/15887494493253984087/A9802777D7A99BA9B7EE0CA200AC121421E64A23/"
     },
     {
       "item": "Wood Storage Box",
