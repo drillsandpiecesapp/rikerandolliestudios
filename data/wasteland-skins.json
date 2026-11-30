@@ -611,6 +611,16 @@
     {
       "item": "Chair",
       "short": "chair",
+      "name": "RO Chair",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848402470",
+      "img": "https://images.steamusercontent.com/ugc/12272271190629114886/C7A8B03898B27244D67155FEB44554D06B52FF32/"
+    },
+    {
+      "item": "Chair",
+      "short": "chair",
       "name": "Wrought Iron | Chair (Transparent)",
       "set": "admin",
       "setName": "Admin",
