@@ -67,7 +67,14 @@ tr:last-child td{border-bottom:0}
  .wrap{padding:0 16px}
 }
 </style>
-</head>
+<style>.tabbar::-webkit-scrollbar{display:none}.wiki .topbar{position:sticky;top:0;z-index:60;background:var(--bg-grad);background-attachment:fixed;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.toc{top:calc(var(--hb,0px) + 80px)!important;max-height:calc(100vh - var(--hb,0px) - 100px)!important}
+@media(max-width:760px){.wiki .topbar{position:relative}}
+.tabbar{display:flex;gap:4px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;margin:0 0 18px;padding:8px 0 0;position:sticky;top:var(--hb,70px);z-index:40;background:var(--bg-grad);background-attachment:fixed;border-bottom:2px solid var(--btn-bg-solid,#A855F7)}
+.tabbar button{flex:none;font:inherit;font-weight:700;cursor:pointer;color:var(--btn-ink);background:var(--btn-bg);box-shadow:var(--btn-shadow);border:1.5px solid transparent;border-bottom:0;border-radius:14px 14px 0 0;padding:10px 20px;margin-bottom:-2px;opacity:.45}
+.tabbar button:hover{opacity:.75}
+.tabbar button[aria-selected=true]{opacity:1;padding-top:13px}
+article>section[hidden]{display:none}</style></head>
 <body class="studio wiki">
 <a class="skip" href="#content">Skip to the wiki</a>
 
@@ -118,7 +125,7 @@ tr:last-child td{border-bottom:0}
   <li><a href="#links">Links</a></li>
 </ol></details></nav>
 
-<main id="content"><article>
+<main id="content"><div class="tabbar" role="tablist"><button role="tab" data-t="0">Start</button><button role="tab" data-t="1">Menu & perks</button><button role="tab" data-t="2">Building & life</button><button role="tab" data-t="3">Raids & world</button><button role="tab" data-t="4">Commands & links</button></div><article>
 
 <section id="quick-start"><h2>Quick start</h2>
 <div class="note" id="connect"><b>The server is live.</b> Two ways to join:
@@ -542,8 +549,9 @@ tr:last-child td{border-bottom:0}
 </section>
 
 <section id="chat"><h2>Chat, PMs and Discord</h2>
-<p>Chat names look like <code>[W|PL] [Good Pup] [TAG] Name: hi</code>: your tier codes (plus staff titles, your J badge and Year marks), your Treat title, a <code>[Booster]</code> tag for Discord boosters, and your clan tag.</p>
+<p>Chat names look like <code>[W|PL] [Good Pup] [Linked] [TAG] Name: hi</code>: your tier codes (plus staff titles, your J badge and Year marks), your Treat title, a <code>[Booster]</code> tag for Discord boosters, a <code>[Linked]</code> tag if your Discord is linked, and your clan tag.</p>
 <ul>
+  <li id="chat-tags"><b>Pick which tags show:</b> <code>/tags</code> opens <b>/menu &gt; My Stuff &gt; Chat Tags</b>, with a switch for each tag you have and a preview. In chat: <code>/tags list</code>, <code>/tags linked off</code> (or <code>on</code>) and <code>/tags reset</code> to show them all. Hiding a tag only changes how your name looks: you keep its perks. Staff tags always show, and clan chat always shows your clan tag.</li>
   <li><code>/pm &lt;name&gt; &lt;message&gt;</code> sends a private message; <code>/r &lt;message&gt;</code> replies to your last one.</li>
   <li><code>/ignore &lt;name&gt;</code> ignores or unignores someone (their PMs and chat are hidden from you); <code>/ignore list</code>. Staff can't be ignored.</li>
   <li><code>/c &lt;message&gt;</code> is clan chat.</li>
@@ -555,7 +563,7 @@ tr:last-child td{border-bottom:0}
   <li>Type <code>/discord</code> in game (or open <code>/menu</code> &gt; Info &gt; Links &gt; Discord and press <b>Get my link code</b>). You get a 6-letter code (valid 10 minutes).</li>
   <li>Post just the code in <b>#how-to-link</b>. The bot links your accounts and deletes the message.</li>
 </ol>
-<p>Linking gives you the Linked role, syncs your Wastelander and VIP roles, and gives Server Boosters a <code>[Booster]</code> tag in game. <code>/discord unlink</code> undoes it. Global chat is shared both ways with the Discord's in-game chat channel.</p>
+<p>Linking gives you the Linked role, syncs your Wastelander and VIP roles, and gives you a <code>[Linked]</code> tag in game (Server Boosters also get <code>[Booster]</code>). You can hide either one with <code>/tags</code>. <code>/discord unlink</code> undoes it. Global chat is shared both ways with the Discord's in-game chat channel.</p>
 <h3 id="tickets">Tickets: asking staff for help</h3>
 <ul>
   <li><b>In game:</b> <code>/ticket &lt;what happened&gt;</code>. Start with a type if you like: <code>bug</code>, <code>report</code> (a player), <code>vip</code> (VIP or the store) or <code>other</code>, for example <code>/ticket bug my furnace vanished after the restart</code>.</li>
@@ -705,6 +713,7 @@ tr:last-child td{border-bottom:0}
 <tr><td><code>/coins</code> (<code>/pawcoins</code>, <code>/wallet</code>)</td><td>Your PawCoin balance</td></tr>
 <tr><td><code>/vote</code>, <code>/treats</code></td><td>Collect your vote reward; your Treats and streak</td></tr>
 <tr><td><code>/titles</code>, <code>/title buy|&lt;id&gt;|off</code></td><td>Chat titles bought with Treats</td></tr>
+<tr><td><code>/tags</code>, <code>/tags list|reset</code>, <code>/tags &lt;tag&gt; on|off</code></td><td>Show or hide your chat tags</td></tr>
 <tr><td><code>/vip</code>, <code>/namecolor</code>, <code>/textcolor</code> <span class="tier t-h">H</span> <span class="tier t-pl">PL</span></td><td>VIP tab; your name colour; your chat text colour</td></tr>
 <tr><td><code>/stats</code>, <code>/top &lt;stat&gt; [life]</code></td><td>Your stats; a leaderboard in chat</td></tr>
 <tr><td><code>/grit</code> (<code>/skills</code>), <code>/grit me|top|forecast|journey</code></td><td>Progress > Skills tab; chat summary, Journey leaderboard, forecast, start a Journey</td></tr>
@@ -780,4 +789,8 @@ tr:last-child td{border-bottom:0}
 })();
 </script>
 <script src="site.js"></script>
-</body></html>
+<script>(function(){var B=[].slice.call(document.querySelectorAll('.tabbar button')),M={"quick-start":0,"rules":0,"wipes":0,"no-drops":0,"pvp-monument":0,"menu":1,"perks":1,"skins":1,"building":2,"qol":2,"chat":2,"trading":2,"garage":2,"blueprints":2,"town":2,"raids":3,"abandoned":3,"islands":3,"oil-rigs":3,"bosses":3,"zombies":3,"commands":4,"links":4},S=[].slice.call(document.querySelectorAll('article>section')).filter(function(x){if(x.id in M){x.dataset.tab=M[x.id];return 1}});
+function show(n,keep){B.forEach(function(b){b.setAttribute('aria-selected',b.dataset.t==n)});S.forEach(function(x){x.hidden=x.dataset.tab!=n});if(!keep)scrollTo(0,0)}
+B.forEach(function(b){b.onclick=function(){show(b.dataset.t)}});
+function fromHash(){var e=location.hash&&document.getElementById(location.hash.slice(1));var sec=e&&e.closest('section[data-tab]');if(sec){show(sec.dataset.tab,1);e.scrollIntoView()}}
+addEventListener('hashchange',fromHash);function hb(){var h=document.querySelector('.topbar');if(h)document.documentElement.style.setProperty('--hb',getComputedStyle(h).position=='sticky'?h.offsetHeight+'px':'0px')}hb();addEventListener('resize',hb);show(0,1);fromHash()})();</script></body></html>
