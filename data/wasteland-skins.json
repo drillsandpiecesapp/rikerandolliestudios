@@ -1169,6 +1169,16 @@
       "img": "https://images.steamusercontent.com/ugc/15171332160088376264/FB7BEE1B755A08D0B8F927A28F566CD20475C85A/"
     },
     {
+      "item": "Wooden Door",
+      "short": "door.hinged.wood",
+      "name": "RO Wood Door",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848431694",
+      "img": "https://images.steamusercontent.com/ugc/13608688885274810367/3A05C642FF61A32E7465DB3E9237E6F6E0C1FD14/"
+    },
+    {
       "item": "Work Boots",
       "short": "shoes.boots",
       "name": "Quantum Strike (GLOW)",
