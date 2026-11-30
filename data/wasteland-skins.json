@@ -1221,6 +1221,16 @@
     {
       "item": "TShirt",
       "short": "tshirt",
+      "name": "RO TShirt",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848444804",
+      "img": "https://images.steamusercontent.com/ugc/15159864603621351845/CF0BD76A4AAC09503FA8F1CF0EBDB28F25ADAB81/"
+    },
+    {
+      "item": "TShirt",
+      "short": "tshirt",
       "name": "RO TShirt v2",
       "set": "admin",
       "setName": "Admin",
