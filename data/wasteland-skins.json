@@ -1251,6 +1251,16 @@
     {
       "item": "Work Boots",
       "short": "shoes.boots",
+      "name": "RO Boots",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848439081",
+      "img": "https://images.steamusercontent.com/ugc/14873861970781316553/2C2A8309F867C01E55B08634C5989AD98B0AD745/"
+    },
+    {
+      "item": "Work Boots",
+      "short": "shoes.boots",
       "name": "RO Mod Boots",
       "set": "admin",
       "setName": "Admin",
