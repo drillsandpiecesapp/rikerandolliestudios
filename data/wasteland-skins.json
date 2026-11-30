@@ -591,6 +591,16 @@
     {
       "item": "Bearskin Rug",
       "short": "rug.bear",
+      "name": "RO Bearskin Rug",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848376279",
+      "img": "https://images.steamusercontent.com/ugc/13625331783247751087/B525CAFFAD0B62828C6FA1F272832F5A0C2E2F30/"
+    },
+    {
+      "item": "Bearskin Rug",
+      "short": "rug.bear",
       "name": "Teddy Bearskin Rug",
       "set": "admin",
       "setName": "Admin",
@@ -987,6 +997,16 @@
       "code": "A",
       "id": "3838501614",
       "img": "https://images.steamusercontent.com/ugc/15797562835874067260/328CF6B951131A2A572E75EB105D7B329E68CED8/"
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
+      "name": "RO Rug",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848375147",
+      "img": "https://images.steamusercontent.com/ugc/17805019207231743121/A2948BC12B61D58C40C2B200A76EBDB588739A40/"
     },
     {
       "item": "Rug",
