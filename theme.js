@@ -6,6 +6,10 @@
     t = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
   }
   root.setAttribute("data-theme", t);
+  var AK = "accent", AL = ["purple", "green", "gold", "rust"], a = null;
+  try { a = localStorage.getItem(AK); } catch (e) {}
+  if (AL.indexOf(a) < 1) a = "purple";
+  if (a !== "purple") root.setAttribute("data-accent", a);
   document.addEventListener("DOMContentLoaded", function () {
     var b = document.createElement("button");
     b.type = "button"; b.className = "theme-toggle";
@@ -23,5 +27,16 @@
     });
     label();
     document.body.appendChild(b);
+    var c = document.createElement("button");
+    c.type = "button"; c.className = "theme-toggle accent-toggle"; c.innerHTML = "<i></i>";
+    function alabel() { c.setAttribute("aria-label", "Colour: " + a + " (click to change)"); c.title = "Colour: " + a; }
+    c.addEventListener("click", function () {
+      a = AL[(AL.indexOf(a) + 1) % AL.length];
+      if (a === "purple") root.removeAttribute("data-accent"); else root.setAttribute("data-accent", a);
+      try { localStorage.setItem(AK, a); } catch (e) {}
+      alabel();
+    });
+    alabel();
+    document.body.appendChild(c);
   });
 })();

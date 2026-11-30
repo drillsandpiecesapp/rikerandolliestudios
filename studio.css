@@ -143,3 +143,11 @@ footer.studio-foot ul{list-style:none;margin:0 0 10px;padding:0}
 footer.studio-foot ul li{position:relative;padding-left:1.5em;margin:0 0 6px}
 footer.studio-foot ul li::before{content:"\2605";position:absolute;left:0;top:.02em;color:#A855F7;font-size:1em;line-height:inherit}
 :root[data-theme="light"] footer.studio-foot ul li::before{color:#7C3AED}
+
+/* perf overrides: no backdrop blur on cards, fixed bg on its own layer, lighter shadows */
+body.studio{background:none!important;background-attachment:scroll!important}
+body.studio::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--bg-grad);pointer-events:none}
+article > section,.panel{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgba(255,255,255,.14)!important;box-shadow:0 8px 24px rgba(10,0,40,.28),inset 0 1.5px 0 rgba(255,255,255,.2)!important}
+:root[data-theme="light"] article > section,:root[data-theme="light"] .panel{background:rgba(255,255,255,.8)!important;box-shadow:0 8px 24px rgba(80,40,150,.14),inset 0 1.5px 0 rgba(255,255,255,.95)!important}
+.topbar{-webkit-backdrop-filter:blur(8px)!important;backdrop-filter:blur(8px)!important}
+.hero-dog,.hero-ollie{filter:drop-shadow(0 14px 16px var(--fx))}
