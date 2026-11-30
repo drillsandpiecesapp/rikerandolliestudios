@@ -739,6 +739,16 @@
       "img": "https://images.steamusercontent.com/ugc/9345378554277020423/B35AB39E4E08FC7ABAD397072D0EC2AE0A4F5CFA/"
     },
     {
+      "item": "Hatchet",
+      "short": "hatchet",
+      "name": "RO Hatchet",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848441553",
+      "img": "https://images.steamusercontent.com/ugc/11083670695661719923/860A9DB4135C96BE8754AA4C03B1265FDD46139D/"
+    },
+    {
       "item": "Hide Halterneck",
       "short": "attire.hide.helterneck",
       "name": "RO Halter",
@@ -969,6 +979,16 @@
       "img": "https://images.steamusercontent.com/ugc/14447357311331421722/2F6F4C4FCA7A1A6D997B3002413DB8534F5F0713/"
     },
     {
+      "item": "Pick Axe",
+      "short": "pickaxe",
+      "name": "RO Pick Axe",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848441223",
+      "img": "https://images.steamusercontent.com/ugc/14132300619820739264/CA74C1F885CECB0875FFD9F99C6CA58894BC1AF1/"
+    },
+    {
       "item": "Roadsign Gloves",
       "short": "roadsign.gloves",
       "name": "RO Roadsign Gloves",
@@ -1197,6 +1217,16 @@
       "code": "A",
       "id": "896808660",
       "img": "https://images.steamusercontent.com/ugc/155779454938086249/285695EFCA72B0BA3DACD92839A6E48EF04F141D/"
+    },
+    {
+      "item": "TShirt",
+      "short": "tshirt",
+      "name": "RO TShirt v2",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848441994",
+      "img": "https://images.steamusercontent.com/ugc/9392184117712918844/BA31EBF9DF0AC9889A70D62812044BFE9106B7AE/"
     },
     {
       "item": "Vending Machine",
