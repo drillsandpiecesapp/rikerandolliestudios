@@ -831,6 +831,16 @@
     {
       "item": "Locker",
       "short": "locker",
+      "name": "RO Locker",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848431101",
+      "img": "https://images.steamusercontent.com/ugc/17824042220766244132/3A5048ECF041D6E9D6862FCBB9D5348001BE531E/"
+    },
+    {
+      "item": "Locker",
+      "short": "locker",
       "name": "RUST Wardrobe | GLOW",
       "set": "admin",
       "setName": "Admin",
@@ -947,6 +957,16 @@
       "code": "A",
       "id": "3847545332",
       "img": "https://images.steamusercontent.com/ugc/13092690636627951259/445522470E490E8D521B67C163B89F752A1A9D89/"
+    },
+    {
+      "item": "Pants",
+      "short": "pants",
+      "name": "RO Pants",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3848430609",
+      "img": "https://images.steamusercontent.com/ugc/14447357311331421722/2F6F4C4FCA7A1A6D997B3002413DB8534F5F0713/"
     },
     {
       "item": "Roadsign Gloves",
