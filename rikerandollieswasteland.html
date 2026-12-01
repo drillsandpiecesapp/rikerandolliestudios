@@ -231,7 +231,7 @@ article>section[hidden]{display:none}</style></head>
 <tr><td>Raid bases</td><td>Easy 50 · Medium 125 · Hard 250 · Nightmare 500, split among the raiders</td></tr>
 <tr><td>Bosses</td><td>A pool split by damage share among everyone with at least 5% of the damage (100 to 1,000 by tier)</td></tr>
 <tr><td>Events</td><td>Patrol heli, Bradley, Cargo Ship, hackable locked crates and airdrops</td></tr>
-<tr><td>Quests</td><td>Dailies 100–150, weeklies 500–750, plus story and special quests</td></tr>
+<tr><td>Quests</td><td>Dailies 100–150, weeklies 500–750, daily hand-in 75, plus story and special quests</td></tr>
 <tr><td>Road Markers</td><td>250 to 2,500 at some markers (<a href="#road-markers">see Skills</a>)</td></tr>
 </tbody></table></div>
 <p>Coins never come from AFK time or plain gathering.</p>
@@ -319,7 +319,7 @@ article>section[hidden]{display:none}</style></head>
 <p id="vq"><b>Virtual quarries and refinery</b> (<code>/vq</code>): everyone has 2 slots, Wastelanders get +1, and Journeys 2, 4, 6 and 12 add one each. Each slot is a quarry (stone, metal, sulfur or HQM ore) or a refinery that turns crude oil you put in (<code>/vq crude</code>) into low grade fuel. They work while you're offline, up to 12 hours of output; <code>/vq collect</code> takes it. They reset at the monthly map wipe.</p>
 
 <h4 id="trades">Trades</h4>
-<p><code>/trades</code> opens the Trades view. Spend <b>Scrap Points</b>, which come only from quests (story chapters, weekly bonuses and special quests). Five Trades with 5 ranks each; ranks cost 1, 1, 2, 2 and 3 points.</p>
+<p><code>/trades</code> opens the Trades view. Spend <b>Scrap Points</b>, which come from story chapters, road gates, the weekly quest bonus and, with a bit of luck, <a href="#handin">daily hand-ins</a>. Five Trades with 5 ranks each; ranks cost 1, 1, 2, 2 and 3 points.</p>
 <div class="tbl"><table><thead><tr><th>Trade</th><th>Ranks 1–5</th></tr></thead><tbody>
 <tr><td>Gatherer</td><td>+5 / 10 / 15 / 22 / 30% yield from trees, ore, corpses and pickups. Rank 5: melee fells trees and ore in one hit</td></tr>
 <tr><td>Fighter</td><td>+5 / 10 / 15 / 22 / 30% damage to NPCs, zombies and bosses (not at the PvP Monument)</td></tr>
@@ -413,9 +413,10 @@ article>section[hidden]{display:none}</style></head>
 <p>On the tab, without a clan you get a create box, your invites and the clan list. In a clan you see members with online dots and roles, buttons for your role, an online-player list to invite from (leaders and officers), a clan chat box and Leave.</p>
 
 <h3 id="quests">Quests and the story</h3>
-<p><code>/quests</code> (or <code>/q</code>) opens the Quests tab: your quests, dailies, weeklies, quests you can take, road gates, the Journey trial and the story chapters, with a detail panel and Take, Hand in, Pin and Drop buttons.</p>
+<p><code>/quests</code> (or <code>/q</code>) opens the Quests tab: your quests, your daily hand-in, dailies, weeklies, quests you can take, road gates, the Journey trial and the story chapters, with a detail panel and Take, Hand in, Swap, Pin and Drop buttons.</p>
 <ul>
   <li><b>Dailies and weeklies:</b> you get 3 of each, picked for you. Dailies reset at 00:00 UTC, weeklies on Monday 00:00 UTC. Finishing all three weeklies pays a bonus Scrap Point and Grit.</li>
+  <li id="handin"><b>Daily hand-in:</b> hand in one random item a day for <b>75 PawCoins, 150 Grit and a 10% chance of a Scrap Point</b> (up to 1 hand-in point a week; separate from the weekly bonus). If you miss 14 rolls in a row, the 15th is guaranteed. Once you have the week's point, hand-ins still pay PawCoins and Grit, but don't roll or count as misses. It resets with the dailies, and you can swap the item once a day. The items must be in your inventory or hotbar, not your backpack. Use the Quests tab, or <code>/handin</code>, <code>/handin give</code> and <code>/handin swap</code>. It's the same for everyone, with no VIP bonus.</li>
   <li><b>Quest types:</b> kill zombies, scientists, animals or a boss, finish raid bases, gather, craft, loot crates and barrels, visit monuments, and deliver items.</li>
   <li><b>Rewards:</b> PawCoins, Grit (fixed, not affected by fatigue), Scrap Points, items and unlocks.</li>
   <li><b>Tracker:</b> up to 3 quests on screen, under the HUD in the top right. <code>/tracker</code> hides or shows it, <code>/quests track &lt;id&gt;</code> pins one, or bind a key: <code>bind &lt;key&gt; roquests.tracker</code>.</li>
@@ -738,6 +739,7 @@ article>section[hidden]{display:none}</style></head>
 <tr><td><code>/town</code> (<code>/market</code>), <code>/outpost</code>, <code>/bandit</code></td><td>Teleport to Town, Outpost or Bandit Camp</td></tr>
 <tr><td><code>/clan ...</code>, <code>/c</code></td><td>Clans and clan chat</td></tr>
 <tr><td><code>/quests</code> (<code>/q</code>), <code>/tracker</code></td><td>Quests; hide or show the tracker</td></tr>
+<tr><td><code>/handin</code>, <code>/handin give</code>, <code>/handin swap</code></td><td><a href="#handin">Daily hand-in</a>; hand it in; get another item</td></tr>
 <tr><td><code>/raids</code>, <code>/buyraid &lt;tier&gt; [treats]</code>, <code>/inviteraid &lt;player&gt;</code>, <code>/uninviteraid &lt;player&gt;</code></td><td>Raid bases; add or remove a guest</td></tr>
 <tr><td><code>/inviteheli &lt;player&gt;</code>, <code>/uninviteheli &lt;player&gt;</code></td><td>Add or remove a guest on the attack heli you own</td></tr>
 <tr><td><code>/tcs</code>, <code>/abandoned</code></td><td>Your team's TCs; abandoned bases</td></tr>
