@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="theme.css"><script src="theme.js"></script>
 <style>
-html{scroll-padding-top:18px}
+html{scroll-padding-top:calc(var(--hb,70px) + 78px)}
 .wiki .topbar{position:relative}
 .wiki .bar{grid-template-columns:auto 1fr}
 .wiki .topbar .mono{width:clamp(60px,8vw,84px);border-radius:50%}
@@ -316,7 +316,7 @@ article>section[hidden]{display:none}</style></head>
 <tr><td>J10</td><td><code>/home</code> cooldown 1 minute shorter</td></tr>
 <tr><td>J12</td><td>+1 virtual slot (/vq: virtual quarry or refinery)</td></tr>
 </tbody></table></div>
-<p><b>Virtual quarries and refinery</b> (<code>/vq</code>): everyone has 2 slots, Wastelanders get +1, and Journeys 2, 4, 6 and 12 add one each. Each slot is a quarry (stone, metal, sulfur or HQM ore) or a refinery that turns crude oil you put in (<code>/vq crude</code>) into low grade fuel. They work while you're offline, up to 12 hours of output; <code>/vq collect</code> takes it. They reset at the monthly map wipe.</p>
+<p id="vq"><b>Virtual quarries and refinery</b> (<code>/vq</code>): everyone has 2 slots, Wastelanders get +1, and Journeys 2, 4, 6 and 12 add one each. Each slot is a quarry (stone, metal, sulfur or HQM ore) or a refinery that turns crude oil you put in (<code>/vq crude</code>) into low grade fuel. They work while you're offline, up to 12 hours of output; <code>/vq collect</code> takes it. They reset at the monthly map wipe.</p>
 
 <h4 id="trades">Trades</h4>
 <p><code>/trades</code> opens the Trades view. Spend <b>Scrap Points</b>, which come only from quests (story chapters, weekly bonuses and special quests). Five Trades with 5 ranks each; ranks cost 1, 1, 2, 2 and 3 points.</p>
@@ -449,6 +449,8 @@ article>section[hidden]{display:none}</style></head>
 <tr><td>Floating foundations (<code>/float</code>)</td><td>–</td><td>✓</td><td>–</td><td>–</td><td>–</td></tr>
 <tr><td>Storage adaptors on more containers (<code>/adaptor</code>)</td><td>&ndash;</td><td>Yes</td><td>&ndash;</td><td>Yes</td><td>Yes</td></tr>
 <tr><td>Personal recycler, 2× speed (<code>/rec</code>)</td><td>–</td><td>✓</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>2× power from test generators you place</td><td>–</td><td>✓</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td><a href="#vq">Virtual quarry or refinery slots</a> (<code>/vq</code>)</td><td>2</td><td>3</td><td>2</td><td>2</td><td>2</td></tr>
 <tr><td>Garage minicopter with no decay</td><td>–</td><td>✓</td><td>–</td><td>–</td><td>–</td></tr>
 <tr><td>Garage vehicles out at once</td><td>2</td><td>3</td><td>3</td><td>3</td><td>3</td></tr>
 <tr><td>Queue skip</td><td>–</td><td>–</td><td>✓</td><td>✓</td><td>✓</td></tr>
@@ -459,7 +461,7 @@ article>section[hidden]{display:none}</style></head>
 <tr><td>Raid-base protection (no inactive timer)</td><td>–</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
 </tbody></table></div>
 <p><b>Everyone (Free)</b> also gets: no drops in PvE, the wallet and shop, free kits, Town/Outpost/Bandit teleports, clans, every building tool (remove with refund, auto-upgrade, whole-base upgrade and repair, workbench range over your base, powerless CCTV and turrets, indoor large furnaces), free code locks, <code>/sort</code>, auto-sort and <code>/autodoor</code>, <a href="#paper">rugs and wallpaper anywhere</a> with free wallpaper (<code>/paper</code>), <code>/nv</code> and <code>/sunny</code>, placeable Recycler items, and the <a href="#garage">vehicle garage</a>.</p>
-<p class="soon">Coming soon: virtual quarry and refinery and basements (Wastelander).</p>
+<p class="soon">Coming soon: basements (Wastelander).</p>
 <h3 id="vip-prices">VIP prices</h3>
 <div class="tbl"><table><thead><tr><th>Tier</th><th>One month (30 days)</th><th>Monthly subscription</th></tr></thead><tbody>
 <tr><td><span class="tier t-t">T</span> Tracker</td><td>$9.99</td><td>$7.99</td></tr>
@@ -509,6 +511,7 @@ article>section[hidden]{display:none}</style></head>
 <ul>
   <li><b>Workbench range:</b> anywhere in a TC area you're authorized on, you get the level of the best workbench in that building, through walls.</li>
   <li><b>No power needed</b> for CCTV cameras, computer stations and auto turrets you place. Turrets start <b>off</b> (Rust only lets you authorize and load them while off): look at one and type <code>/turret</code> to switch it on or off.</li>
+  <li><b>Test generators</b> (Wastelander): ones you place make 2× power, even while you're offline. That's 200 from each of the 3 outputs, 600 in total.</li>
   <li><b>Large furnaces indoors:</b> hold one and right-click the floor or a foundation inside your base. It needs room for the whole furnace.</li>
   <li><b>Stacking chests</b> (Wastelander and VIP): hold a wooden box and right-click your box of the same kind, or look at it and type <code>/stack</code>. Heights by tier are in <a href="#perks">Perks</a>.</li>
   <li><b>Floating foundations</b> (Wastelander): look at the sea (at least 0.5 m deep) and type <code>/float</code> for a foundation 1 m above the water. Look at its side and <code>/float</code> again for the next one. Costs a twig foundation; then upgrade as usual. Not in Town, raid zones, monuments or someone else's island.</li>
@@ -745,6 +748,7 @@ article>section[hidden]{display:none}</style></head>
 <tr><td><code>/stack</code> <span class="tier t-w">W</span> <span class="tier t-t">T</span> <span class="tier t-h">H</span> <span class="tier t-pl">PL</span></td><td>Stack chests</td></tr>
 <tr><td><code>/adaptor</code> <span class="tier t-w">W</span>/<span class="tier t-h">H</span>/<span class="tier t-pl">PL</span></td><td>Attach a Storage Adaptor to more containers (composters, cooking, benches, planters and more)</td></tr>
 <tr><td><code>/float</code> <span class="tier t-w">W</span>, <code>/rec</code> <span class="tier t-w">W</span></td><td>Floating foundation; personal recycler</td></tr>
+<tr><td><code>/vq</code>, <code>/vq collect</code>, <code>/vq crude</code></td><td><a href="#vq">Virtual quarries and refinery</a>; collect what they made; put your crude oil in</td></tr>
 <tr><td><code>/rec pickup</code></td><td>Pick up your placed Recycler</td></tr>
 <tr><td><code>/planters</code></td><td>How <a href="#planters">No-Care planters</a> work, and how many your base has</td></tr>
 <tr><td><code>/sort</code>, <code>/autosort</code>, <code>/autodoor</code>, <code>/qol</code></td><td>Sorting and door closer</td></tr>
