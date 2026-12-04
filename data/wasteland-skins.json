@@ -49,6 +49,16 @@
       "img": "https://images.steamusercontent.com/ugc/12862507877457775540/6A58F430255DF805E40693E2045B17678F0C8447/"
     },
     {
+      "item": "Fridge",
+      "short": "fridge",
+      "name": "RO Farmhouse Fridge",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3850633768",
+      "img": "https://images.steamusercontent.com/ugc/13946260212822135053/2D682D63ED2AA471C4E65AFBC2B80A1FB9B9C1BD/"
+    },
+    {
       "item": "Furnace",
       "short": "furnace",
       "name": "RO Furnace",
@@ -87,6 +97,16 @@
       "code": "Free",
       "id": "3843540760",
       "img": "https://images.steamusercontent.com/ugc/12479800214826821274/AAF25C9F8B2AC7DB7566979AABF508BDC48C36A9/"
+    },
+    {
+      "item": "Large Wood Box",
+      "short": "box.wooden.large",
+      "name": "RO Rustic Large Box",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3850616893",
+      "img": "https://images.steamusercontent.com/ugc/13254579947250423856/45AB2B0A4F7EFE662DD424516BD3E8B5ED12C0AD/"
     },
     {
       "item": "Metal Chest Plate",
@@ -177,6 +197,16 @@
       "code": "Free",
       "id": "3823835709",
       "img": "https://images.steamusercontent.com/ugc/12664948238699586278/56AF99B7EB4A25ECE38E9864F9C7ED84B18CC655/"
+    },
+    {
+      "item": "Wood Storage Box",
+      "short": "box.wooden",
+      "name": "RO Rustic Small Wood Box",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3850617547",
+      "img": "https://images.steamusercontent.com/ugc/17894956186849441491/0DC82CCD5432642659555A7826C41294C0C3C21D/"
     },
     {
       "item": "Work Boots",
