@@ -49,6 +49,16 @@
       "img": "https://images.steamusercontent.com/ugc/12862507877457775540/6A58F430255DF805E40693E2045B17678F0C8447/"
     },
     {
+      "item": "Furnace",
+      "short": "furnace",
+      "name": "RO Furnace",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3850407392",
+      "img": "https://images.steamusercontent.com/ugc/18223787567923698394/E29D0D07F108A1DB018617C5CC0CDDC7F4303825/"
+    },
+    {
       "item": "Garage Door",
       "short": "wall.frame.garagedoor",
       "name": "RO Wasteland Garaage",
@@ -557,6 +567,16 @@
       "code": "PL",
       "id": "3820506370",
       "img": "https://images.steamusercontent.com/ugc/13432072691193159683/93F85C9C1BFC54078437C656B14993AD271B285A/"
+    },
+    {
+      "item": "Armored Door",
+      "short": "door.hinged.toptier",
+      "name": "RO Armored Staff Door",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3850406019",
+      "img": "https://images.steamusercontent.com/ugc/12713362855669075682/B5F7BE1EA6850DD3FD24602D4E68CB3838D5787D/"
     },
     {
       "item": "Bearskin Rug",
