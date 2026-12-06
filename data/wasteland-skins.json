@@ -1596,6 +1596,39 @@
       "tags": []
     },
     {
+      "item": "Beenie Hat",
+      "short": "hat.beenie",
+      "name": "From Grandma With Love 2017",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "1218573765",
+      "img": "https://images.steamusercontent.com/ugc/867370346057228649/C7256EA1A338B4B14855C30400796562D564D7A6/",
+      "tags": []
+    },
+    {
+      "item": "Beenie Hat",
+      "short": "hat.beenie",
+      "name": "Oh Deer! Beenie Hat",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "2899147358",
+      "img": "https://images.steamusercontent.com/ugc/1975421824203531246/11661ABA72582A53C1FEB62DF78183A0C789DE1B/",
+      "tags": []
+    },
+    {
+      "item": "Beenie Hat",
+      "short": "hat.beenie",
+      "name": "Xmas Beenie",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3376643512",
+      "img": "https://images.steamusercontent.com/ugc/6288106014451529/4BC66F8B11301401C2CFE2F3DD64C1234D9D2B97/",
+      "tags": []
+    },
+    {
       "item": "Boonie Hat",
       "short": "hat.boonie",
       "name": "Fishing Hat (updated)",
@@ -2000,6 +2033,17 @@
       "code": "A",
       "id": "3848441223",
       "img": "https://images.steamusercontent.com/ugc/14132300619820739264/CA74C1F885CECB0875FFD9F99C6CA58894BC1AF1/",
+      "tags": []
+    },
+    {
+      "item": "PlayerWearable, Beenie Hat",
+      "short": "hat.beenie",
+      "name": "Christmas Beenie",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "815589254",
+      "img": "https://images.steamusercontent.com/ugc/177161245868675360/CD53F6D6A745313D0D6246BAA93A36B7076F0CA4/",
       "tags": []
     },
     {
