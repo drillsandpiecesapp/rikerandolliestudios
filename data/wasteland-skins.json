@@ -888,12 +888,166 @@
     {
       "item": "Hoodie",
       "short": "hoodie",
+      "name": "Black Alligator | Hoodie (v2) (Alpha)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3551487458",
+      "img": "https://images.steamusercontent.com/ugc/10413674348696698351/EE5F0B4426F5A3F14D0D50F1CF73B217BA789DAE/",
+      "tags": []
+    },
+    {
+      "item": "Hoodie",
+      "short": "hoodie",
+      "name": "Blood Dragon | Hoodie",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3845132842",
+      "img": "https://images.steamusercontent.com/ugc/11766151448967224119/BD6AC3263C24B8B0C8999339DA4167CEC7B940A6/",
+      "tags": []
+    },
+    {
+      "item": "Hoodie",
+      "short": "hoodie",
+      "name": "Chrome Religion | Hoodie",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3845067999",
+      "img": "https://images.steamusercontent.com/ugc/16045095480733529157/740F854CBAFB61A8D68B19733776DAD500099A73/",
+      "tags": []
+    },
+    {
+      "item": "Hoodie",
+      "short": "hoodie",
+      "name": "Ghillie Hoodie",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3031048156",
+      "img": "https://images.steamusercontent.com/ugc/2027237398695834910/7B9551950E9F29D416680CCEBA734E3D4477E206/",
+      "tags": []
+    },
+    {
+      "item": "Hoodie",
+      "short": "hoodie",
+      "name": "Gingerbread Express - Hoodie",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3846256209",
+      "img": "https://images.steamusercontent.com/ugc/13608791239559578359/428813D794BAC7609488E4A92D468DF77B31ADD9/",
+      "tags": []
+    },
+    {
+      "item": "Hoodie",
+      "short": "hoodie",
+      "name": "Hoodie | Darkness",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3598894469",
+      "img": "https://images.steamusercontent.com/ugc/17931083704300680828/02A6993BF2833A8C083CCE0ED1C0A740B17B3ADB/",
+      "tags": []
+    },
+    {
+      "item": "Hoodie",
+      "short": "hoodie",
+      "name": "Hoodie | VIsion",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3545971162",
+      "img": "https://images.steamusercontent.com/ugc/14069305380725161299/97F18CF35218F9DEE551B464F07710052CC8A636/",
+      "tags": []
+    },
+    {
+      "item": "Hoodie",
+      "short": "hoodie",
+      "name": "Jolly Hoodie",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3846277714",
+      "img": "https://images.steamusercontent.com/ugc/11895873820371021104/F50C8C45E46AEAC0FAC4F7CA30C91ABF9335AC68/",
+      "tags": []
+    },
+    {
+      "item": "Hoodie",
+      "short": "hoodie",
+      "name": "Jungle Raiders | Hoodie (Camo)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3471419376",
+      "img": "https://images.steamusercontent.com/ugc/11930919799833923/A53194A00F63F1958316F26A6BBE4EF8F0CCC345/",
+      "tags": []
+    },
+    {
+      "item": "Hoodie",
+      "short": "hoodie",
+      "name": "Night Ops Hoodie",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2940039868",
+      "img": "https://images.steamusercontent.com/ugc/1999072597867540802/6948BC6AB315985DD63EB66E486F4B4B7117FCB9/",
+      "tags": []
+    },
+    {
+      "item": "Hoodie",
+      "short": "hoodie",
+      "name": "Quantum Strike (GLOW)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3847507344",
+      "img": "https://images.steamusercontent.com/ugc/18196337381755872734/DB091F14B43124036C62108E9C2AA33FD1072A8A/",
+      "tags": []
+    },
+    {
+      "item": "Hoodie",
+      "short": "hoodie",
+      "name": "Red Suit hoodie",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3846915214",
+      "img": "https://images.steamusercontent.com/ugc/13309881978194398977/D9DC540375574F6836DF048BE166B22FA4F4643D/",
+      "tags": []
+    },
+    {
+      "item": "Hoodie",
+      "short": "hoodie",
       "name": "Rusty & Chill | Night Market Hoodie",
       "set": "free",
       "setName": "Base",
       "code": "Free",
       "id": "3843540760",
       "img": "https://images.steamusercontent.com/ugc/12479800214826821274/AAF25C9F8B2AC7DB7566979AABF508BDC48C36A9/",
+      "tags": []
+    },
+    {
+      "item": "Hoodie",
+      "short": "hoodie",
+      "name": "Twisted Metal Hoodie",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3810072629",
+      "img": "https://images.steamusercontent.com/ugc/9756483049760856281/151C64AFA6E378A647EF65B69F22155F4492B682/",
+      "tags": []
+    },
+    {
+      "item": "Hoodie",
+      "short": "hoodie",
+      "name": "Weihnachts/Christmas Hoodie",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3847460177",
+      "img": "https://images.steamusercontent.com/ugc/12486847886705148324/175D694C6732955A508E1DC2B17B0872F4E7B16F/",
       "tags": []
     },
     {
@@ -1780,17 +1934,6 @@
       "code": "A",
       "id": "3848406295",
       "img": "https://images.steamusercontent.com/ugc/13166039624364849899/088D5212EA5E8C39427C1A00879F5D946DAB3467/",
-      "tags": []
-    },
-    {
-      "item": "Hoodie",
-      "short": "hoodie",
-      "name": "Quantum Strike (GLOW)",
-      "set": "admin",
-      "setName": "Admin",
-      "code": "A",
-      "id": "3847507344",
-      "img": "https://images.steamusercontent.com/ugc/18196337381755872734/DB091F14B43124036C62108E9C2AA33FD1072A8A/",
       "tags": []
     },
     {
