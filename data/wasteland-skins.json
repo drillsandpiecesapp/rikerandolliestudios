@@ -215,6 +215,45 @@
       "tags": []
     },
     {
+      "item": "Wallpaper",
+      "short": "wallpaper.wall",
+      "name": "christmas1",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3380657047",
+      "img": "https://images.steamusercontent.com/ugc/43443618363990409/35CF7A65AA5D235DE04215D33959C8BBC55201A4/",
+      "tags": [
+        "Christmas"
+      ]
+    },
+    {
+      "item": "Wallpaper Wall",
+      "short": "wallpaper.wall",
+      "name": "Christmas",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3619664070",
+      "img": "https://images.steamusercontent.com/ugc/11432904028960098121/35EC6D7F5719B083D2313D1DD07BF6FCA02646B8/",
+      "tags": [
+        "Christmas"
+      ]
+    },
+    {
+      "item": "Wallpaper Wall",
+      "short": "wallpaper.wall",
+      "name": "ChristmasLights Wall",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3605810586",
+      "img": "https://images.steamusercontent.com/ugc/11560696395025721506/1AF1FF2808A9252929AAB630326F36874BB6C47A/",
+      "tags": [
+        "Christmas"
+      ]
+    },
+    {
       "item": "Wood Storage Box",
       "short": "box.wooden",
       "name": "RO Rustic Small Wood Box",
