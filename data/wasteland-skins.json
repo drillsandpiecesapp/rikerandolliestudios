@@ -1856,12 +1856,122 @@
     {
       "item": "Metal Chest Plate",
       "short": "metal.plate.torso",
+      "name": "Blood Dragon | MCP (Transparency)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3841235570",
+      "img": "https://images.steamusercontent.com/ugc/11688880040650089629/6699377298B476E0461FE5B7511B714E1809493A/",
+      "tags": []
+    },
+    {
+      "item": "Metal Chest Plate",
+      "short": "metal.plate.torso",
+      "name": "Chrome Runner | Metal Chest Plate (Transparent)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3768666116",
+      "img": "https://images.steamusercontent.com/ugc/12834405164467025064/CB132A7AF6B8F8B9AD9DDC151E57CA40B6FD0DE2/",
+      "tags": []
+    },
+    {
+      "item": "Metal Chest Plate",
+      "short": "metal.plate.torso",
       "name": "Driftline Chest Plate (Pink)",
       "set": "free",
       "setName": "Base",
       "code": "Free",
       "id": "3823835542",
       "img": "https://images.steamusercontent.com/ugc/12409029684397628500/0DFAB697193B6FA0C3F07A8E82BC0CA83906A1C6/",
+      "tags": []
+    },
+    {
+      "item": "Metal Chest Plate",
+      "short": "metal.plate.torso",
+      "name": "Flashbacks Chestplate",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3168854403",
+      "img": "https://images.steamusercontent.com/ugc/5983665599862480222/0EDC6B0E552BDE0AC9E9FAAD585519893A200676/",
+      "tags": []
+    },
+    {
+      "item": "Metal Chest Plate",
+      "short": "metal.plate.torso",
+      "name": "Gingerbread Express - Metal Chest Plate",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3846256079",
+      "img": "https://images.steamusercontent.com/ugc/16918542071107205096/CB98D9C9DA40BEC1FCFB2EE170409B329123A51B/",
+      "tags": []
+    },
+    {
+      "item": "Metal Chest Plate",
+      "short": "metal.plate.torso",
+      "name": "Holiday Spirit Metal Chest Plate",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3849920178",
+      "img": "https://images.steamusercontent.com/ugc/9429218929553733545/50A00335C651F4815A392D54BE2C53D56E9E2531/",
+      "tags": []
+    },
+    {
+      "item": "Metal Chest Plate",
+      "short": "metal.plate.torso",
+      "name": "Jungle Raiders | Chest Plate (Camo)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3467857871",
+      "img": "https://images.steamusercontent.com/ugc/11930285061477801/05E9E5894AB083F3153A16BCE7A4F6017E940DFA/",
+      "tags": []
+    },
+    {
+      "item": "Metal Chest Plate",
+      "short": "metal.plate.torso",
+      "name": "Jungle Raiders | Chest Plate (Camo) (with logo)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3467858287",
+      "img": "https://images.steamusercontent.com/ugc/11930285061480555/76BDA62304DBEB7569715D8FF4F0155B5E3BF6F0/",
+      "tags": []
+    },
+    {
+      "item": "Metal Chest Plate",
+      "short": "metal.plate.torso",
+      "name": "Metal Chest Plate | Darkness",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3602480836",
+      "img": "https://images.steamusercontent.com/ugc/14266430091081125159/5EA04B874BD3F890BFC4B7B358AD9EE0A6359D77/",
+      "tags": []
+    },
+    {
+      "item": "Metal Chest Plate",
+      "short": "metal.plate.torso",
+      "name": "Red Suit Chest",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3846916561",
+      "img": "https://images.steamusercontent.com/ugc/13182273837012289142/9F9A6B02DA51D453523C567A9FD3D5465ECF55E7/",
+      "tags": []
+    },
+    {
+      "item": "Metal Chest Plate",
+      "short": "metal.plate.torso",
+      "name": "Steelbound | Metal Chest Plate",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3848071878",
+      "img": "https://images.steamusercontent.com/ugc/13514585533871141958/420BC6584AA0582930F9A42ECC8FDA704A0EA996/",
       "tags": []
     },
     {
