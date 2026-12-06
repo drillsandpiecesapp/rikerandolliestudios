@@ -842,6 +842,28 @@
       "tags": []
     },
     {
+      "item": "Deployable, Reactive Target",
+      "short": "target.reactive",
+      "name": "Reactive Darts",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "791209537",
+      "img": "https://images.steamusercontent.com/ugc/204179500275570636/7FE8DE1087BC3DB6BD3BF019C09D2FBCEA298701/",
+      "tags": []
+    },
+    {
+      "item": "Deployable, Reactive Target",
+      "short": "target.reactive",
+      "name": "Rusty Tritium Skull Reactive Target",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "799578291",
+      "img": "https://images.steamusercontent.com/ugc/254845729780787876/A7B8090A0C159D024832A35364D820EB26A50A74/",
+      "tags": []
+    },
+    {
       "item": "Fridge",
       "short": "fridge",
       "name": "RO Farmhouse Fridge",
@@ -2588,6 +2610,160 @@
       "code": "Free",
       "id": "1356662935",
       "img": "https://images.steamusercontent.com/ugc/922550877944552076/E1559C680C6547856DD79D760231526BE6F90488/",
+      "tags": []
+    },
+    {
+      "item": "Reactive Target",
+      "short": "target.reactive",
+      "name": "brown Bear Target",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3849985984",
+      "img": "https://images.steamusercontent.com/ugc/13653770981404792603/70A55517C94A92D14ABB6D1F1B160ED5FDE4D71B/",
+      "tags": []
+    },
+    {
+      "item": "Reactive Target",
+      "short": "target.reactive",
+      "name": "Chicken Target",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3849990757",
+      "img": "https://images.steamusercontent.com/ugc/14090572799120378733/95C33133F748D0A4E28F93AA78F0B9D4F896D0A1/",
+      "tags": []
+    },
+    {
+      "item": "Reactive Target",
+      "short": "target.reactive",
+      "name": "Panther Target",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3849993634",
+      "img": "https://images.steamusercontent.com/ugc/15751081814860210369/9EBCFC797674711CBECBC415088B3007B028558B/",
+      "tags": []
+    },
+    {
+      "item": "Reactive Target",
+      "short": "target.reactive",
+      "name": "Pookie Target",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2951781520",
+      "img": "https://images.steamusercontent.com/ugc/2065503408419042477/3751BB19A5BBAE69B84A319D6877F275862E871D/",
+      "tags": []
+    },
+    {
+      "item": "Reactive Target",
+      "short": "target.reactive",
+      "name": "Squirrel Target",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3849998999",
+      "img": "https://images.steamusercontent.com/ugc/11411352436829182064/84EB41C8DA668B00A303B5DD4E5BFEE62C0877D5/",
+      "tags": []
+    },
+    {
+      "item": "Reactive Target",
+      "short": "target.reactive",
+      "name": "Traditional Straw Archery Target",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3416165609",
+      "img": "https://images.steamusercontent.com/ugc/1789580518036140/444B51F2A1C54F2EA80698852DFE87B805EA8C20/",
+      "tags": []
+    },
+    {
+      "item": "Revolver",
+      "short": "pistol.revolver",
+      "name": "Butterfly Revolver (Blue)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3848887881",
+      "img": "https://images.steamusercontent.com/ugc/11236428136210463329/7B3732021A63D470F170918E538AC60792AE20B4/",
+      "tags": []
+    },
+    {
+      "item": "Revolver",
+      "short": "pistol.revolver",
+      "name": "Dead Man's Revolver",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "1859008318",
+      "img": "https://images.steamusercontent.com/ugc/784112295308199719/0E9BD6C9C2B27A681D806C31F4F57EDE114A05A5/",
+      "tags": []
+    },
+    {
+      "item": "Revolver",
+      "short": "pistol.revolver",
+      "name": "Fish Revolver (Cut Sights)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3670829024",
+      "img": "https://images.steamusercontent.com/ugc/9354551800610103578/CEDC021C8C9784F7628034F09567D7E8BE4C0B09/",
+      "tags": []
+    },
+    {
+      "item": "Revolver",
+      "short": "pistol.revolver",
+      "name": "Hellraiser Revolver",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "1858933880",
+      "img": "https://images.steamusercontent.com/ugc/770601009124098756/C1D5FD0869D7CF3C59C827B07F96AC46BEB16275/",
+      "tags": []
+    },
+    {
+      "item": "Revolver",
+      "short": "pistol.revolver",
+      "name": "Injector V2 | Revolver (Cut Sights) (Silver)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3845177182",
+      "img": "https://images.steamusercontent.com/ugc/12573687848721763904/A3D1B121425076D11368F07B8D85735362AF6625/",
+      "tags": []
+    },
+    {
+      "item": "Revolver",
+      "short": "pistol.revolver",
+      "name": "Isoparam | Revolver",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3848846160",
+      "img": "https://images.steamusercontent.com/ugc/12779671172541866945/CBCB8DADE8005074104BC10E18E0E5C9170667D5/",
+      "tags": []
+    },
+    {
+      "item": "Revolver",
+      "short": "pistol.revolver",
+      "name": "Revolver | Pirate (Cut Sights v2)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3813483021",
+      "img": "https://images.steamusercontent.com/ugc/15739998743577005713/21786736D83E8DE8542F7EDECE0F09E5DA7D9F23/",
+      "tags": []
+    },
+    {
+      "item": "Revolver",
+      "short": "pistol.revolver",
+      "name": "Super Star | Revolver (NoStock) (Cut Sights)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3848149933",
+      "img": "https://images.steamusercontent.com/ugc/16812533066822870219/4DB8D138A425705733E9788E5A28E347E85BB2BD/",
       "tags": []
     },
     {
