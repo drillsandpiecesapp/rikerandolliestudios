@@ -1755,6 +1755,105 @@
       "tags": []
     },
     {
+      "item": "M249",
+      "short": "lmg.m249",
+      "name": "Art",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3851188757",
+      "img": "https://images.steamusercontent.com/ugc/17690593750642164547/46BDB2D6EB4750774873F8B3CBB7EE6C4929CBD4/",
+      "tags": []
+    },
+    {
+      "item": "M249",
+      "short": "lmg.m249",
+      "name": "Black White M249 Glow",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2557009555",
+      "img": "https://images.steamusercontent.com/ugc/1705160412277801349/E9B1B4AE233A5232AFC7A9C2A8D6540DBC428D92/",
+      "tags": []
+    },
+    {
+      "item": "M249",
+      "short": "lmg.m249",
+      "name": "Carbon M249",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2379188494",
+      "img": "https://images.steamusercontent.com/ugc/1760313650390555392/EDD40A36F62C959B19B0B28AFD70B3627FCDA75D/",
+      "tags": []
+    },
+    {
+      "item": "M249",
+      "short": "lmg.m249",
+      "name": "Cold Warrior M249",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2427506400",
+      "img": "https://images.steamusercontent.com/ugc/1761443716551743952/D36A5E12ECBA68EA208C84B55D0C4104CFEC303C/",
+      "tags": []
+    },
+    {
+      "item": "M249",
+      "short": "lmg.m249",
+      "name": "étoile",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3850630035",
+      "img": "https://images.steamusercontent.com/ugc/10676775627503480992/8DD944FBD9C3A230564258F300DC1D33B5C1C210/",
+      "tags": []
+    },
+    {
+      "item": "M249",
+      "short": "lmg.m249",
+      "name": "Glowing Starry Night M249",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2963834905",
+      "img": "https://images.steamusercontent.com/ugc/2065505289720514064/180D0681F018BF0C263D4E48F19349EE4D7B64AC/",
+      "tags": []
+    },
+    {
+      "item": "M249",
+      "short": "lmg.m249",
+      "name": "INOX",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2875682615",
+      "img": "https://images.steamusercontent.com/ugc/1880841154182581651/00D1DF6AADA1A7BE53406E0E8128DC609FBF9C25/",
+      "tags": []
+    },
+    {
+      "item": "M249",
+      "short": "lmg.m249",
+      "name": "Shatered M249",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2365289157",
+      "img": "https://images.steamusercontent.com/ugc/1769319688936041663/CFBDFF1C24A91F30E9C10C03358BEF31BB5020E3/",
+      "tags": []
+    },
+    {
+      "item": "M249",
+      "short": "lmg.m249",
+      "name": "TOXIC CHROME (GLOW)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3846867382",
+      "img": "https://images.steamusercontent.com/ugc/15960405765870478144/F2B7793BCF21BEBCFD5B1678C488F8B1578F4235/",
+      "tags": []
+    },
+    {
       "item": "Metal Chest Plate",
       "short": "metal.plate.torso",
       "name": "Driftline Chest Plate (Pink)",
