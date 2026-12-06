@@ -46,7 +46,8 @@
       "setName": "Base",
       "code": "Free",
       "id": "3847609353",
-      "img": "https://images.steamusercontent.com/ugc/12862507877457775540/6A58F430255DF805E40693E2045B17678F0C8447/"
+      "img": "https://images.steamusercontent.com/ugc/12862507877457775540/6A58F430255DF805E40693E2045B17678F0C8447/",
+      "tags": []
     },
     {
       "item": "Fridge",
@@ -56,7 +57,8 @@
       "setName": "Base",
       "code": "Free",
       "id": "3850633768",
-      "img": "https://images.steamusercontent.com/ugc/13946260212822135053/2D682D63ED2AA471C4E65AFBC2B80A1FB9B9C1BD/"
+      "img": "https://images.steamusercontent.com/ugc/13946260212822135053/2D682D63ED2AA471C4E65AFBC2B80A1FB9B9C1BD/",
+      "tags": []
     },
     {
       "item": "Furnace",
@@ -66,7 +68,8 @@
       "setName": "Base",
       "code": "Free",
       "id": "3850407392",
-      "img": "https://images.steamusercontent.com/ugc/18223787567923698394/E29D0D07F108A1DB018617C5CC0CDDC7F4303825/"
+      "img": "https://images.steamusercontent.com/ugc/18223787567923698394/E29D0D07F108A1DB018617C5CC0CDDC7F4303825/",
+      "tags": []
     },
     {
       "item": "Garage Door",
@@ -76,7 +79,8 @@
       "setName": "Base",
       "code": "Free",
       "id": "3847603728",
-      "img": "https://images.steamusercontent.com/ugc/12067831439754041493/7108A4A46C095D8183270FD5A1728D9C0F83D81F/"
+      "img": "https://images.steamusercontent.com/ugc/12067831439754041493/7108A4A46C095D8183270FD5A1728D9C0F83D81F/",
+      "tags": []
     },
     {
       "item": "Garage Door",
@@ -86,7 +90,8 @@
       "setName": "Base",
       "code": "Free",
       "id": "3848914165",
-      "img": "https://images.steamusercontent.com/ugc/10154164832516340627/59CFA8270C708A7EB065E6868875F64CB6EEC8E3/"
+      "img": "https://images.steamusercontent.com/ugc/10154164832516340627/59CFA8270C708A7EB065E6868875F64CB6EEC8E3/",
+      "tags": []
     },
     {
       "item": "Hoodie",
@@ -96,7 +101,8 @@
       "setName": "Base",
       "code": "Free",
       "id": "3843540760",
-      "img": "https://images.steamusercontent.com/ugc/12479800214826821274/AAF25C9F8B2AC7DB7566979AABF508BDC48C36A9/"
+      "img": "https://images.steamusercontent.com/ugc/12479800214826821274/AAF25C9F8B2AC7DB7566979AABF508BDC48C36A9/",
+      "tags": []
     },
     {
       "item": "Large Wood Box",
@@ -106,7 +112,8 @@
       "setName": "Base",
       "code": "Free",
       "id": "3850616893",
-      "img": "https://images.steamusercontent.com/ugc/13254579947250423856/45AB2B0A4F7EFE662DD424516BD3E8B5ED12C0AD/"
+      "img": "https://images.steamusercontent.com/ugc/13254579947250423856/45AB2B0A4F7EFE662DD424516BD3E8B5ED12C0AD/",
+      "tags": []
     },
     {
       "item": "Metal Chest Plate",
@@ -116,7 +123,8 @@
       "setName": "Base",
       "code": "Free",
       "id": "3823835542",
-      "img": "https://images.steamusercontent.com/ugc/12409029684397628500/0DFAB697193B6FA0C3F07A8E82BC0CA83906A1C6/"
+      "img": "https://images.steamusercontent.com/ugc/12409029684397628500/0DFAB697193B6FA0C3F07A8E82BC0CA83906A1C6/",
+      "tags": []
     },
     {
       "item": "Metal Facemask",
@@ -126,7 +134,8 @@
       "setName": "Base",
       "code": "Free",
       "id": "3823835517",
-      "img": "https://images.steamusercontent.com/ugc/12881775694490214868/92A2DB2071B450C19E607F161699B6E4DCD6E382/"
+      "img": "https://images.steamusercontent.com/ugc/12881775694490214868/92A2DB2071B450C19E607F161699B6E4DCD6E382/",
+      "tags": []
     },
     {
       "item": "Roadsign Pants",
@@ -136,7 +145,8 @@
       "setName": "Base",
       "code": "Free",
       "id": "3823835625",
-      "img": "https://images.steamusercontent.com/ugc/12066739516052065003/B5AA31F46EE023F3E73C827F5346B9DCCBC04747/"
+      "img": "https://images.steamusercontent.com/ugc/12066739516052065003/B5AA31F46EE023F3E73C827F5346B9DCCBC04747/",
+      "tags": []
     },
     {
       "item": "Salvaged Axe",
@@ -146,7 +156,8 @@
       "setName": "Base",
       "code": "Free",
       "id": "3829911366",
-      "img": "https://images.steamusercontent.com/ugc/12682643457918069740/6EF1A78A4FD7B05CB44BE9C0290C4779F5D2F96B/"
+      "img": "https://images.steamusercontent.com/ugc/12682643457918069740/6EF1A78A4FD7B05CB44BE9C0290C4779F5D2F96B/",
+      "tags": []
     },
     {
       "item": "Sandbag Barricade",
@@ -156,7 +167,8 @@
       "setName": "Base",
       "code": "Free",
       "id": "3848408082",
-      "img": "https://images.steamusercontent.com/ugc/11988662954768835679/69E1E11552DCF9CA92C0B86EBED22DC5074EC6BF/"
+      "img": "https://images.steamusercontent.com/ugc/11988662954768835679/69E1E11552DCF9CA92C0B86EBED22DC5074EC6BF/",
+      "tags": []
     },
     {
       "item": "Sheet Metal Door",
@@ -166,7 +178,8 @@
       "setName": "Base",
       "code": "Free",
       "id": "3847608125",
-      "img": "https://images.steamusercontent.com/ugc/12676521174430066997/2B7E1AF73E03F753825A6C71E572BABCF8E9C148/"
+      "img": "https://images.steamusercontent.com/ugc/12676521174430066997/2B7E1AF73E03F753825A6C71E572BABCF8E9C148/",
+      "tags": []
     },
     {
       "item": "Sheet Metal Double Door",
@@ -176,7 +189,8 @@
       "setName": "Base",
       "code": "Free",
       "id": "3847611346",
-      "img": "https://images.steamusercontent.com/ugc/16632893333429338289/7FDFA010C779E024035605E8530F049776A32404/"
+      "img": "https://images.steamusercontent.com/ugc/16632893333429338289/7FDFA010C779E024035605E8530F049776A32404/",
+      "tags": []
     },
     {
       "item": "Small Backpack",
@@ -186,7 +200,8 @@
       "setName": "Base",
       "code": "Free",
       "id": "3824243688",
-      "img": "https://images.steamusercontent.com/ugc/17652345674720800304/39F08DF877110CB8668FE8641FF2A3C06C15F03B/"
+      "img": "https://images.steamusercontent.com/ugc/17652345674720800304/39F08DF877110CB8668FE8641FF2A3C06C15F03B/",
+      "tags": []
     },
     {
       "item": "Tactical Gloves",
@@ -196,7 +211,8 @@
       "setName": "Base",
       "code": "Free",
       "id": "3823835709",
-      "img": "https://images.steamusercontent.com/ugc/12664948238699586278/56AF99B7EB4A25ECE38E9864F9C7ED84B18CC655/"
+      "img": "https://images.steamusercontent.com/ugc/12664948238699586278/56AF99B7EB4A25ECE38E9864F9C7ED84B18CC655/",
+      "tags": []
     },
     {
       "item": "Wood Storage Box",
@@ -206,7 +222,8 @@
       "setName": "Base",
       "code": "Free",
       "id": "3850617547",
-      "img": "https://images.steamusercontent.com/ugc/17894956186849441491/0DC82CCD5432642659555A7826C41294C0C3C21D/"
+      "img": "https://images.steamusercontent.com/ugc/17894956186849441491/0DC82CCD5432642659555A7826C41294C0C3C21D/",
+      "tags": []
     },
     {
       "item": "Work Boots",
@@ -216,7 +233,8 @@
       "setName": "Base",
       "code": "Free",
       "id": "3823835736",
-      "img": "https://images.steamusercontent.com/ugc/12154830533012513779/FEB244259C732030AF59E81438D41397C5FA4FEF/"
+      "img": "https://images.steamusercontent.com/ugc/12154830533012513779/FEB244259C732030AF59E81438D41397C5FA4FEF/",
+      "tags": []
     },
     {
       "item": "AK47",
@@ -226,7 +244,8 @@
       "setName": "Wastelander",
       "code": "W",
       "id": "3820507224",
-      "img": "https://images.steamusercontent.com/ugc/12496695519474329335/69752EA2A3ECC05BBF3A1C9362E2151677A0EB5A/"
+      "img": "https://images.steamusercontent.com/ugc/12496695519474329335/69752EA2A3ECC05BBF3A1C9362E2151677A0EB5A/",
+      "tags": []
     },
     {
       "item": "Hoodie",
@@ -236,7 +255,8 @@
       "setName": "Wastelander",
       "code": "W",
       "id": "3820506792",
-      "img": "https://images.steamusercontent.com/ugc/14643194974379743932/91BA0403ABA278B9C6796C93D85CA1D568A6D446/"
+      "img": "https://images.steamusercontent.com/ugc/14643194974379743932/91BA0403ABA278B9C6796C93D85CA1D568A6D446/",
+      "tags": []
     },
     {
       "item": "Metal Chest Plate",
@@ -246,7 +266,8 @@
       "setName": "Wastelander",
       "code": "W",
       "id": "3820506683",
-      "img": "https://images.steamusercontent.com/ugc/18062846240639029065/AF21973E48BC3D7681DA70E8605453C849D780E9/"
+      "img": "https://images.steamusercontent.com/ugc/18062846240639029065/AF21973E48BC3D7681DA70E8605453C849D780E9/",
+      "tags": []
     },
     {
       "item": "Metal Facemask",
@@ -256,7 +277,8 @@
       "setName": "Wastelander",
       "code": "W",
       "id": "3820506578",
-      "img": "https://images.steamusercontent.com/ugc/9411446808279481494/5D4AB9C98F6152E6F9697767EB8C7A55DC856EBD/"
+      "img": "https://images.steamusercontent.com/ugc/9411446808279481494/5D4AB9C98F6152E6F9697767EB8C7A55DC856EBD/",
+      "tags": []
     },
     {
       "item": "Pants",
@@ -266,7 +288,8 @@
       "setName": "Wastelander",
       "code": "W",
       "id": "3820506885",
-      "img": "https://images.steamusercontent.com/ugc/9632660495538558991/4692E77848893140584A8CE559E1863ECA6026D9/"
+      "img": "https://images.steamusercontent.com/ugc/9632660495538558991/4692E77848893140584A8CE559E1863ECA6026D9/",
+      "tags": []
     },
     {
       "item": "Work Boots",
@@ -276,7 +299,8 @@
       "setName": "Wastelander",
       "code": "W",
       "id": "3820507114",
-      "img": "https://images.steamusercontent.com/ugc/16801751862575249964/AF72A4EF462D92D45766BDE9EEBAAFB050BB0D7B/"
+      "img": "https://images.steamusercontent.com/ugc/16801751862575249964/AF72A4EF462D92D45766BDE9EEBAAFB050BB0D7B/",
+      "tags": []
     },
     {
       "item": "AK47",
@@ -286,7 +310,8 @@
       "setName": "Tracker",
       "code": "T",
       "id": "3820626959",
-      "img": "https://images.steamusercontent.com/ugc/17277416780959064641/3E45FA443F1178B7EBD14D40288F21752F33D801/"
+      "img": "https://images.steamusercontent.com/ugc/17277416780959064641/3E45FA443F1178B7EBD14D40288F21752F33D801/",
+      "tags": []
     },
     {
       "item": "Hoodie",
@@ -296,7 +321,8 @@
       "setName": "Tracker",
       "code": "T",
       "id": "3820616322",
-      "img": "https://images.steamusercontent.com/ugc/13061511161215441846/B991288274CE0379E6824B14D3D96D852A8FE140/"
+      "img": "https://images.steamusercontent.com/ugc/13061511161215441846/B991288274CE0379E6824B14D3D96D852A8FE140/",
+      "tags": []
     },
     {
       "item": "Metal Chest Plate",
@@ -306,7 +332,8 @@
       "setName": "Tracker",
       "code": "T",
       "id": "3820616175",
-      "img": "https://images.steamusercontent.com/ugc/16529490768699260367/14E8A2C3CC38CA25B8E82EF91D37D191BEBC396F/"
+      "img": "https://images.steamusercontent.com/ugc/16529490768699260367/14E8A2C3CC38CA25B8E82EF91D37D191BEBC396F/",
+      "tags": []
     },
     {
       "item": "Metal Facemask",
@@ -316,7 +343,8 @@
       "setName": "Tracker",
       "code": "T",
       "id": "3820616006",
-      "img": "https://images.steamusercontent.com/ugc/16405725691339336047/3E6C360E4264F2BD9A2A1F31E162B11D332B8FBE/"
+      "img": "https://images.steamusercontent.com/ugc/16405725691339336047/3E6C360E4264F2BD9A2A1F31E162B11D332B8FBE/",
+      "tags": []
     },
     {
       "item": "Pants",
@@ -326,7 +354,8 @@
       "setName": "Tracker",
       "code": "T",
       "id": "3820616508",
-      "img": "https://images.steamusercontent.com/ugc/10033417323980178443/C6EF9A754441A3B3B0708B9016F6D8AC9F5AC0CD/"
+      "img": "https://images.steamusercontent.com/ugc/10033417323980178443/C6EF9A754441A3B3B0708B9016F6D8AC9F5AC0CD/",
+      "tags": []
     },
     {
       "item": "Roadsign Pants",
@@ -336,7 +365,8 @@
       "setName": "Tracker",
       "code": "T",
       "id": "3820616693",
-      "img": "https://images.steamusercontent.com/ugc/15287709826916191197/FCE11BBD1B5502173B7E3C74E39D06923191AC97/"
+      "img": "https://images.steamusercontent.com/ugc/15287709826916191197/FCE11BBD1B5502173B7E3C74E39D06923191AC97/",
+      "tags": []
     },
     {
       "item": "Tactical Gloves",
@@ -346,7 +376,8 @@
       "setName": "Tracker",
       "code": "T",
       "id": "3820616813",
-      "img": "https://images.steamusercontent.com/ugc/15942022404669613852/AE77B2A375086F006B0AF9954F906D37C027F0D4/"
+      "img": "https://images.steamusercontent.com/ugc/15942022404669613852/AE77B2A375086F006B0AF9954F906D37C027F0D4/",
+      "tags": []
     },
     {
       "item": "Work Boots",
@@ -356,7 +387,8 @@
       "setName": "Tracker",
       "code": "T",
       "id": "3820616925",
-      "img": "https://images.steamusercontent.com/ugc/9958533957516338817/5377448451B9142CEC5D16A9CA89A9484E7103F4/"
+      "img": "https://images.steamusercontent.com/ugc/9958533957516338817/5377448451B9142CEC5D16A9CA89A9484E7103F4/",
+      "tags": []
     },
     {
       "item": "Armored Door",
@@ -366,7 +398,8 @@
       "setName": "Hound",
       "code": "H",
       "id": "3839051485",
-      "img": "https://images.steamusercontent.com/ugc/16335284563380476703/553C9A4A14A0C037540F33BC9722652439C05610/"
+      "img": "https://images.steamusercontent.com/ugc/16335284563380476703/553C9A4A14A0C037540F33BC9722652439C05610/",
+      "tags": []
     },
     {
       "item": "Hoodie",
@@ -376,7 +409,8 @@
       "setName": "Hound",
       "code": "H",
       "id": "3824400453",
-      "img": "https://images.steamusercontent.com/ugc/17716537074834119021/0D229439C5F7F2C4BA6DAC0F3A067FB2805BA6FB/"
+      "img": "https://images.steamusercontent.com/ugc/17716537074834119021/0D229439C5F7F2C4BA6DAC0F3A067FB2805BA6FB/",
+      "tags": []
     },
     {
       "item": "Metal Chest Plate",
@@ -386,7 +420,8 @@
       "setName": "Hound",
       "code": "H",
       "id": "3824400321",
-      "img": "https://images.steamusercontent.com/ugc/16129665519924575603/AF0005DB72EBF8D29D85F97A3B8F0AB59162EDF0/"
+      "img": "https://images.steamusercontent.com/ugc/16129665519924575603/AF0005DB72EBF8D29D85F97A3B8F0AB59162EDF0/",
+      "tags": []
     },
     {
       "item": "Metal Facemask",
@@ -396,7 +431,8 @@
       "setName": "Hound",
       "code": "H",
       "id": "3824400180",
-      "img": "https://images.steamusercontent.com/ugc/13922909652974264394/33E05E039B689D0E427CE63C5187D7ED1BEB49E8/"
+      "img": "https://images.steamusercontent.com/ugc/13922909652974264394/33E05E039B689D0E427CE63C5187D7ED1BEB49E8/",
+      "tags": []
     },
     {
       "item": "Pants",
@@ -406,7 +442,8 @@
       "setName": "Hound",
       "code": "H",
       "id": "3824400564",
-      "img": "https://images.steamusercontent.com/ugc/15466483163732439198/92D3C245A9EFE9145C84BEC62AA362B7B6C5E6D7/"
+      "img": "https://images.steamusercontent.com/ugc/15466483163732439198/92D3C245A9EFE9145C84BEC62AA362B7B6C5E6D7/",
+      "tags": []
     },
     {
       "item": "Roadsign Pants",
@@ -416,7 +453,8 @@
       "setName": "Hound",
       "code": "H",
       "id": "3824400702",
-      "img": "https://images.steamusercontent.com/ugc/9362379061185054096/032F6A9BF326CED0819E3694861BA2FC48B2976F/"
+      "img": "https://images.steamusercontent.com/ugc/9362379061185054096/032F6A9BF326CED0819E3694861BA2FC48B2976F/",
+      "tags": []
     },
     {
       "item": "Tactical Gloves",
@@ -426,7 +464,8 @@
       "setName": "Hound",
       "code": "H",
       "id": "3824400835",
-      "img": "https://images.steamusercontent.com/ugc/15998039092936861849/A040789C43C3E0685AB9C81D0D102441AFF11515/"
+      "img": "https://images.steamusercontent.com/ugc/15998039092936861849/A040789C43C3E0685AB9C81D0D102441AFF11515/",
+      "tags": []
     },
     {
       "item": "Work Boots",
@@ -436,7 +475,8 @@
       "setName": "Hound",
       "code": "H",
       "id": "3824400941",
-      "img": "https://images.steamusercontent.com/ugc/12858137324602777191/EE448E241A0A46DA0FFB9DDB2A0656073410AC80/"
+      "img": "https://images.steamusercontent.com/ugc/12858137324602777191/EE448E241A0A46DA0FFB9DDB2A0656073410AC80/",
+      "tags": []
     },
     {
       "item": "AK47",
@@ -446,7 +486,8 @@
       "setName": "Pack Leader",
       "code": "PL",
       "id": "3824277693",
-      "img": "https://images.steamusercontent.com/ugc/17912011274273351238/E68DFD2BC0F7FD30F51EE0E1BD713F43A3814941/"
+      "img": "https://images.steamusercontent.com/ugc/17912011274273351238/E68DFD2BC0F7FD30F51EE0E1BD713F43A3814941/",
+      "tags": []
     },
     {
       "item": "AK47",
@@ -456,7 +497,8 @@
       "setName": "Pack Leader",
       "code": "PL",
       "id": "3820506476",
-      "img": "https://images.steamusercontent.com/ugc/14210646198152500953/FC80854B8A376805ACF65AC1920CCD03F3EA44F8/"
+      "img": "https://images.steamusercontent.com/ugc/14210646198152500953/FC80854B8A376805ACF65AC1920CCD03F3EA44F8/",
+      "tags": []
     },
     {
       "item": "Chair",
@@ -466,7 +508,8 @@
       "setName": "Pack Leader",
       "code": "PL",
       "id": "3838494659",
-      "img": "https://images.steamusercontent.com/ugc/13574936273296822724/BBFE09BB18F598E03A2A122265A07E36313A44A3/"
+      "img": "https://images.steamusercontent.com/ugc/13574936273296822724/BBFE09BB18F598E03A2A122265A07E36313A44A3/",
+      "tags": []
     },
     {
       "item": "Hoodie",
@@ -476,7 +519,8 @@
       "setName": "Pack Leader",
       "code": "PL",
       "id": "3824276923",
-      "img": "https://images.steamusercontent.com/ugc/17716878006825252908/63F66F41D7C4E90910CF9A45F2CBF2D6BF1C7F98/"
+      "img": "https://images.steamusercontent.com/ugc/17716878006825252908/63F66F41D7C4E90910CF9A45F2CBF2D6BF1C7F98/",
+      "tags": []
     },
     {
       "item": "Hoodie",
@@ -486,7 +530,8 @@
       "setName": "Pack Leader",
       "code": "PL",
       "id": "3820506035",
-      "img": "https://images.steamusercontent.com/ugc/13333228593062555882/B079DCFD90A57468757CC09625C3784CBEAAD4C6/"
+      "img": "https://images.steamusercontent.com/ugc/13333228593062555882/B079DCFD90A57468757CC09625C3784CBEAAD4C6/",
+      "tags": []
     },
     {
       "item": "Metal Chest Plate",
@@ -496,7 +541,8 @@
       "setName": "Pack Leader",
       "code": "PL",
       "id": "3824276723",
-      "img": "https://images.steamusercontent.com/ugc/12262782763229375810/BF728312040C8F5B10FC9A1C3906CA0966800377/"
+      "img": "https://images.steamusercontent.com/ugc/12262782763229375810/BF728312040C8F5B10FC9A1C3906CA0966800377/",
+      "tags": []
     },
     {
       "item": "Metal Chest Plate",
@@ -506,7 +552,8 @@
       "setName": "Pack Leader",
       "code": "PL",
       "id": "3820505899",
-      "img": "https://images.steamusercontent.com/ugc/16312907809344403491/A825905D8678A2C8D8C4061E523B02E667A25CEC/"
+      "img": "https://images.steamusercontent.com/ugc/16312907809344403491/A825905D8678A2C8D8C4061E523B02E667A25CEC/",
+      "tags": []
     },
     {
       "item": "Metal Facemask",
@@ -516,7 +563,8 @@
       "setName": "Pack Leader",
       "code": "PL",
       "id": "3824276556",
-      "img": "https://images.steamusercontent.com/ugc/17881217550793505759/20411C862EFB4BB08CE827F66F68D453F25454EE/"
+      "img": "https://images.steamusercontent.com/ugc/17881217550793505759/20411C862EFB4BB08CE827F66F68D453F25454EE/",
+      "tags": []
     },
     {
       "item": "Metal Facemask",
@@ -526,7 +574,8 @@
       "setName": "Pack Leader",
       "code": "PL",
       "id": "3820505808",
-      "img": "https://images.steamusercontent.com/ugc/17975044053836303447/D114DC7AC20807DAE56FC0D5E88A8217E23E3B65/"
+      "img": "https://images.steamusercontent.com/ugc/17975044053836303447/D114DC7AC20807DAE56FC0D5E88A8217E23E3B65/",
+      "tags": []
     },
     {
       "item": "Pants",
@@ -536,7 +585,8 @@
       "setName": "Pack Leader",
       "code": "PL",
       "id": "3824277064",
-      "img": "https://images.steamusercontent.com/ugc/12933803740691112884/7A6D4FBBE745A28DE54DB8EBFF815654313146A4/"
+      "img": "https://images.steamusercontent.com/ugc/12933803740691112884/7A6D4FBBE745A28DE54DB8EBFF815654313146A4/",
+      "tags": []
     },
     {
       "item": "Pants",
@@ -546,7 +596,8 @@
       "setName": "Pack Leader",
       "code": "PL",
       "id": "3820506145",
-      "img": "https://images.steamusercontent.com/ugc/17587157260846840537/17B2C3D8ED9E314C788C24B681CDB28162607292/"
+      "img": "https://images.steamusercontent.com/ugc/17587157260846840537/17B2C3D8ED9E314C788C24B681CDB28162607292/",
+      "tags": []
     },
     {
       "item": "Roadsign Pants",
@@ -556,7 +607,8 @@
       "setName": "Pack Leader",
       "code": "PL",
       "id": "3824277229",
-      "img": "https://images.steamusercontent.com/ugc/18277778219856645429/32274A980F878EA63F7D918BE23CAD03662B1B1C/"
+      "img": "https://images.steamusercontent.com/ugc/18277778219856645429/32274A980F878EA63F7D918BE23CAD03662B1B1C/",
+      "tags": []
     },
     {
       "item": "Tactical Gloves",
@@ -566,7 +618,8 @@
       "setName": "Pack Leader",
       "code": "PL",
       "id": "3824277399",
-      "img": "https://images.steamusercontent.com/ugc/14145339287437240609/54CCF6E7EF5F6EF04FBC4E8C0A31E23BCD009A77/"
+      "img": "https://images.steamusercontent.com/ugc/14145339287437240609/54CCF6E7EF5F6EF04FBC4E8C0A31E23BCD009A77/",
+      "tags": []
     },
     {
       "item": "Tactical Gloves",
@@ -576,7 +629,8 @@
       "setName": "Pack Leader",
       "code": "PL",
       "id": "3820506256",
-      "img": "https://images.steamusercontent.com/ugc/14688019949530736258/E4F9C2777558B0A0A3CC6BADB19EA266BCF61307/"
+      "img": "https://images.steamusercontent.com/ugc/14688019949530736258/E4F9C2777558B0A0A3CC6BADB19EA266BCF61307/",
+      "tags": []
     },
     {
       "item": "Work Boots",
@@ -586,7 +640,8 @@
       "setName": "Pack Leader",
       "code": "PL",
       "id": "3824277532",
-      "img": "https://images.steamusercontent.com/ugc/15395870112916454920/C0B26104EED388BD0C688B537E3E39F1DD2CCC10/"
+      "img": "https://images.steamusercontent.com/ugc/15395870112916454920/C0B26104EED388BD0C688B537E3E39F1DD2CCC10/",
+      "tags": []
     },
     {
       "item": "Work Boots",
@@ -596,7 +651,8 @@
       "setName": "Pack Leader",
       "code": "PL",
       "id": "3820506370",
-      "img": "https://images.steamusercontent.com/ugc/13432072691193159683/93F85C9C1BFC54078437C656B14993AD271B285A/"
+      "img": "https://images.steamusercontent.com/ugc/13432072691193159683/93F85C9C1BFC54078437C656B14993AD271B285A/",
+      "tags": []
     },
     {
       "item": "Armored Door",
@@ -606,7 +662,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3850406019",
-      "img": "https://images.steamusercontent.com/ugc/12713362855669075682/B5F7BE1EA6850DD3FD24602D4E68CB3838D5787D/"
+      "img": "https://images.steamusercontent.com/ugc/12713362855669075682/B5F7BE1EA6850DD3FD24602D4E68CB3838D5787D/",
+      "tags": []
     },
     {
       "item": "Armored Door",
@@ -616,7 +673,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3850410082",
-      "img": "https://images.steamusercontent.com/ugc/13977326752544017115/856C4297F2A3A0DE24B4EF858F11ABB073B5CE9F/"
+      "img": "https://images.steamusercontent.com/ugc/13977326752544017115/856C4297F2A3A0DE24B4EF858F11ABB073B5CE9F/",
+      "tags": []
     },
     {
       "item": "Bearskin Rug",
@@ -626,7 +684,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3831261014",
-      "img": "https://images.steamusercontent.com/ugc/16326719060189903130/63AC5DF7608A011DE02314BD0BAC9148C552B68F/"
+      "img": "https://images.steamusercontent.com/ugc/16326719060189903130/63AC5DF7608A011DE02314BD0BAC9148C552B68F/",
+      "tags": []
     },
     {
       "item": "Bearskin Rug",
@@ -636,7 +695,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848318419",
-      "img": "https://images.steamusercontent.com/ugc/18260752706900004411/CD19F80C99DD14223394B39328A1BC413340444E/"
+      "img": "https://images.steamusercontent.com/ugc/18260752706900004411/CD19F80C99DD14223394B39328A1BC413340444E/",
+      "tags": []
     },
     {
       "item": "Bearskin Rug",
@@ -646,7 +706,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "871291370",
-      "img": "https://images.steamusercontent.com/ugc/159153656587710596/079E1E5AE98090D955106FDD9094F0D9B571A985/"
+      "img": "https://images.steamusercontent.com/ugc/159153656587710596/079E1E5AE98090D955106FDD9094F0D9B571A985/",
+      "tags": []
     },
     {
       "item": "Bearskin Rug",
@@ -656,7 +717,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3299160566",
-      "img": "https://images.steamusercontent.com/ugc/2519285279351712369/1937E950EA00DD2C7ECD64E5D7F6515C8581B94B/"
+      "img": "https://images.steamusercontent.com/ugc/2519285279351712369/1937E950EA00DD2C7ECD64E5D7F6515C8581B94B/",
+      "tags": []
     },
     {
       "item": "Bearskin Rug",
@@ -666,7 +728,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848376279",
-      "img": "https://images.steamusercontent.com/ugc/13625331783247751087/B525CAFFAD0B62828C6FA1F272832F5A0C2E2F30/"
+      "img": "https://images.steamusercontent.com/ugc/13625331783247751087/B525CAFFAD0B62828C6FA1F272832F5A0C2E2F30/",
+      "tags": []
     },
     {
       "item": "Bearskin Rug",
@@ -676,7 +739,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "897250295",
-      "img": "https://images.steamusercontent.com/ugc/81469728925760208/0D8F8445F7FF80FD15040D53C9967B5182948C26/"
+      "img": "https://images.steamusercontent.com/ugc/81469728925760208/0D8F8445F7FF80FD15040D53C9967B5182948C26/",
+      "tags": []
     },
     {
       "item": "Bed",
@@ -686,7 +750,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848428403",
-      "img": "https://images.steamusercontent.com/ugc/15374920581429069440/BDEAC5489A22F679342B0C5649E2ADE7C4909FCD/"
+      "img": "https://images.steamusercontent.com/ugc/15374920581429069440/BDEAC5489A22F679342B0C5649E2ADE7C4909FCD/",
+      "tags": []
     },
     {
       "item": "Boonie Hat",
@@ -696,7 +761,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "2558653957",
-      "img": "https://images.steamusercontent.com/ugc/1711915999684547319/164511BAC53DFE4184B67214D7480AAE62B0BB7D/"
+      "img": "https://images.steamusercontent.com/ugc/1711915999684547319/164511BAC53DFE4184B67214D7480AAE62B0BB7D/",
+      "tags": []
     },
     {
       "item": "Chair",
@@ -706,7 +772,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848402470",
-      "img": "https://images.steamusercontent.com/ugc/12272271190629114886/C7A8B03898B27244D67155FEB44554D06B52FF32/"
+      "img": "https://images.steamusercontent.com/ugc/12272271190629114886/C7A8B03898B27244D67155FEB44554D06B52FF32/",
+      "tags": []
     },
     {
       "item": "Chair",
@@ -716,7 +783,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3714303888",
-      "img": "https://images.steamusercontent.com/ugc/17387974618223883720/09F6811F19E44D24562CA7D069F1B63FEF25A0F5/"
+      "img": "https://images.steamusercontent.com/ugc/17387974618223883720/09F6811F19E44D24562CA7D069F1B63FEF25A0F5/",
+      "tags": []
     },
     {
       "item": "Deployable, Wooden Door",
@@ -726,7 +794,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "810076261",
-      "img": "https://images.steamusercontent.com/ugc/102851052177019675/AAD65632E5699F412F11F41980513913EBDC816B/"
+      "img": "https://images.steamusercontent.com/ugc/102851052177019675/AAD65632E5699F412F11F41980513913EBDC816B/",
+      "tags": []
     },
     {
       "item": "Fridge",
@@ -736,7 +805,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848404474",
-      "img": "https://images.steamusercontent.com/ugc/14359996676251453851/75A83F320B99BD6695DC6731812DDB1AC9C3CB61/"
+      "img": "https://images.steamusercontent.com/ugc/14359996676251453851/75A83F320B99BD6695DC6731812DDB1AC9C3CB61/",
+      "tags": []
     },
     {
       "item": "Garage Door",
@@ -746,7 +816,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3836462681",
-      "img": "https://images.steamusercontent.com/ugc/10121206823491713231/812E0C614636F89B1C3F0ECDF51F97B80F274214/"
+      "img": "https://images.steamusercontent.com/ugc/10121206823491713231/812E0C614636F89B1C3F0ECDF51F97B80F274214/",
+      "tags": []
     },
     {
       "item": "Garage Door",
@@ -756,7 +827,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3188342587",
-      "img": "https://images.steamusercontent.com/ugc/2424697902440441605/3DF67D1843A1E4F5A41EA1C978DCCAC2BAF17A15/"
+      "img": "https://images.steamusercontent.com/ugc/2424697902440441605/3DF67D1843A1E4F5A41EA1C978DCCAC2BAF17A15/",
+      "tags": []
     },
     {
       "item": "Garage Door",
@@ -766,7 +838,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "2848886116",
-      "img": "https://images.steamusercontent.com/ugc/1743475661721164995/28891BD19367020B96C16F26858EBDF8517E3F90/"
+      "img": "https://images.steamusercontent.com/ugc/1743475661721164995/28891BD19367020B96C16F26858EBDF8517E3F90/",
+      "tags": []
     },
     {
       "item": "Garage Door",
@@ -776,7 +849,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3840583416",
-      "img": "https://images.steamusercontent.com/ugc/11006859363703161760/71AF17722E2B95AE471540C74DD42F9976F3FD8D/"
+      "img": "https://images.steamusercontent.com/ugc/11006859363703161760/71AF17722E2B95AE471540C74DD42F9976F3FD8D/",
+      "tags": []
     },
     {
       "item": "Garage Door",
@@ -786,7 +860,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3772407944",
-      "img": "https://images.steamusercontent.com/ugc/10995037423691337826/7D2D9AD9630C3D6AFE9513F743C9B2FEA0D53D79/"
+      "img": "https://images.steamusercontent.com/ugc/10995037423691337826/7D2D9AD9630C3D6AFE9513F743C9B2FEA0D53D79/",
+      "tags": []
     },
     {
       "item": "Garage Door",
@@ -796,7 +871,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3338752807",
-      "img": "https://images.steamusercontent.com/ugc/2443855692529664159/B92911A69D2B4E7EF7D102E0C9B46A6090CC4CDB/"
+      "img": "https://images.steamusercontent.com/ugc/2443855692529664159/B92911A69D2B4E7EF7D102E0C9B46A6090CC4CDB/",
+      "tags": []
     },
     {
       "item": "Hammer",
@@ -806,7 +882,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848404971",
-      "img": "https://images.steamusercontent.com/ugc/9345378554277020423/B35AB39E4E08FC7ABAD397072D0EC2AE0A4F5CFA/"
+      "img": "https://images.steamusercontent.com/ugc/9345378554277020423/B35AB39E4E08FC7ABAD397072D0EC2AE0A4F5CFA/",
+      "tags": []
     },
     {
       "item": "Hatchet",
@@ -816,7 +893,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848441553",
-      "img": "https://images.steamusercontent.com/ugc/11083670695661719923/860A9DB4135C96BE8754AA4C03B1265FDD46139D/"
+      "img": "https://images.steamusercontent.com/ugc/11083670695661719923/860A9DB4135C96BE8754AA4C03B1265FDD46139D/",
+      "tags": []
     },
     {
       "item": "Hide Halterneck",
@@ -826,7 +904,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848406295",
-      "img": "https://images.steamusercontent.com/ugc/13166039624364849899/088D5212EA5E8C39427C1A00879F5D946DAB3467/"
+      "img": "https://images.steamusercontent.com/ugc/13166039624364849899/088D5212EA5E8C39427C1A00879F5D946DAB3467/",
+      "tags": []
     },
     {
       "item": "Hoodie",
@@ -836,7 +915,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3847507344",
-      "img": "https://images.steamusercontent.com/ugc/18196337381755872734/DB091F14B43124036C62108E9C2AA33FD1072A8A/"
+      "img": "https://images.steamusercontent.com/ugc/18196337381755872734/DB091F14B43124036C62108E9C2AA33FD1072A8A/",
+      "tags": []
     },
     {
       "item": "Hoodie",
@@ -846,7 +926,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848405854",
-      "img": "https://images.steamusercontent.com/ugc/11146305140634880329/92DDB9DF666C9DF287E526B59501DE7EE6AC0F24/"
+      "img": "https://images.steamusercontent.com/ugc/11146305140634880329/92DDB9DF666C9DF287E526B59501DE7EE6AC0F24/",
+      "tags": []
     },
     {
       "item": "Hoodie",
@@ -856,7 +937,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3847544579",
-      "img": "https://images.steamusercontent.com/ugc/13299585215648554025/9639C8A82593AC294AC8CEBA13D9C5C420F3CEB5/"
+      "img": "https://images.steamusercontent.com/ugc/13299585215648554025/9639C8A82593AC294AC8CEBA13D9C5C420F3CEB5/",
+      "tags": []
     },
     {
       "item": "Large Backpack",
@@ -866,7 +948,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848406759",
-      "img": "https://images.steamusercontent.com/ugc/11060796206878567768/39A213357DCF77622974FEEF652FC98051703CB0/"
+      "img": "https://images.steamusercontent.com/ugc/11060796206878567768/39A213357DCF77622974FEEF652FC98051703CB0/",
+      "tags": []
     },
     {
       "item": "Large Wood Box",
@@ -876,7 +959,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848411690",
-      "img": "https://images.steamusercontent.com/ugc/10152757055314490907/7AAEA9B2EEB8A6C2D980557D22721BCCF2A1BBA4/"
+      "img": "https://images.steamusercontent.com/ugc/10152757055314490907/7AAEA9B2EEB8A6C2D980557D22721BCCF2A1BBA4/",
+      "tags": []
     },
     {
       "item": "Locker",
@@ -886,7 +970,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "2828780137",
-      "img": "https://images.steamusercontent.com/ugc/1869572584869172196/7F683023C72987774D745D8F49C6F2A19551F846/"
+      "img": "https://images.steamusercontent.com/ugc/1869572584869172196/7F683023C72987774D745D8F49C6F2A19551F846/",
+      "tags": []
     },
     {
       "item": "Locker",
@@ -896,7 +981,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "2866826485",
-      "img": "https://images.steamusercontent.com/ugc/1818914885991089742/9C174CB9EC85856A6A0CC58BADBE752F279E8F7D/"
+      "img": "https://images.steamusercontent.com/ugc/1818914885991089742/9C174CB9EC85856A6A0CC58BADBE752F279E8F7D/",
+      "tags": []
     },
     {
       "item": "Locker",
@@ -906,7 +992,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3226057413",
-      "img": "https://images.steamusercontent.com/ugc/2466359105164835093/5E796E18F191FF2E3DC38DE67E16AD25B80E46AA/"
+      "img": "https://images.steamusercontent.com/ugc/2466359105164835093/5E796E18F191FF2E3DC38DE67E16AD25B80E46AA/",
+      "tags": []
     },
     {
       "item": "Locker",
@@ -916,7 +1003,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848431101",
-      "img": "https://images.steamusercontent.com/ugc/17824042220766244132/3A5048ECF041D6E9D6862FCBB9D5348001BE531E/"
+      "img": "https://images.steamusercontent.com/ugc/17824042220766244132/3A5048ECF041D6E9D6862FCBB9D5348001BE531E/",
+      "tags": []
     },
     {
       "item": "Locker",
@@ -926,7 +1014,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3240030585",
-      "img": "https://images.steamusercontent.com/ugc/2462982673295046383/128A571E4673BE7ACED2B8430FB64B5FF2E45341/"
+      "img": "https://images.steamusercontent.com/ugc/2462982673295046383/128A571E4673BE7ACED2B8430FB64B5FF2E45341/",
+      "tags": []
     },
     {
       "item": "Locker",
@@ -936,7 +1025,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3840340102",
-      "img": "https://images.steamusercontent.com/ugc/17665377564344525488/2B1240F0CFDBC0DC4BC74D98C09EAE8EDD674307/"
+      "img": "https://images.steamusercontent.com/ugc/17665377564344525488/2B1240F0CFDBC0DC4BC74D98C09EAE8EDD674307/",
+      "tags": []
     },
     {
       "item": "M249",
@@ -946,7 +1036,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848012004",
-      "img": "https://images.steamusercontent.com/ugc/14684831109660472821/3BE4C03FB1F89A5D7FA2ACB9B0BB7F0819ABA6CC/"
+      "img": "https://images.steamusercontent.com/ugc/14684831109660472821/3BE4C03FB1F89A5D7FA2ACB9B0BB7F0819ABA6CC/",
+      "tags": []
     },
     {
       "item": "Metal Chest Plate",
@@ -956,7 +1047,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3847526026",
-      "img": "https://images.steamusercontent.com/ugc/9408713297661535890/EE114991C6A64E07CB29835ADDE40CC12D874757/"
+      "img": "https://images.steamusercontent.com/ugc/9408713297661535890/EE114991C6A64E07CB29835ADDE40CC12D874757/",
+      "tags": []
     },
     {
       "item": "Metal Chest Plate",
@@ -966,7 +1058,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3847555374",
-      "img": "https://images.steamusercontent.com/ugc/15184282470590425522/1068F34BB6932B0980C0019DEB16131D77C33E09/"
+      "img": "https://images.steamusercontent.com/ugc/15184282470590425522/1068F34BB6932B0980C0019DEB16131D77C33E09/",
+      "tags": []
     },
     {
       "item": "Metal Chest Plate",
@@ -976,7 +1069,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3847548963",
-      "img": "https://images.steamusercontent.com/ugc/16453520168246017348/B44D14A4540B98898B8F3125D7D8F75FA66A3A98/"
+      "img": "https://images.steamusercontent.com/ugc/16453520168246017348/B44D14A4540B98898B8F3125D7D8F75FA66A3A98/",
+      "tags": []
     },
     {
       "item": "Metal Facemask",
@@ -986,7 +1080,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3847517569",
-      "img": "https://images.steamusercontent.com/ugc/10196503915290771840/6C3E405B19BBEC51DCD9505C0AC9780D7563696F/"
+      "img": "https://images.steamusercontent.com/ugc/10196503915290771840/6C3E405B19BBEC51DCD9505C0AC9780D7563696F/",
+      "tags": []
     },
     {
       "item": "Metal Facemask",
@@ -996,7 +1091,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3847538087",
-      "img": "https://images.steamusercontent.com/ugc/18100584669809618499/7F76890061DF2C483C06BE4F05CE283F7E46B8DD/"
+      "img": "https://images.steamusercontent.com/ugc/18100584669809618499/7F76890061DF2C483C06BE4F05CE283F7E46B8DD/",
+      "tags": []
     },
     {
       "item": "Metal Shop Front",
@@ -1006,7 +1102,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848408925",
-      "img": "https://images.steamusercontent.com/ugc/10190701109288880770/9DD7C5614C32AD45560697516CC231352233BCB1/"
+      "img": "https://images.steamusercontent.com/ugc/10190701109288880770/9DD7C5614C32AD45560697516CC231352233BCB1/",
+      "tags": []
     },
     {
       "item": "Pants",
@@ -1016,7 +1113,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "2558657371",
-      "img": "https://images.steamusercontent.com/ugc/1711915999684565209/41DC027067A29D407887740EB6563B1871BD7F4D/"
+      "img": "https://images.steamusercontent.com/ugc/1711915999684565209/41DC027067A29D407887740EB6563B1871BD7F4D/",
+      "tags": []
     },
     {
       "item": "Pants",
@@ -1026,7 +1124,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3847509425",
-      "img": "https://images.steamusercontent.com/ugc/14003725145292487956/371B2DC05928CCDBC64AC314A591EC5DB3D2A7E7/"
+      "img": "https://images.steamusercontent.com/ugc/14003725145292487956/371B2DC05928CCDBC64AC314A591EC5DB3D2A7E7/",
+      "tags": []
     },
     {
       "item": "Pants",
@@ -1036,7 +1135,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3847545332",
-      "img": "https://images.steamusercontent.com/ugc/13092690636627951259/445522470E490E8D521B67C163B89F752A1A9D89/"
+      "img": "https://images.steamusercontent.com/ugc/13092690636627951259/445522470E490E8D521B67C163B89F752A1A9D89/",
+      "tags": []
     },
     {
       "item": "Pants",
@@ -1046,7 +1146,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848430609",
-      "img": "https://images.steamusercontent.com/ugc/14447357311331421722/2F6F4C4FCA7A1A6D997B3002413DB8534F5F0713/"
+      "img": "https://images.steamusercontent.com/ugc/14447357311331421722/2F6F4C4FCA7A1A6D997B3002413DB8534F5F0713/",
+      "tags": []
     },
     {
       "item": "Pick Axe",
@@ -1056,7 +1157,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848441223",
-      "img": "https://images.steamusercontent.com/ugc/14132300619820739264/CA74C1F885CECB0875FFD9F99C6CA58894BC1AF1/"
+      "img": "https://images.steamusercontent.com/ugc/14132300619820739264/CA74C1F885CECB0875FFD9F99C6CA58894BC1AF1/",
+      "tags": []
     },
     {
       "item": "Roadsign Gloves",
@@ -1066,7 +1168,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848429198",
-      "img": "https://images.steamusercontent.com/ugc/14845662788472835792/9C517314813900D2566524872BB3A9F0C4F637FC/"
+      "img": "https://images.steamusercontent.com/ugc/14845662788472835792/9C517314813900D2566524872BB3A9F0C4F637FC/",
+      "tags": []
     },
     {
       "item": "Roadsign Pants",
@@ -1076,7 +1179,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3847520466",
-      "img": "https://images.steamusercontent.com/ugc/12093556567976987369/5F9082B02AFB9C5A29AEF9A188B31A3D96E2C870/"
+      "img": "https://images.steamusercontent.com/ugc/12093556567976987369/5F9082B02AFB9C5A29AEF9A188B31A3D96E2C870/",
+      "tags": []
     },
     {
       "item": "Roadsign Pants",
@@ -1086,7 +1190,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3847550974",
-      "img": "https://images.steamusercontent.com/ugc/15030167196112354839/15D0E073ECA0A451635AAF5BD5FAA88A067BE594/"
+      "img": "https://images.steamusercontent.com/ugc/15030167196112354839/15D0E073ECA0A451635AAF5BD5FAA88A067BE594/",
+      "tags": []
     },
     {
       "item": "Roadsign Pants",
@@ -1096,7 +1201,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848429603",
-      "img": "https://images.steamusercontent.com/ugc/12093503192265225788/4B4C19FA054C5E7C978C53A88D4DF8DF6827E104/"
+      "img": "https://images.steamusercontent.com/ugc/12093503192265225788/4B4C19FA054C5E7C978C53A88D4DF8DF6827E104/",
+      "tags": []
     },
     {
       "item": "Roadsign Vest",
@@ -1106,7 +1212,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848429933",
-      "img": "https://images.steamusercontent.com/ugc/16547003689843341772/559D5F309C5B3739B71186907B0DEE685FF50DC8/"
+      "img": "https://images.steamusercontent.com/ugc/16547003689843341772/559D5F309C5B3739B71186907B0DEE685FF50DC8/",
+      "tags": []
     },
     {
       "item": "Rocket Launcher",
@@ -1116,7 +1223,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848411004",
-      "img": "https://images.steamusercontent.com/ugc/13491433784606860932/333D584A640BDAAAE94520CF2E1EFA8F908633CB/"
+      "img": "https://images.steamusercontent.com/ugc/13491433784606860932/333D584A640BDAAAE94520CF2E1EFA8F908633CB/",
+      "tags": []
     },
     {
       "item": "Rug",
@@ -1126,7 +1234,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3809714851",
-      "img": "https://images.steamusercontent.com/ugc/14719138989790560645/B2922FD594D69BD09E3FEBB14A486BE5D054A42E/"
+      "img": "https://images.steamusercontent.com/ugc/14719138989790560645/B2922FD594D69BD09E3FEBB14A486BE5D054A42E/",
+      "tags": []
     },
     {
       "item": "Rug",
@@ -1136,7 +1245,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848098154",
-      "img": "https://images.steamusercontent.com/ugc/13148152615482103603/080CFE8C8ADF6A4DB4D6CCA65EB94C03F9FC1D10/"
+      "img": "https://images.steamusercontent.com/ugc/13148152615482103603/080CFE8C8ADF6A4DB4D6CCA65EB94C03F9FC1D10/",
+      "tags": []
     },
     {
       "item": "Rug",
@@ -1146,7 +1256,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3838501614",
-      "img": "https://images.steamusercontent.com/ugc/15797562835874067260/328CF6B951131A2A572E75EB105D7B329E68CED8/"
+      "img": "https://images.steamusercontent.com/ugc/15797562835874067260/328CF6B951131A2A572E75EB105D7B329E68CED8/",
+      "tags": []
     },
     {
       "item": "Rug",
@@ -1156,7 +1267,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848375147",
-      "img": "https://images.steamusercontent.com/ugc/17805019207231743121/A2948BC12B61D58C40C2B200A76EBDB588739A40/"
+      "img": "https://images.steamusercontent.com/ugc/17805019207231743121/A2948BC12B61D58C40C2B200A76EBDB588739A40/",
+      "tags": []
     },
     {
       "item": "Rug",
@@ -1166,7 +1278,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3836602969",
-      "img": "https://images.steamusercontent.com/ugc/14247931486039845728/3044E2730A6F6CEF6D70A9922B92E332845D28AC/"
+      "img": "https://images.steamusercontent.com/ugc/14247931486039845728/3044E2730A6F6CEF6D70A9922B92E332845D28AC/",
+      "tags": []
     },
     {
       "item": "Rug",
@@ -1176,7 +1289,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3810505237",
-      "img": "https://images.steamusercontent.com/ugc/14287107839815406439/4734A08ABC85F6D94452D0F3C9FD3FEE5DF47E66/"
+      "img": "https://images.steamusercontent.com/ugc/14287107839815406439/4734A08ABC85F6D94452D0F3C9FD3FEE5DF47E66/",
+      "tags": []
     },
     {
       "item": "Rug",
@@ -1186,7 +1300,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3645449897",
-      "img": "https://images.steamusercontent.com/ugc/12376857385874368938/D4808B48F375B1BAD9C3A2B562B04FBA1D5E6789/"
+      "img": "https://images.steamusercontent.com/ugc/12376857385874368938/D4808B48F375B1BAD9C3A2B562B04FBA1D5E6789/",
+      "tags": []
     },
     {
       "item": "Rug",
@@ -1196,7 +1311,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3710853247",
-      "img": "https://images.steamusercontent.com/ugc/16634176748614153488/BFB0CEEE5761BD5F7302CE1022B51C2066610EF2/"
+      "img": "https://images.steamusercontent.com/ugc/16634176748614153488/BFB0CEEE5761BD5F7302CE1022B51C2066610EF2/",
+      "tags": []
     },
     {
       "item": "Sleeping Bag",
@@ -1206,7 +1322,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848403630",
-      "img": "https://images.steamusercontent.com/ugc/16409988023929882852/E089D1630D61F1D6A2353180596265FC73C0A3FC/"
+      "img": "https://images.steamusercontent.com/ugc/16409988023929882852/E089D1630D61F1D6A2353180596265FC73C0A3FC/",
+      "tags": []
     },
     {
       "item": "Table",
@@ -1216,7 +1333,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "2396768685",
-      "img": "https://images.steamusercontent.com/ugc/1753559636670720090/1D90939BC0A98155A026F30FE1894E89DDA7CB5D/"
+      "img": "https://images.steamusercontent.com/ugc/1753559636670720090/1D90939BC0A98155A026F30FE1894E89DDA7CB5D/",
+      "tags": []
     },
     {
       "item": "Table",
@@ -1226,7 +1344,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "2886541328",
-      "img": "https://images.steamusercontent.com/ugc/1905613451644916225/30A1715ADF51B9634D1D314A642AB22B5D8C3731/"
+      "img": "https://images.steamusercontent.com/ugc/1905613451644916225/30A1715ADF51B9634D1D314A642AB22B5D8C3731/",
+      "tags": []
     },
     {
       "item": "Table",
@@ -1236,7 +1355,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "2865322600",
-      "img": "https://images.steamusercontent.com/ugc/1784011403399068883/E9243CE80CB84770AE6738806C772D13C7BF9DCF/"
+      "img": "https://images.steamusercontent.com/ugc/1784011403399068883/E9243CE80CB84770AE6738806C772D13C7BF9DCF/",
+      "tags": []
     },
     {
       "item": "Table",
@@ -1246,7 +1366,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848409901",
-      "img": "https://images.steamusercontent.com/ugc/10610226692372929857/D051C26A3041107AD93AFAD8038BB0FFDD072524/"
+      "img": "https://images.steamusercontent.com/ugc/10610226692372929857/D051C26A3041107AD93AFAD8038BB0FFDD072524/",
+      "tags": []
     },
     {
       "item": "Table",
@@ -1256,7 +1377,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3714300673",
-      "img": "https://images.steamusercontent.com/ugc/9900783662880603047/C28672A836D6A1D712CD4F154D177EA2936B66AF/"
+      "img": "https://images.steamusercontent.com/ugc/9900783662880603047/C28672A836D6A1D712CD4F154D177EA2936B66AF/",
+      "tags": []
     },
     {
       "item": "Tactical Gloves",
@@ -1266,7 +1388,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3847515095",
-      "img": "https://images.steamusercontent.com/ugc/11706929610265499914/6156A22BEAB0FB740FF29C95F8DFF73BC4C6FA14/"
+      "img": "https://images.steamusercontent.com/ugc/11706929610265499914/6156A22BEAB0FB740FF29C95F8DFF73BC4C6FA14/",
+      "tags": []
     },
     {
       "item": "Tactical Gloves",
@@ -1276,7 +1399,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3847546461",
-      "img": "https://images.steamusercontent.com/ugc/15037436359058100803/D23A448466BFD4629AB33F3A9484D6A43450D705/"
+      "img": "https://images.steamusercontent.com/ugc/15037436359058100803/D23A448466BFD4629AB33F3A9484D6A43450D705/",
+      "tags": []
     },
     {
       "item": "Tank Top",
@@ -1286,7 +1410,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "896808660",
-      "img": "https://images.steamusercontent.com/ugc/155779454938086249/285695EFCA72B0BA3DACD92839A6E48EF04F141D/"
+      "img": "https://images.steamusercontent.com/ugc/155779454938086249/285695EFCA72B0BA3DACD92839A6E48EF04F141D/",
+      "tags": []
     },
     {
       "item": "TShirt",
@@ -1296,7 +1421,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848444804",
-      "img": "https://images.steamusercontent.com/ugc/15159864603621351845/CF0BD76A4AAC09503FA8F1CF0EBDB28F25ADAB81/"
+      "img": "https://images.steamusercontent.com/ugc/15159864603621351845/CF0BD76A4AAC09503FA8F1CF0EBDB28F25ADAB81/",
+      "tags": []
     },
     {
       "item": "TShirt",
@@ -1306,7 +1432,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848441994",
-      "img": "https://images.steamusercontent.com/ugc/9392184117712918844/BA31EBF9DF0AC9889A70D62812044BFE9106B7AE/"
+      "img": "https://images.steamusercontent.com/ugc/9392184117712918844/BA31EBF9DF0AC9889A70D62812044BFE9106B7AE/",
+      "tags": []
     },
     {
       "item": "TShirt",
@@ -1316,7 +1443,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848914888",
-      "img": "https://images.steamusercontent.com/ugc/14306717589367340619/765FEFC099E9761350D50C7D70B362D10D7F9E7C/"
+      "img": "https://images.steamusercontent.com/ugc/14306717589367340619/765FEFC099E9761350D50C7D70B362D10D7F9E7C/",
+      "tags": []
     },
     {
       "item": "Vending Machine",
@@ -1326,7 +1454,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848410485",
-      "img": "https://images.steamusercontent.com/ugc/15874369301650786523/C2AAD04405BCA659096F4297A9BFB766204E24EF/"
+      "img": "https://images.steamusercontent.com/ugc/15874369301650786523/C2AAD04405BCA659096F4297A9BFB766204E24EF/",
+      "tags": []
     },
     {
       "item": "Wood Storage Box",
@@ -1336,7 +1465,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848409441",
-      "img": "https://images.steamusercontent.com/ugc/15887494493253984087/A9802777D7A99BA9B7EE0CA200AC121421E64A23/"
+      "img": "https://images.steamusercontent.com/ugc/15887494493253984087/A9802777D7A99BA9B7EE0CA200AC121421E64A23/",
+      "tags": []
     },
     {
       "item": "Wood Storage Box",
@@ -1346,7 +1476,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3701233111",
-      "img": "https://images.steamusercontent.com/ugc/15171332160088376264/FB7BEE1B755A08D0B8F927A28F566CD20475C85A/"
+      "img": "https://images.steamusercontent.com/ugc/15171332160088376264/FB7BEE1B755A08D0B8F927A28F566CD20475C85A/",
+      "tags": []
     },
     {
       "item": "Wooden Door",
@@ -1356,7 +1487,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848431694",
-      "img": "https://images.steamusercontent.com/ugc/13608688885274810367/3A05C642FF61A32E7465DB3E9237E6F6E0C1FD14/"
+      "img": "https://images.steamusercontent.com/ugc/13608688885274810367/3A05C642FF61A32E7465DB3E9237E6F6E0C1FD14/",
+      "tags": []
     },
     {
       "item": "Work Boots",
@@ -1366,7 +1498,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3847513240",
-      "img": "https://images.steamusercontent.com/ugc/16993498364602547493/D483DA21E9C046D39713B5BE74C49D84B1CD0F10/"
+      "img": "https://images.steamusercontent.com/ugc/16993498364602547493/D483DA21E9C046D39713B5BE74C49D84B1CD0F10/",
+      "tags": []
     },
     {
       "item": "Work Boots",
@@ -1376,7 +1509,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3848439081",
-      "img": "https://images.steamusercontent.com/ugc/14873861970781316553/2C2A8309F867C01E55B08634C5989AD98B0AD745/"
+      "img": "https://images.steamusercontent.com/ugc/14873861970781316553/2C2A8309F867C01E55B08634C5989AD98B0AD745/",
+      "tags": []
     },
     {
       "item": "Work Boots",
@@ -1386,7 +1520,8 @@
       "setName": "Admin",
       "code": "A",
       "id": "3847550068",
-      "img": "https://images.steamusercontent.com/ugc/13992676247895248978/C319FB8026AE1F17EE3F4E7487895AADA692157D/"
+      "img": "https://images.steamusercontent.com/ugc/13992676247895248978/C319FB8026AE1F17EE3F4E7487895AADA692157D/",
+      "tags": []
     }
   ]
 }
