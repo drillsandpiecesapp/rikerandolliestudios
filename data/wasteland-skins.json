@@ -2239,6 +2239,72 @@
       "tags": []
     },
     {
+      "item": "Pants",
+      "short": "pants",
+      "name": "Blood Dragon | Pants",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3845131378",
+      "img": "https://images.steamusercontent.com/ugc/11615711735266444949/A97445CE5C0EFBAF48194CC93FDF95782986467E/",
+      "tags": []
+    },
+    {
+      "item": "Pants",
+      "short": "pants",
+      "name": "Ghillie Pants V2",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3089782688",
+      "img": "https://images.steamusercontent.com/ugc/2228780365504222363/3CB42F0E44E4187D199F9D2AD7C15231E3ADE7A4/",
+      "tags": []
+    },
+    {
+      "item": "Pants",
+      "short": "pants",
+      "name": "Heat Seeker | Pants (Iridescent)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3524640657",
+      "img": "https://images.steamusercontent.com/ugc/13681111769122399083/E9459673E3466580347D63844D68E95E2ED42885/",
+      "tags": []
+    },
+    {
+      "item": "Pants",
+      "short": "pants",
+      "name": "Red Suit Pants",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3846917663",
+      "img": "https://images.steamusercontent.com/ugc/9410407016690212378/962B5BF78C5DADBC2C123C74CA6F218A77664F69/",
+      "tags": []
+    },
+    {
+      "item": "Pants",
+      "short": "pants",
+      "name": "White Training Pants (v2)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3312745164",
+      "img": "https://images.steamusercontent.com/ugc/2379676227923476020/D7FB08F366E7E1A7F0BA61BDC27BD2D5DF006600/",
+      "tags": []
+    },
+    {
+      "item": "Pants",
+      "short": "pants",
+      "name": "Whitecore Pants V2",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3294534824",
+      "img": "https://images.steamusercontent.com/ugc/2503522046729513269/D95FD1EEF2F941BDDE89CD48C0C26BC2B82E126D/",
+      "tags": []
+    },
+    {
       "item": "PlayerWearable, Bandana",
       "short": "mask.bandana",
       "name": "Skull Bandana",
