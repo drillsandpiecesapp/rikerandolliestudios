@@ -6449,12 +6449,111 @@
     {
       "item": "Work Boots",
       "short": "shoes.boots",
+      "name": "Air Jordan 1 High Chicago",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2361574127",
+      "img": "https://images.steamusercontent.com/ugc/1753556760227680417/3761AFC86BE50B5FC5743A3003BCB33E85C675C0/",
+      "tags": []
+    },
+    {
+      "item": "Work Boots",
+      "short": "shoes.boots",
+      "name": "Bee Boots",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3846549377",
+      "img": "https://images.steamusercontent.com/ugc/12672690420828545316/718957003ED49F68DD779A07F01A15A20CFB4D8C/",
+      "tags": []
+    },
+    {
+      "item": "Work Boots",
+      "short": "shoes.boots",
+      "name": "Commando | Boots V2",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3390509576",
+      "img": "https://images.steamusercontent.com/ugc/58081569292284619/C5C4FDE7C11784A9A417050C2BDCAE01E003805D/",
+      "tags": []
+    },
+    {
+      "item": "Work Boots",
+      "short": "shoes.boots",
       "name": "Driftline Work Boots (Pink)",
       "set": "free",
       "setName": "Base",
       "code": "Free",
       "id": "3823835736",
       "img": "https://images.steamusercontent.com/ugc/12154830533012513779/FEB244259C732030AF59E81438D41397C5FA4FEF/",
+      "tags": []
+    },
+    {
+      "item": "Work Boots",
+      "short": "shoes.boots",
+      "name": "Gingerbread Work Boots",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3850162388",
+      "img": "https://images.steamusercontent.com/ugc/11267835379470751037/14893C55D0C7E75C55481FC68B32BFAF1A2B47A3/",
+      "tags": []
+    },
+    {
+      "item": "Work Boots",
+      "short": "shoes.boots",
+      "name": "Metalpunk Boots",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2936561559",
+      "img": "https://images.steamusercontent.com/ugc/2039604547270145312/D55F3E61C3850C3F49C33B8465FCEAE56443E303/",
+      "tags": []
+    },
+    {
+      "item": "Work Boots",
+      "short": "shoes.boots",
+      "name": "Mob Boss Boots",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3332536449",
+      "img": "https://images.steamusercontent.com/ugc/2375174713915703991/2C9426998E2AA2B2B87815CB0C93C4489CD92B0D/",
+      "tags": []
+    },
+    {
+      "item": "Work Boots",
+      "short": "shoes.boots",
+      "name": "Pumpkin Work Boots",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3047756539",
+      "img": "https://images.steamusercontent.com/ugc/2079031781120795149/B3B9111085112EEFD8E9A8FD5A5C3011DF61D9D9/",
+      "tags": []
+    },
+    {
+      "item": "Work Boots",
+      "short": "shoes.boots",
+      "name": "Red Suit Boots",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3846918877",
+      "img": "https://images.steamusercontent.com/ugc/9455941586943717706/407B914734CCC39FA72A1DCDCA97186F9D22AC8A/",
+      "tags": []
+    },
+    {
+      "item": "Work Boots",
+      "short": "shoes.boots",
+      "name": "Road Angels | Boots",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3284959895",
+      "img": "https://images.steamusercontent.com/ugc/2551934896667677402/147103FDAB7F235B0DD82B2FC1A8A13310CB57D9/",
       "tags": []
     },
     {
