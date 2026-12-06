@@ -2118,6 +2118,127 @@
       "tags": []
     },
     {
+      "item": "Metal Shop Front",
+      "short": "wall.frame.shopfront.metal",
+      "name": "boetsworld_shopfront",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3777384474",
+      "img": "https://images.steamusercontent.com/ugc/11137941209499624696/053A4C8DCDB340236FFFE4EA484036CB8B3B8E37/",
+      "tags": []
+    },
+    {
+      "item": "Metal Shop Front",
+      "short": "wall.frame.shopfront.metal",
+      "name": "EVIDENCE STORAGE - Metal Shop Front [glow]",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3773013215",
+      "img": "https://images.steamusercontent.com/ugc/9670651592493015107/C1FBAAB960D634A5BF3A5BF15A715A9FB0728870/",
+      "tags": []
+    },
+    {
+      "item": "Metal Shop Front",
+      "short": "wall.frame.shopfront.metal",
+      "name": "Gemstratum Metal Shop Front",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3771407798",
+      "img": "https://images.steamusercontent.com/ugc/12805296158642832031/382FF3FFF1094B6159AAA0E99DE83C5D2444F91D/",
+      "tags": []
+    },
+    {
+      "item": "Metal Shop Front",
+      "short": "wall.frame.shopfront.metal",
+      "name": "Gothic Mosaic | GLOW",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3765443615",
+      "img": "https://images.steamusercontent.com/ugc/9982049069669512002/0E2EA98BBE4E623D5CF23231BAD8551E06FFC757/",
+      "tags": []
+    },
+    {
+      "item": "Metal Shop Front",
+      "short": "wall.frame.shopfront.metal",
+      "name": "Ideal Metal Shop Front",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3813474020",
+      "img": "https://images.steamusercontent.com/ugc/16834961872933943050/9B3796BF07246FB198E0F3BCFAFCA55035EE0B47/",
+      "tags": []
+    },
+    {
+      "item": "Metal Shop Front",
+      "short": "wall.frame.shopfront.metal",
+      "name": "Ironhead MSF",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3848692205",
+      "img": "https://images.steamusercontent.com/ugc/14809628050260963690/E43DC44D7E4EBE4669419D36C820FC8D86384E3E/",
+      "tags": []
+    },
+    {
+      "item": "Metal Shop Front",
+      "short": "wall.frame.shopfront.metal",
+      "name": "Metal Monster Shop Front",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3762339716",
+      "img": "https://images.steamusercontent.com/ugc/11195443239123668972/BEBBE290A54AB4655F8EAC4986C0F4FB16AC9C7B/",
+      "tags": []
+    },
+    {
+      "item": "Metal Shop Front",
+      "short": "wall.frame.shopfront.metal",
+      "name": "Missle Silo Security Shopfront",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3767820015",
+      "img": "https://images.steamusercontent.com/ugc/13720949546938155532/4217FE0762AED4D6006143081E6A3107598B7CC2/",
+      "tags": []
+    },
+    {
+      "item": "Metal Shop Front",
+      "short": "wall.frame.shopfront.metal",
+      "name": "SAFE Trader | Metal Shop Front (Glow) (Transparency)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3774830292",
+      "img": "https://images.steamusercontent.com/ugc/15962327043237242436/9C9CCAB93C379B679A6252B4A80080271CCE71FF/",
+      "tags": []
+    },
+    {
+      "item": "Metal Shop Front",
+      "short": "wall.frame.shopfront.metal",
+      "name": "Scrapbucks Metal Shop Front",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3753575536",
+      "img": "https://images.steamusercontent.com/ugc/12408310605695453946/375F8B84D043B4E45813F3D83CC6BB94CD1288A0/",
+      "tags": []
+    },
+    {
+      "item": "Metal Shop Front",
+      "short": "wall.frame.shopfront.metal",
+      "name": "The Exchange Shop Front (GLOW) V2",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3754516718",
+      "img": "https://images.steamusercontent.com/ugc/13472567344807342640/BA59E24CE1E9D46238C5D8E2DF7B74271BC9936B/",
+      "tags": []
+    },
+    {
       "item": "PlayerWearable, Bandana",
       "short": "mask.bandana",
       "name": "Skull Bandana",
