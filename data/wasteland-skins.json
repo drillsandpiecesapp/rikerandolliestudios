@@ -7905,6 +7905,28 @@
       "tags": []
     },
     {
+      "item": "Sheet Metal Door",
+      "short": "door.hinged.metal",
+      "name": "RO Portal Door v2",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3851795445",
+      "img": "https://images.steamusercontent.com/ugc/9697630233020611844/5DC76267EA527F30D487B1AB1606390D876F3163/",
+      "tags": []
+    },
+    {
+      "item": "Sheet Metal Door",
+      "short": "door.hinged.metal",
+      "name": "RO Portal Door v3",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3851798345",
+      "img": "https://images.steamusercontent.com/ugc/10572825492494792999/C7BF0A0873E439873539BFEABFE80476EC6A5914/",
+      "tags": []
+    },
+    {
       "item": "Sleeping Bag",
       "short": "sleepingbag",
       "name": "RO Sleeping Bag",
