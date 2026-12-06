@@ -479,6 +479,116 @@
       "tags": []
     },
     {
+      "item": "Barbeque",
+      "short": "bbq",
+      "name": "Berry Wine Barrel Barbeque (Transparent)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3681827126",
+      "img": "https://images.steamusercontent.com/ugc/11442681488778615799/48908680B3A0687107C5A0F714053EB5911FB864/",
+      "tags": []
+    },
+    {
+      "item": "Barbeque",
+      "short": "bbq",
+      "name": "Hell Yeah | BBQ (Glow+Transparent)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3677558561",
+      "img": "https://images.steamusercontent.com/ugc/13312199730614447031/D57B021C916C1E195CB7B2E71EFF0A974A52AE4D/",
+      "tags": []
+    },
+    {
+      "item": "Barbeque",
+      "short": "bbq",
+      "name": "Iron Ghoul | Barbeque (Glow Transparency)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3672385012",
+      "img": "https://images.steamusercontent.com/ugc/9573068180111891114/C4F9CC34515FA1C57CC6C547700B90FDE0F1E1FF/",
+      "tags": []
+    },
+    {
+      "item": "Barbeque",
+      "short": "bbq",
+      "name": "Jet engine V2_Barbeque (Glow)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3768328167",
+      "img": "https://images.steamusercontent.com/ugc/15958311397342293702/9DA313EAC9ACE388FF7BC9C5729F464D579D4B29/",
+      "tags": []
+    },
+    {
+      "item": "Barbeque",
+      "short": "bbq",
+      "name": "Mosaic barbeque",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3676887939",
+      "img": "https://images.steamusercontent.com/ugc/16130848260243897760/2F3B6B5B1AE47EB70145ED6066F3172D8CBCF0D1/",
+      "tags": []
+    },
+    {
+      "item": "Barbeque",
+      "short": "bbq",
+      "name": "NomNom BBQ (Transparency)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3670839172",
+      "img": "https://images.steamusercontent.com/ugc/17140017061279249110/A77851836673EDB2AF83BF379A1ED8DE6FF72A71/",
+      "tags": []
+    },
+    {
+      "item": "Barbeque",
+      "short": "bbq",
+      "name": "Piggy BBQ (Transparent)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3706030592",
+      "img": "https://images.steamusercontent.com/ugc/11448060926101901085/443B1F5032D382214731E7C0607C2D10801FCCAE/",
+      "tags": []
+    },
+    {
+      "item": "Barbeque",
+      "short": "bbq",
+      "name": "Race Car Barbecue",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3682282393",
+      "img": "https://images.steamusercontent.com/ugc/9556028136308497504/19BF92599EAF8B4F1D7FC79EB29636B157D8D9FE/",
+      "tags": []
+    },
+    {
+      "item": "Barbeque",
+      "short": "bbq",
+      "name": "Serpent Weave | BBQ (Transparency)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3686471003",
+      "img": "https://images.steamusercontent.com/ugc/12572749006429635617/8EB08951004BF1338843E2BECDB264BBB23F15A5/",
+      "tags": []
+    },
+    {
+      "item": "Barbeque",
+      "short": "bbq",
+      "name": "Tempered | Barbeque",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3677363550",
+      "img": "https://images.steamusercontent.com/ugc/11152047003583519073/9478B7D9A35CE2D435D264E98D9D08189C1F3178/",
+      "tags": []
+    },
+    {
       "item": "Fridge",
       "short": "fridge",
       "name": "RO Farmhouse Fridge",
