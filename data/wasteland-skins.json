@@ -589,6 +589,94 @@
       "tags": []
     },
     {
+      "item": "Bearskin Rug",
+      "short": "rug.bear",
+      "name": "Arctic Fox | Bearskin Rug (Glow) (Transparent)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3849081316",
+      "img": "https://images.steamusercontent.com/ugc/11562367573052960587/4CBDB985A34A626BC98B698B7EF0F4F9886BA9AC/",
+      "tags": []
+    },
+    {
+      "item": "Bearskin Rug",
+      "short": "rug.bear",
+      "name": "Baby Kraken | Bear Skin Rug (Transparency)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3616410293",
+      "img": "https://images.steamusercontent.com/ugc/14938796197388666928/B047668733180C05ABA2A9EA38C613D97132B469/",
+      "tags": []
+    },
+    {
+      "item": "Bearskin Rug",
+      "short": "rug.bear",
+      "name": "Baby Kraken V2 | Bear Skin Rug (Transparency, Glow)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3686537145",
+      "img": "https://images.steamusercontent.com/ugc/11326933977849311659/753447D0F0B2F257E3A2BA90FF2BB9FED9F7CE98/",
+      "tags": []
+    },
+    {
+      "item": "Bearskin Rug",
+      "short": "rug.bear",
+      "name": "Forest Deity Bear Rug",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3480618501",
+      "img": "https://images.steamusercontent.com/ugc/17944027519797408984/CD627FD0CE211DC8CDAF9F64D8D5A16B003D5907/",
+      "tags": []
+    },
+    {
+      "item": "Bearskin Rug",
+      "short": "rug.bear",
+      "name": "Ghost Bear rug (GLOW)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3808984148",
+      "img": "https://images.steamusercontent.com/ugc/12341307727067929115/4E1E173FCB375CC8D575FAC779B96FC21B81A733/",
+      "tags": []
+    },
+    {
+      "item": "Bearskin Rug",
+      "short": "rug.bear",
+      "name": "Santa | Bear Skin Rug (Glow)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3851503493",
+      "img": "https://images.steamusercontent.com/ugc/9789539132598050270/04E06CB2DAA9612E6FF424FEDF4BA99760B25A8A/",
+      "tags": []
+    },
+    {
+      "item": "Bearskin Rug",
+      "short": "rug.bear",
+      "name": "spaced bear skin",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2803189757",
+      "img": "https://images.steamusercontent.com/ugc/1809894273644490748/645B41FF492882CF112D61F74B81E71C0A27C463/",
+      "tags": []
+    },
+    {
+      "item": "Bearskin Rug",
+      "short": "rug.bear",
+      "name": "Straw Scarecrow | Bear Rug (TRANSPARENT+GLOW)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3818856025",
+      "img": "https://images.steamusercontent.com/ugc/11923213207616373824/6CEBFF109F25003A4B4471024937BCA2D2E576C8/",
+      "tags": []
+    },
+    {
       "item": "Fridge",
       "short": "fridge",
       "name": "RO Farmhouse Fridge",
