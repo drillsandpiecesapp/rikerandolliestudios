@@ -1689,6 +1689,72 @@
       "tags": []
     },
     {
+      "item": "Locker",
+      "short": "locker",
+      "name": "BLUE NEON FRIDGE (GLOW)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3613995392",
+      "img": "https://images.steamusercontent.com/ugc/13749675836223971829/EE93ABB68F29F514470DB49DE70F2BC473713C7F/",
+      "tags": []
+    },
+    {
+      "item": "Locker",
+      "short": "locker",
+      "name": "carbon black",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2418292677",
+      "img": "https://images.steamusercontent.com/ugc/1760316834441338511/76C1A576A9D89C408604E4A234C5CF651C274E96/",
+      "tags": []
+    },
+    {
+      "item": "Locker",
+      "short": "locker",
+      "name": "Night Shift Locker",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2823020957",
+      "img": "https://images.steamusercontent.com/ugc/1833542566326506713/85584A6D7CD67E6F747A63FF62323495B316F39B/",
+      "tags": []
+    },
+    {
+      "item": "Locker",
+      "short": "locker",
+      "name": "PINK & BLUE NEON",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3554732077",
+      "img": "https://images.steamusercontent.com/ugc/14677012319987742092/D85B14AEE14BD2C2947477F314C025AD94DC1432/",
+      "tags": []
+    },
+    {
+      "item": "Locker",
+      "short": "locker",
+      "name": "Summer Neon Locker",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2548847456",
+      "img": "https://images.steamusercontent.com/ugc/1684893346775124020/17014131744D585B8FD71AA94F202D641280E1D7/",
+      "tags": []
+    },
+    {
+      "item": "Locker",
+      "short": "locker",
+      "name": "The SCIFI Neon Locker",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2780983796",
+      "img": "https://images.steamusercontent.com/ugc/1840289786783348812/2215A42DF164D86A97214F1D32BB4CC0321AAC95/",
+      "tags": []
+    },
+    {
       "item": "Metal Chest Plate",
       "short": "metal.plate.torso",
       "name": "Driftline Chest Plate (Pink)",
