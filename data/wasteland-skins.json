@@ -1051,6 +1051,138 @@
       "tags": []
     },
     {
+      "item": "Jackhammer",
+      "short": "jackhammer",
+      "name": "Aberrated Jackhammer",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2906799647",
+      "img": "https://images.steamusercontent.com/ugc/5072773634738614155/322B0EF8685DACF131FECB38AAF6F99338DA90D4/",
+      "tags": []
+    },
+    {
+      "item": "Jackhammer",
+      "short": "jackhammer",
+      "name": "Amethyst Fracture | Jackhammer",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3642715372",
+      "img": "https://images.steamusercontent.com/ugc/17908016919659938066/78863636CF6467640C1B4DB80D1CC93E7EF6898F/",
+      "tags": []
+    },
+    {
+      "item": "Jackhammer",
+      "short": "jackhammer",
+      "name": "Arctic Skull Jackhammer V2",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3541845859",
+      "img": "https://images.steamusercontent.com/ugc/17686693540931208802/4C6CC97CA80DB1EE5A895C3B5ABA95298A94D342/",
+      "tags": []
+    },
+    {
+      "item": "Jackhammer",
+      "short": "jackhammer",
+      "name": "Breaker | Jackhammer",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3698456776",
+      "img": "https://images.steamusercontent.com/ugc/11306395084589707937/594B4F60DBC45FC4CB3C532112B63340EAE8CF28/",
+      "tags": []
+    },
+    {
+      "item": "Jackhammer",
+      "short": "jackhammer",
+      "name": "Charitable Rust Syringe | Jackhammer [GLOW]",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3294753520",
+      "img": "https://images.steamusercontent.com/ugc/2494514847476408387/B0E3368B6E2B26886BD163A49FBB91C541CA9A16/",
+      "tags": []
+    },
+    {
+      "item": "Jackhammer",
+      "short": "jackhammer",
+      "name": "Drill Jackhammer",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3009403295",
+      "img": "https://images.steamusercontent.com/ugc/2055380905942936529/4ADFD4BA325FD645A07D7431E432AE6B1BB33BDA/",
+      "tags": []
+    },
+    {
+      "item": "Jackhammer",
+      "short": "jackhammer",
+      "name": "Festival Farmer | Jackhammer [GLOW]",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3662530586",
+      "img": "https://images.steamusercontent.com/ugc/14508780610370850694/2E29CA090099C0D7DF09FE507A4EA4BBE1018948/",
+      "tags": []
+    },
+    {
+      "item": "Jackhammer",
+      "short": "jackhammer",
+      "name": "Fire",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3327403511",
+      "img": "https://images.steamusercontent.com/ugc/2405573194095035245/BC7705CC1B773F8BDCF69F864546D08A9820CD0F/",
+      "tags": []
+    },
+    {
+      "item": "Jackhammer",
+      "short": "jackhammer",
+      "name": "Handcrafted Jackhammer",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3446092472",
+      "img": "https://images.steamusercontent.com/ugc/41200598617234968/973A42C2A01112A1B8A81BA94445CD0118B0B47D/",
+      "tags": []
+    },
+    {
+      "item": "Jackhammer",
+      "short": "jackhammer",
+      "name": "Jackhammer Wood",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3404020311",
+      "img": "https://images.steamusercontent.com/ugc/1788311432419262/90AB5ECB63E498DC46A43B94375E529BF73B51D1/",
+      "tags": []
+    },
+    {
+      "item": "Jackhammer",
+      "short": "jackhammer",
+      "name": "PRISM WING Jackhammer",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3800366624",
+      "img": "https://images.steamusercontent.com/ugc/16251617079847363406/CD7745328F0DBE23CE41DC9D90002BF8A3806DF2/",
+      "tags": []
+    },
+    {
+      "item": "Jackhammer",
+      "short": "jackhammer",
+      "name": "Ray Gun Jackhammer (clean)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3706506932",
+      "img": "https://images.steamusercontent.com/ugc/15751910127505753166/FA30B60A1745C272D616C64D7ECF063FE0E9CEEC/",
+      "tags": []
+    },
+    {
       "item": "Large Wood Box",
       "short": "box.wooden.large",
       "name": "RO Rustic Large Box",
