@@ -116,6 +116,94 @@
       "tags": []
     },
     {
+      "item": "Armored Door",
+      "short": "door.hinged.toptier",
+      "name": "Apocalypse",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2973509659",
+      "img": "https://images.steamusercontent.com/ugc/2035107731859625077/E6B3B2A86E9A1C44497FBD7965A7991AD9CE2D7B/",
+      "tags": []
+    },
+    {
+      "item": "Armored Door",
+      "short": "door.hinged.toptier",
+      "name": "Behind the Veil - Armored Door",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3845775621",
+      "img": "https://images.steamusercontent.com/ugc/10773286168036002854/05AD0D85E46E28B3118A57AA23588D446BDB7323/",
+      "tags": []
+    },
+    {
+      "item": "Armored Door",
+      "short": "door.hinged.toptier",
+      "name": "Christmas Tree | Armored Door",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3380256946",
+      "img": "https://images.steamusercontent.com/ugc/36688218921532232/DDC89DE6DF9350942DF7BAE34FA050E412FADC1A/",
+      "tags": []
+    },
+    {
+      "item": "Armored Door",
+      "short": "door.hinged.toptier",
+      "name": "Monolith trapped",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "1130771274",
+      "img": "https://images.steamusercontent.com/ugc/847096466141749691/A24DF9913A8950830134A8D84C9F651B78F5041E/",
+      "tags": []
+    },
+    {
+      "item": "Armored Door",
+      "short": "door.hinged.toptier",
+      "name": "Moon Ritual Armored Door",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3804348644",
+      "img": "https://images.steamusercontent.com/ugc/13831929394363221774/4375A334D08E75FA218AC409F87770AE3663CD7C/",
+      "tags": []
+    },
+    {
+      "item": "Armored Door",
+      "short": "door.hinged.toptier",
+      "name": "Moonlight Armored Door (GLOW)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3377020964",
+      "img": "https://images.steamusercontent.com/ugc/20924804803886732/A1C89AF765FECE338770412BA66A17592C787E49/",
+      "tags": []
+    },
+    {
+      "item": "Armored Door",
+      "short": "door.hinged.toptier",
+      "name": "Santas door",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3851349346",
+      "img": "https://images.steamusercontent.com/ugc/18269515980887213485/8114640849C6F4150C11F300566C70165CF4F58F/",
+      "tags": []
+    },
+    {
+      "item": "Armored Door",
+      "short": "door.hinged.toptier",
+      "name": "Stained Death | AD [V1]",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3748448540",
+      "img": "https://images.steamusercontent.com/ugc/12809587453717806659/8D8E36E1C54EE760B1B102AAE82D19232C17A42E/",
+      "tags": []
+    },
+    {
       "item": "Armored Double Door",
       "short": "door.double.hinged.toptier",
       "name": "RO Armored Double Door",
