@@ -380,6 +380,105 @@
       "tags": []
     },
     {
+      "item": "Bandana",
+      "short": "mask.bandana",
+      "name": "Beard v2 (Transparency)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3530940281",
+      "img": "https://images.steamusercontent.com/ugc/14565016370963522634/7CC0C7F1CC12184F78654D5290A31BABF379AB05/",
+      "tags": []
+    },
+    {
+      "item": "Bandana",
+      "short": "mask.bandana",
+      "name": "Death Bandana",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2289693078",
+      "img": "https://images.steamusercontent.com/ugc/1666857035935397191/6D2F9CBF1E139C13174C85B63E083E50B9E2CACE/",
+      "tags": []
+    },
+    {
+      "item": "Bandana",
+      "short": "mask.bandana",
+      "name": "Green",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3107225260",
+      "img": "https://images.steamusercontent.com/ugc/2263685075950768151/EBF5D9F0BD1B7D031488E5C788944618324A096D/",
+      "tags": []
+    },
+    {
+      "item": "Bandana",
+      "short": "mask.bandana",
+      "name": "Holiday Spirit Bandana",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3850157722",
+      "img": "https://images.steamusercontent.com/ugc/17477073615094164827/7087869639B35E979040ECC9543DAEF29E36C1C2/",
+      "tags": []
+    },
+    {
+      "item": "Bandana",
+      "short": "mask.bandana",
+      "name": "LOWPOLY BANDANA (RED)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2985519104",
+      "img": "https://images.steamusercontent.com/ugc/2068887524554949092/A31C5C632994EDDBB9858B2BE56791B8FB1BD60C/",
+      "tags": []
+    },
+    {
+      "item": "Bandana",
+      "short": "mask.bandana",
+      "name": "Militaire",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3849844048",
+      "img": "https://images.steamusercontent.com/ugc/16017306008901782193/A418691840459DBE512C4EDEF1C3C1965E06FDD1/",
+      "tags": []
+    },
+    {
+      "item": "Bandana",
+      "short": "mask.bandana",
+      "name": "Toxic Wolf Bandana",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2894920508",
+      "img": "https://images.steamusercontent.com/ugc/1967539177586821261/16B058345C119931B6CA370F12F18D4D1A5D40C6/",
+      "tags": []
+    },
+    {
+      "item": "Bandana",
+      "short": "mask.bandana",
+      "name": "Vine Bandana",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3467721776",
+      "img": "https://images.steamusercontent.com/ugc/16433884687694002/ED9A41F87329A76A380012E87773CF4AA9247ECA/",
+      "tags": []
+    },
+    {
+      "item": "Bandana",
+      "short": "mask.bandana",
+      "name": "Violet",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3849844576",
+      "img": "https://images.steamusercontent.com/ugc/10914004063820746088/8240D8DD7D62AC16261EBFED2419CEB9F8100C0F/",
+      "tags": []
+    },
+    {
       "item": "Fridge",
       "short": "fridge",
       "name": "RO Farmhouse Fridge",
@@ -465,6 +564,17 @@
       "code": "Free",
       "id": "3823835517",
       "img": "https://images.steamusercontent.com/ugc/12881775694490214868/92A2DB2071B450C19E607F161699B6E4DCD6E382/",
+      "tags": []
+    },
+    {
+      "item": "PlayerWearable, Bandana",
+      "short": "mask.bandana",
+      "name": "Skull Bandana",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "830282285",
+      "img": "https://images.steamusercontent.com/ugc/96098412737936001/86C7658CC8C9C12FBC42BC8073465479A265C74D/",
       "tags": []
     },
     {
