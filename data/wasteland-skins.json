@@ -864,6 +864,17 @@
       "tags": []
     },
     {
+      "item": "Deployable, Sandbag Barricade",
+      "short": "barricade.sandbags",
+      "name": "Gift Barricade",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "804133596",
+      "img": "https://images.steamusercontent.com/ugc/141130917986163232/7C27241C71B65E8A05D53AC25F6EDE02F58647FE/",
+      "tags": []
+    },
+    {
       "item": "Fridge",
       "short": "fridge",
       "name": "RO Farmhouse Fridge",
@@ -3671,12 +3682,89 @@
     {
       "item": "Sandbag Barricade",
       "short": "barricade.sandbags",
+      "name": "Bille",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3849629414",
+      "img": "https://images.steamusercontent.com/ugc/11434415777439976054/D71317F7D0E74770C6E63980FE91CA4DBF3E6F74/",
+      "tags": []
+    },
+    {
+      "item": "Sandbag Barricade",
+      "short": "barricade.sandbags",
+      "name": "Camouflage",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2800135001",
+      "img": "https://images.steamusercontent.com/ugc/1806516206888467826/017AFF84B1A4EA1EE0488A467AE77AE764EBD320/",
+      "tags": []
+    },
+    {
+      "item": "Sandbag Barricade",
+      "short": "barricade.sandbags",
+      "name": "Euphoria | Sandbag Barricade (GLOW)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3841272458",
+      "img": "https://images.steamusercontent.com/ugc/16750846351529488431/3F4B8198BFE4259F428289855222D0576C2FB2C7/",
+      "tags": []
+    },
+    {
+      "item": "Sandbag Barricade",
+      "short": "barricade.sandbags",
+      "name": "Light Star Sandbag Barricade",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2652857857",
+      "img": "https://images.steamusercontent.com/ugc/1796368310111703915/F8A12FDC24BAECB3C1F420DF354288F45803CAFF/",
+      "tags": []
+    },
+    {
+      "item": "Sandbag Barricade",
+      "short": "barricade.sandbags",
+      "name": "Police Sandbag Barricade",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2830096459",
+      "img": "https://images.steamusercontent.com/ugc/1845928358077139185/F6D0A6D50CBFEE31168DD11328139600134A4932/",
+      "tags": []
+    },
+    {
+      "item": "Sandbag Barricade",
+      "short": "barricade.sandbags",
       "name": "RO Sandbags",
       "set": "free",
       "setName": "Base",
       "code": "Free",
       "id": "3848408082",
       "img": "https://images.steamusercontent.com/ugc/11988662954768835679/69E1E11552DCF9CA92C0B86EBED22DC5074EC6BF/",
+      "tags": []
+    },
+    {
+      "item": "Sandbag Barricade",
+      "short": "barricade.sandbags",
+      "name": "Sandbag Barricade",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2961341337",
+      "img": "https://images.steamusercontent.com/ugc/2076764127422298644/B63FA85EC70416DD613EB82EC0F03BAD5910F55C/",
+      "tags": []
+    },
+    {
+      "item": "Sandbag Barricade",
+      "short": "barricade.sandbags",
+      "name": "Wandering Bazaar Sandbage Barricade",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3836977243",
+      "img": "https://images.steamusercontent.com/ugc/11178099038225351540/8B956DC220A0A191BF99AF0B603D5B05522701B0/",
       "tags": []
     },
     {
