@@ -3559,6 +3559,116 @@
       "tags": []
     },
     {
+      "item": "Salvaged Icepick",
+      "short": "icepick.salvaged",
+      "name": "Alpinist icepick",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "1618927769",
+      "img": "https://images.steamusercontent.com/ugc/963108215435632920/7118C0DC17539987529073B69E97555802DF45EC/",
+      "tags": []
+    },
+    {
+      "item": "Salvaged Icepick",
+      "short": "icepick.salvaged",
+      "name": "Black OPS | Salvaged Icepick",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3740917919",
+      "img": "https://images.steamusercontent.com/ugc/16074305746663207097/1A797CF147D989337F4D41E75CA24354FCE87660/",
+      "tags": []
+    },
+    {
+      "item": "Salvaged Icepick",
+      "short": "icepick.salvaged",
+      "name": "Hardsuit Icepick",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3705249149",
+      "img": "https://images.steamusercontent.com/ugc/16375940807385996918/9D22407B9B60F830AE2DAAB35219B64BCCCD87F1/",
+      "tags": []
+    },
+    {
+      "item": "Salvaged Icepick",
+      "short": "icepick.salvaged",
+      "name": "Husk pickaxe",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2384287462",
+      "img": "https://images.steamusercontent.com/ugc/1753558621496940603/AD0B782F3A9A5F307F48B3E5E8D770597D9D8EA1/",
+      "tags": []
+    },
+    {
+      "item": "Salvaged Icepick",
+      "short": "icepick.salvaged",
+      "name": "Natural Sapphire Icepick",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3686246731",
+      "img": "https://images.steamusercontent.com/ugc/17690699870551993302/1F60D51D57E5C0F7E58C45792C2AC9C16AD8F6D0/",
+      "tags": []
+    },
+    {
+      "item": "Salvaged Icepick",
+      "short": "icepick.salvaged",
+      "name": "Ore Destroyer | Salvaged Icepick (Transparency)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3525004860",
+      "img": "https://images.steamusercontent.com/ugc/18162785790109482144/0373A8C90116446643CA3CDE4DFAEBF48889E04E/",
+      "tags": []
+    },
+    {
+      "item": "Salvaged Icepick",
+      "short": "icepick.salvaged",
+      "name": "Reactor Shard Icepick V2",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3536490281",
+      "img": "https://images.steamusercontent.com/ugc/17852048632194428961/9788F9311F01780A8F5ADEC63AD4FE201DE1F769/",
+      "tags": []
+    },
+    {
+      "item": "Salvaged Icepick",
+      "short": "icepick.salvaged",
+      "name": "Rebar Salvaged Icepick",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2793021833",
+      "img": "https://images.steamusercontent.com/ugc/1844795624481375119/DD3085D6A8B9A8F84CD82B7B54D799F6D0B0F9FA/",
+      "tags": []
+    },
+    {
+      "item": "Salvaged Icepick",
+      "short": "icepick.salvaged",
+      "name": "Salvaged Icepick | Сandy",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3848313475",
+      "img": "https://images.steamusercontent.com/ugc/12435466132999839273/5B563571EDFEBF0923FE84AD021C4847CCA6EE35/",
+      "tags": []
+    },
+    {
+      "item": "Salvaged Icepick",
+      "short": "icepick.salvaged",
+      "name": "Сhristmas candy Salvaged Icepick",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3851325202",
+      "img": "https://images.steamusercontent.com/ugc/9702997640728473357/B94462B5E9ABCF213F5899EA3CCC8CA816D8DE08/",
+      "tags": []
+    },
+    {
       "item": "Sandbag Barricade",
       "short": "barricade.sandbags",
       "name": "RO Sandbags",
