@@ -39,6 +39,83 @@
   ],
   "skins": [
     {
+      "item": "AK47",
+      "short": "rifle.ak",
+      "name": "AK-47 | Radioactive waste (CutSights)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3709656792",
+      "img": "https://images.steamusercontent.com/ugc/14756057452469465932/D5AF6BFB6B5758EE442A8770BB61A4FB09AB7BFE/",
+      "tags": []
+    },
+    {
+      "item": "AK47",
+      "short": "rifle.ak",
+      "name": "Coma Assault Rifle (Cut sights) (Transparent stock)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3719396742",
+      "img": "https://images.steamusercontent.com/ugc/9530113126485985316/D9728111AACF9976EF1861903A8FF03556B9D3BF/",
+      "tags": []
+    },
+    {
+      "item": "AK47",
+      "short": "rifle.ak",
+      "name": "Dark Star AR (Transparency) (Cut Sight)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3796277789",
+      "img": "https://images.steamusercontent.com/ugc/12863584877744316513/61AEEC7A27B893B7C68F5233FC3BFE3F180F5730/",
+      "tags": []
+    },
+    {
+      "item": "AK47",
+      "short": "rifle.ak",
+      "name": "HellCore | AK47 Red",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3629113453",
+      "img": "https://images.steamusercontent.com/ugc/12746561511311259050/1B2BCFE6913F192860BFC278E11DDBB018D888A1/",
+      "tags": []
+    },
+    {
+      "item": "AK47",
+      "short": "rifle.ak",
+      "name": "Lightning AK",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2705597825",
+      "img": "https://images.steamusercontent.com/ugc/1859422995052883124/A54C341E0AE0D90E98382A249D3C559B1807ACF8/",
+      "tags": []
+    },
+    {
+      "item": "AK47",
+      "short": "rifle.ak",
+      "name": "Vampire AK47",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "1960801951",
+      "img": "https://images.steamusercontent.com/ugc/767234437610722486/B03548AC43D528C320E514585E649A51FD1895E3/",
+      "tags": []
+    },
+    {
+      "item": "AK47",
+      "short": "rifle.ak",
+      "name": "Vortex Wrap AR",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3476283096",
+      "img": "https://images.steamusercontent.com/ugc/11600259358654221860/4CA4FACDB039252CDA594DD21A2E20D62347B65C/",
+      "tags": []
+    },
+    {
       "item": "Armored Double Door",
       "short": "door.double.hinged.toptier",
       "name": "RO Armored Double Door",
