@@ -1437,6 +1437,17 @@
     {
       "item": "Large Wood Box",
       "short": "box.wooden.large",
+      "name": "Back Country Bottling Honey Large Box",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3852007859",
+      "img": "https://images.steamusercontent.com/ugc/10713755989096573786/9B089BF6CB0394B76C7779F1E0FA6738858A98A6/",
+      "tags": []
+    },
+    {
+      "item": "Large Wood Box",
+      "short": "box.wooden.large",
       "name": "Neon Carbon | 5.56 Ammo | Glow",
       "set": "free",
       "setName": "Base",
