@@ -119,6 +119,7 @@ article>section[hidden]{display:none}</style></head>
   <li><a href="#abandoned">Abandoned bases</a></li>
   <li><a href="#islands">Private islands</a></li>
   <li><a href="#oil-rigs">Oil rigs</a></li>
+  <li><a href="#hot-zone">Hot Zone (Airfield air drop)</a></li>
   <li><a href="#bosses">Bosses and special weapons</a></li>
   <li><a href="#zombies">Zombies</a></li>
   <li><a href="#commands">All player commands</a></li>
@@ -703,6 +704,27 @@ article>section[hidden]{display:none}</style></head>
 </ul>
 </section>
 
+<section id="hot-zone"><h2>Hot Zone (Airfield air drop)</h2>
+<p>Every few hours (when at least 2 players are online) a <b>Hot Zone</b> event hits the <b>Airfield</b>. Chat announces it <b>5 minutes before the drop</b>, with the map grid, the tier and what's coming. A purple dome and an orange circle on the map mark the zone (200 m around the Airfield). <code>/hz</code> shows the event, your side and the rewards.</p>
+<ul>
+  <li><b>The drop:</b> a cargo plane flies over and locked crates come down on parachutes. When they land, heavy scientists spawn around them.</li>
+  <li><b>Clear it:</b> kill every event enemy and hack open every locked crate. Then everyone who took part is paid at once, and the zone stays open 3 minutes for looting. If it isn't cleared within <b>40 minutes</b>, everything left is removed and nobody is paid.</li>
+  <li><b>Who gets paid:</b> anyone who did at least 150 damage to the event's enemies or started hacking one of its crates, and was alive in the zone in the last 10 minutes. If you're in the zone but don't qualify, chat tells you why.</li>
+  <li><b>HUD:</b> an orange bar above the hotbar near the zone shows the countdown, time left, enemies and crates, and whether you're PvE or PvP.</li>
+</ul>
+<div class="tbl"><table><thead><tr><th>Tier</th><th>What comes</th><th>Locked crates</th><th>Reward each</th></tr></thead><tbody>
+<tr><td>1 Air Drop</td><td>8 heavy scientists</td><td>3</td><td>250 PawCoins, 150 Grit</td></tr>
+<tr><td>2 Armored Drop</td><td>5 heavy scientists and a Bradley (its 2 crates are open)</td><td>2</td><td>500 PawCoins, 300 Grit</td></tr>
+<tr><td>3 Heli Drop</td><td>An attack heli that circles the Airfield (its 2 crates are open); hacking a crate brings 3 heavies</td><td>3</td><td>900 PawCoins, 500 Grit</td></tr>
+</tbody></table></div>
+<p>The Bradley and heli also give their usual Grit by damage share. Anyone can hurt them and loot their crates.</p>
+<h3 id="hot-zone-pvp">PvE for everyone, PvP if you choose</h3>
+<p>By default the Hot Zone follows the normal PvE rules. If you want a fight, type <code>/hz pvp</code> to read the deal, then <code>/hz pvp confirm</code> to opt in for this event (any time from the warning until it's cleared). Opted-in players are PvP-active <b>only inside the zone</b>: they can hurt and be hurt by other opted-in players there, never by PvE players, and the item in your hands drops if you die, as at the <a href="#pvp-monument">PvP Monument</a>. Leaving the zone starts the 60-second PvP timer, and you can't opt back out until the event ends.</p>
+<ul>
+  <li><b>In return:</b> <b>+50% PawCoins and Grit</b> from the event, plus <b>50 PawCoins and 25 Grit per PvP kill</b> (up to 5 paid kills per event; none for killing a teammate or clanmate, or the same player twice).</li>
+</ul>
+</section>
+
 <section id="bosses"><h2>Bosses and special weapons</h2>
 <p><b>Attack heli:</b> the first player to damage it owns it, with their team, clan and anyone they invite with <code>/inviteheli</code>. Only that side can be targeted or hurt by it, and only they can hurt it. The lock clears when nobody from the side is online, or when the heli is destroyed. Grit is shared by damage, and the crates it drops are locked to that side.</p>
 <div class="tbl"><table><thead><tr><th>Boss</th><th>Where</th><th>Respawn</th></tr></thead><tbody>
@@ -758,6 +780,7 @@ article>section[hidden]{display:none}</style></head>
 <tr><td><code>/clan ...</code>, <code>/c</code></td><td>Clans and clan chat</td></tr>
 <tr><td><code>/quests</code> (<code>/q</code>), <code>/tracker</code></td><td>Quests; hide or show the tracker</td></tr>
 <tr><td><code>/handin</code>, <code>/handin give</code>, <code>/handin swap</code></td><td><a href="#handin">Daily hand-in</a>; hand it in; get another item</td></tr>
+<tr><td><code>/hz</code> (<code>/hotzone</code>), <code>/hz pvp</code>, <code>/hz pvp confirm</code></td><td>The <a href="#hot-zone">Hot Zone</a>: what's happening, your side and the rewards; opt in to PvP for this event</td></tr>
 <tr><td><code>/raids</code>, <code>/buyraid &lt;tier&gt; [treats]</code>, <code>/inviteraid &lt;player&gt;</code>, <code>/uninviteraid &lt;player&gt;</code></td><td>Raid bases; add or remove a guest</td></tr>
 <tr><td><code>/inviteheli &lt;player&gt;</code>, <code>/uninviteheli &lt;player&gt;</code></td><td>Add or remove a guest on the attack heli you own</td></tr>
 <tr><td><code>/tcs</code>, <code>/abandoned</code></td><td>Your team's TCs; abandoned bases</td></tr>
