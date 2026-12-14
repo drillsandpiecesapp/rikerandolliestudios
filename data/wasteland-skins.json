@@ -1838,6 +1838,17 @@
     {
       "item": "Large Wood Box",
       "short": "box.wooden.large",
+      "name": "RO Gummies Box",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3855935988",
+      "img": "https://images.steamusercontent.com/ugc/9619513605065720797/49D31EEA69FA2477E481B7C132DC29E6483288EF/",
+      "tags": []
+    },
+    {
+      "item": "Large Wood Box",
+      "short": "box.wooden.large",
       "name": "RO Rustic Large Box",
       "set": "free",
       "setName": "Base",
