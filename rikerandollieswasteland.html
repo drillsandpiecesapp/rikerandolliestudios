@@ -448,6 +448,7 @@ article>section[hidden]{display:none}</style></head>
 <tr><td>Wastelander kit</td><td>–</td><td>✓</td><td>–</td><td>–</td><td>–</td></tr>
 <tr><td>Refrigerator backpack (food in backpack doesn't spoil)</td><td>&ndash;</td><td>Yes</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td></tr>
 
+<tr><td>Pick the genes of every seed you plant (<a href="#setgenes"><code>/setgenes</code></a>)</td><td>–</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
 <tr><td>Floating foundations (<code>/float</code>)</td><td>–</td><td>✓</td><td>–</td><td>–</td><td>–</td></tr>
 <tr><td>Storage adaptors on more containers (<code>/adaptor</code>)</td><td>&ndash;</td><td>Yes</td><td>&ndash;</td><td>Yes</td><td>Yes</td></tr>
 <tr><td>Personal recycler, 2× speed (<code>/rec</code>)</td><td>–</td><td>✓</td><td>–</td><td>–</td><td>–</td></tr>
@@ -563,6 +564,13 @@ article>section[hidden]{display:none}</style></head>
 <tr><td>Soft Paws</td><td>Paw Purple + Treat Stash</td><td>60% less fall damage</td><td>25% more cold damage</td></tr>
 </tbody></table></div>
 <p><b>Buff rules:</b> eat a gummy from your inventory for a <b>20-minute</b> buff. Up to <b>3 different gummies</b> at once; eating one you already have tops it back up. Timers only count down while you're online, keep going after you die, and <b>pause while you're PvP-active</b> (no gummy works in PvP). A timer box left of the hotbar shows what's active.</p>
+<h3 id="setgenes">Set your plant genes (<code>/setgenes</code>)</h3>
+<p><span class="tier t-w">W</span>/<span class="tier t-t">T</span>/<span class="tier t-h">H</span>/<span class="tier t-pl">PL</span> Wastelanders and VIPs choose the genes their plants get. <code>/setgenes</code> (or <code>/genes</code>) opens a picker with a row for each gene: <b>G</b> growth, <b>Y</b> yield, <b>H</b> hardiness, <b>W</b> water (needs more water) and <b>X</b> empty. Use <b>-</b> and <b>+</b> to fill all 6 gene slots (the preview shows it, like <code>GGGYYH</code>), then <b>Save</b>.</p>
+<ul>
+  <li>Every seed or clone you plant after that gets exactly those genes: in planters, hydroponics or the ground, and <a href="#greenhouse">greenhouse strain seeds</a> too (they keep their strain). Plants already growing keep the genes they have.</li>
+  <li><code>/setgenes GGGYYH</code> saves a set without the window. <b>Natural</b> (or <code>/setgenes natural</code>) goes back to Rust's random genes.</li>
+  <li>Your set is saved and kept through wipes.</li>
+</ul>
 <h3 id="rec">Personal recycler</h3>
 <p><code>/rec</code> (<span class="tier t-w">W</span> Wastelander) opens a recycler anywhere at <b>2× speed</b>. Closing it gives everything back; if your inventory is full, the rest waits in the recycler for next time. Not while PvP-active, at the PvP Monument or in raid zones. <code>/rec help</code> explains it.</p>
 <h3 id="sil">Image signs</h3>
@@ -793,6 +801,7 @@ article>section[hidden]{display:none}</style></head>
 <tr><td><code>/float</code> <span class="tier t-w">W</span>, <code>/rec</code> <span class="tier t-w">W</span></td><td>Floating foundation; personal recycler</td></tr>
 <tr><td><code>/vq</code>, <code>/vq collect</code>, <code>/vq crude</code></td><td><a href="#vq">Virtual quarries and refinery</a>; collect what they made; put your crude oil in</td></tr>
 <tr><td><code>/rec pickup</code></td><td>Pick up your placed Recycler</td></tr>
+<tr><td><code>/setgenes</code> (<code>/genes</code>) <span class="tier t-w">W</span>/<span class="tier t-t">T</span>/<span class="tier t-h">H</span>/<span class="tier t-pl">PL</span></td><td><a href="#setgenes">Pick the genes</a> every seed you plant gets; <code>/setgenes GGGYYH</code> or <code>/setgenes natural</code></td></tr>
 <tr><td><code>/gummies</code></td><td>How the <a href="#greenhouse">greenhouse</a> works, your active gummies and every recipe</td></tr>
 <tr><td><code>/planters</code></td><td>How <a href="#planters">No-Care planters</a> work, and how many your base has</td></tr>
 <tr><td><code>/sort</code>, <code>/autosort</code>, <code>/autodoor</code>, <code>/qol</code></td><td>Sorting and door closer</td></tr>
