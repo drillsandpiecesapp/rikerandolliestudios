@@ -7060,6 +7060,28 @@
       "tags": []
     },
     {
+      "item": "Armored Door",
+      "short": "door.hinged.toptier",
+      "name": "Sketchpad",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3853501845",
+      "img": "https://images.steamusercontent.com/ugc/10290610626749840932/98B6F5E013E76E25DEAD9724D394243375B5488A/",
+      "tags": []
+    },
+    {
+      "item": "Armored Double Door",
+      "short": "door.double.hinged.toptier",
+      "name": "Sketchpad",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3853601539",
+      "img": "https://images.steamusercontent.com/ugc/11386817230601155568/13160896A27379465DD4E9DAB98DEF2E48D63072/",
+      "tags": []
+    },
+    {
       "item": "Barbeque",
       "short": "bbq",
       "name": "Racing wheels | Barbeque",
@@ -7335,6 +7357,28 @@
       "tags": []
     },
     {
+      "item": "Garage Door",
+      "short": "wall.frame.garagedoor",
+      "name": "Sketchpad",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3853597602",
+      "img": "https://images.steamusercontent.com/ugc/10368114082150399297/1518F2FFE1A59222D48D349E3BE48E2464EB1CD8/",
+      "tags": []
+    },
+    {
+      "item": "HMLMG",
+      "short": "hmlmg",
+      "name": "Sketchpad",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3853462059",
+      "img": "https://images.steamusercontent.com/ugc/11424325267557062498/1F220617CC0C037FBCD82DC91EB54803B972C3D5/",
+      "tags": []
+    },
+    {
       "item": "Hoodie",
       "short": "hoodie",
       "name": "Farmer Overalls Hoodie",
@@ -7444,6 +7488,17 @@
       "code": "PL",
       "id": "3748457117",
       "img": "https://images.steamusercontent.com/ugc/16155562944322874509/B72061148088EA314A886DA341C8D9E82AE8C571/",
+      "tags": []
+    },
+    {
+      "item": "Long TShirt",
+      "short": "tshirt.long",
+      "name": "Sketchpad",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3853213280",
+      "img": "https://images.steamusercontent.com/ugc/16403643216325046680/D9A4ACEB094865CAEDECC4240FE209E809DCA011/",
       "tags": []
     },
     {
@@ -7631,6 +7686,28 @@
       "code": "PL",
       "id": "826626541",
       "img": "https://images.steamusercontent.com/ugc/108482634795719177/C9B280DA50D17C1CC6B49441CB4737C28E6D1257/",
+      "tags": []
+    },
+    {
+      "item": "Riot Helmet",
+      "short": "riot.helmet",
+      "name": "Sketchpad",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3853144742",
+      "img": "https://images.steamusercontent.com/ugc/9640319993544292872/F62F877AA247FFBF64F1F85C7939E8BDC43B66C4/",
+      "tags": []
+    },
+    {
+      "item": "Roadsign Gloves",
+      "short": "roadsign.gloves",
+      "name": "Sketchpad",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3853182426",
+      "img": "https://images.steamusercontent.com/ugc/17072343030368285677/D5DFEE5800DE69C12060D10DDFA0FA577DD47E2C/",
       "tags": []
     },
     {
