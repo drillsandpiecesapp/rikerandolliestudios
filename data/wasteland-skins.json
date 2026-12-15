@@ -7060,6 +7060,17 @@
       "tags": []
     },
     {
+      "item": "Barbeque",
+      "short": "bbq",
+      "name": "Racing wheels | Barbeque",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3726023555",
+      "img": "https://images.steamusercontent.com/ugc/13340620279681224932/A1CFD73F2690999512DDEAE391DB0026A2E2571B/",
+      "tags": []
+    },
+    {
       "item": "Beenie Hat",
       "short": "hat.beenie",
       "name": "Bluesdank's Beenie",
@@ -7269,6 +7280,17 @@
       "tags": []
     },
     {
+      "item": "Garage Door",
+      "short": "wall.frame.garagedoor",
+      "name": "Large Window",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2722951875",
+      "img": "https://images.steamusercontent.com/ugc/1859424227574132776/C9A732FC22E697457F87EE08611A73029D31CCF8/",
+      "tags": []
+    },
+    {
       "item": "Hoodie",
       "short": "hoodie",
       "name": "Farmer Overalls Hoodie",
@@ -7438,6 +7460,17 @@
     {
       "item": "Pants",
       "short": "pants",
+      "name": "Mechanic Pants",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2145977444",
+      "img": "https://images.steamusercontent.com/ugc/1296423329417735828/7FEB1DD3F51363F47F25A5332BD23707EE649250/",
+      "tags": []
+    },
+    {
+      "item": "Pants",
+      "short": "pants",
       "name": "Police Pants",
       "set": "vip3",
       "setName": "Pack Leader",
@@ -7535,6 +7568,17 @@
       "tags": []
     },
     {
+      "item": "Rug",
+      "short": "rug",
+      "name": "Plant Rug",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2840775808",
+      "img": "https://images.steamusercontent.com/ugc/1931499496404884611/AE3C214A16CF35F7A2F475ADD27CB536C5E9EED3/",
+      "tags": []
+    },
+    {
       "item": "Sheet Metal Door",
       "short": "door.hinged.metal",
       "name": "Rustmas Wonderland Sheet Metal Door",
@@ -7620,6 +7664,17 @@
       "code": "PL",
       "id": "3820506256",
       "img": "https://images.steamusercontent.com/ugc/14688019949530736258/E4F9C2777558B0A0A3CC6BADB19EA266BCF61307/",
+      "tags": []
+    },
+    {
+      "item": "Wooden Door",
+      "short": "door.hinged.wood",
+      "name": "Dive Bar Bathroom Door",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2991899873",
+      "img": "https://images.steamusercontent.com/ugc/2009215929143021860/DC9AA4BE06BE4EFC724E2A891E5B441DB55508D2/",
       "tags": []
     },
     {
