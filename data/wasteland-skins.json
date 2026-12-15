@@ -7060,6 +7060,127 @@
       "tags": []
     },
     {
+      "item": "Beenie Hat",
+      "short": "hat.beenie",
+      "name": "Bluesdank's Beenie",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2397884102",
+      "img": "https://images.steamusercontent.com/ugc/1764818744296852011/0779028A802C9C49855E71F1AFAEC862FCDF99AD/",
+      "tags": []
+    },
+    {
+      "item": "Boonie Hat",
+      "short": "hat.boonie",
+      "name": "Farmer Hat",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2042086198",
+      "img": "https://images.steamusercontent.com/ugc/1018317838733962646/77C022F5BC2EE12AEB4ADDB5411C9CBB574794FF/",
+      "tags": []
+    },
+    {
+      "item": "Boonie Hat",
+      "short": "hat.boonie",
+      "name": "Farmer Hat",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2040709757",
+      "img": "https://images.steamusercontent.com/ugc/1005932939748123482/A126233CAC8139A4E3BA4658D90B07C9F4BB38DB/",
+      "tags": []
+    },
+    {
+      "item": "Boonie Hat",
+      "short": "hat.boonie",
+      "name": "Farmer's Hat",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2039594835",
+      "img": "https://images.steamusercontent.com/ugc/1029576743439205620/C8B54D5E54710D4A142C8F77135409CF037873F7/",
+      "tags": []
+    },
+    {
+      "item": "Boonie Hat",
+      "short": "hat.boonie",
+      "name": "Pirate Hat",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "965553937",
+      "img": "https://images.steamusercontent.com/ugc/866230858248497499/054821A410A6736CE6A2B2885D1BB1EDA02ED6DB/",
+      "tags": []
+    },
+    {
+      "item": "Burlap Headwrap",
+      "short": "burlap.headwrap",
+      "name": "Naval Camo Headwrap",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3781413906",
+      "img": "https://images.steamusercontent.com/ugc/17549050843955864548/88E8DBB8E806AF0D98E9AC9446CAF53A81884311/",
+      "tags": []
+    },
+    {
+      "item": "Burlap Pants",
+      "short": "burlap.trousers",
+      "name": "Farmer Pants",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2042089723",
+      "img": "https://images.steamusercontent.com/ugc/1018317838733977234/D1732E7C36B7471062AAF9801B343F4729F21286/",
+      "tags": []
+    },
+    {
+      "item": "Burlap Pants",
+      "short": "burlap.trousers",
+      "name": "Prisoner | Burlap Pants",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3312499509",
+      "img": "https://images.steamusercontent.com/ugc/2374046185094296437/063466616184A07526813B66768715D84C531343/",
+      "tags": []
+    },
+    {
+      "item": "Burlap Shirt",
+      "short": "burlap.shirt",
+      "name": "Farmer Shirt",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2042087814",
+      "img": "https://images.steamusercontent.com/ugc/1018317838733969787/4D9A80BD0BD5B80856E23542FA625619F90CFEA9/",
+      "tags": []
+    },
+    {
+      "item": "Cap",
+      "short": "hat.cap",
+      "name": "Police 1 Cap",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2847881046",
+      "img": "https://images.steamusercontent.com/ugc/1737846243988030526/7CD5CC5B6165DFA81B0E7DA5C84FA230BA58894D/",
+      "tags": []
+    },
+    {
+      "item": "Cap",
+      "short": "hat.cap",
+      "name": "RustyPoliceCap",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "915520890",
+      "img": "https://images.steamusercontent.com/ugc/817810804121328805/30065CF4A0FC1B6636B00EB7F93C78B2810ADCB1/",
+      "tags": []
+    },
+    {
       "item": "Chair",
       "short": "chair",
       "name": "Gilded Rosace — Chair",
@@ -7068,6 +7189,72 @@
       "code": "PL",
       "id": "3838494659",
       "img": "https://images.steamusercontent.com/ugc/13574936273296822724/BBFE09BB18F598E03A2A122265A07E36313A44A3/",
+      "tags": []
+    },
+    {
+      "item": "Concrete Barricade",
+      "short": "barricade.concrete",
+      "name": "Brick [HOPE] Barricade",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2338601372",
+      "img": "https://images.steamusercontent.com/ugc/1751306620940431421/2CA2FA6AAA217C362DB5385DDB80D60F06E757DD/",
+      "tags": []
+    },
+    {
+      "item": "Concrete Barricade",
+      "short": "barricade.concrete",
+      "name": "Warning Deadly Force Permitted",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2458215219",
+      "img": "https://images.steamusercontent.com/ugc/1760320391479588386/AE0C4D312605AE51442A7C60611431F798D28BD8/",
+      "tags": []
+    },
+    {
+      "item": "Fridge",
+      "short": "fridge",
+      "name": "Altenheim 2.0 fridge",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3852077502",
+      "img": "https://images.steamusercontent.com/ugc/18064207011633922954/759A3C2BF076A11FC6DF28C83B0F0FDC7B435231/",
+      "tags": []
+    },
+    {
+      "item": "Fridge",
+      "short": "fridge",
+      "name": "Altenheim 2.0 tattoostudio",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3855047418",
+      "img": "https://images.steamusercontent.com/ugc/14480210713253372472/B4515FF05D8E3EEFB7302ED787AAB4C6847F837C/",
+      "tags": []
+    },
+    {
+      "item": "Fridge",
+      "short": "fridge",
+      "name": "Cold Cut",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3820795173",
+      "img": "https://images.steamusercontent.com/ugc/17290751132851050999/19496431B0F84BBC238E54BCD0ECC49C27E7BD39/",
+      "tags": []
+    },
+    {
+      "item": "Hoodie",
+      "short": "hoodie",
+      "name": "Farmer Overalls Hoodie",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3645375075",
+      "img": "https://images.steamusercontent.com/ugc/10914118628444591068/E6D711682A6162A19C5C4A8AED3021605DB866F9/",
       "tags": []
     },
     {
@@ -7084,12 +7271,69 @@
     {
       "item": "Hoodie",
       "short": "hoodie",
+      "name": "Prisoner Hoodie",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "1295264283",
+      "img": "https://images.steamusercontent.com/ugc/936056432082936161/D338AB5EF5FE14166384FC35CEA694D3FD51F637/",
+      "tags": []
+    },
+    {
+      "item": "Hoodie",
+      "short": "hoodie",
+      "name": "Prisoner Shirt",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2879581708",
+      "img": "https://images.steamusercontent.com/ugc/1877464856906986277/2AFD3E99FEF2ECA60E8861BE21C63CD9C93BF38B/",
+      "tags": []
+    },
+    {
+      "item": "Hoodie",
+      "short": "hoodie",
       "name": "Toxic Spill Hoodie",
       "set": "vip3",
       "setName": "Pack Leader",
       "code": "PL",
       "id": "3820506035",
       "img": "https://images.steamusercontent.com/ugc/13333228593062555882/B079DCFD90A57468757CC09625C3784CBEAAD4C6/",
+      "tags": []
+    },
+    {
+      "item": "Large Wood Box",
+      "short": "box.wooden.large",
+      "name": "Farmer's Depository",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2042854538",
+      "img": "https://images.steamusercontent.com/ugc/1018317838736807727/FFFF83601B3E91F03865DE9B22AC32BCB80D38A6/",
+      "tags": []
+    },
+    {
+      "item": "Locker",
+      "short": "locker",
+      "name": "Gamesroom | Locker [GLOW]",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3773101070",
+      "img": "https://images.steamusercontent.com/ugc/13392980047487344464/F9497FAA0CF9D9115FCA0CE538A678F35D85D482/",
+      "tags": [
+        "Glow"
+      ]
+    },
+    {
+      "item": "Locker",
+      "short": "locker",
+      "name": "Gun Locker (black)",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3748457117",
+      "img": "https://images.steamusercontent.com/ugc/16155562944322874509/B72061148088EA314A886DA341C8D9E82AE8C571/",
       "tags": []
     },
     {
@@ -7101,6 +7345,17 @@
       "code": "PL",
       "id": "3824276723",
       "img": "https://images.steamusercontent.com/ugc/12262782763229375810/BF728312040C8F5B10FC9A1C3906CA0966800377/",
+      "tags": []
+    },
+    {
+      "item": "Metal Chest Plate",
+      "short": "metal.plate.torso",
+      "name": "ROAD POLICE  Chestplate",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3303449841",
+      "img": "https://images.steamusercontent.com/ugc/2503523314640206439/60D5EC33B11162C2A8F8C888E24BB095195E655F/",
       "tags": []
     },
     {
@@ -7139,12 +7394,45 @@
     {
       "item": "Pants",
       "short": "pants",
+      "name": "Farmer Overalls Pants",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3645372917",
+      "img": "https://images.steamusercontent.com/ugc/14075382093491255458/980DFEF2CC5C33D1E4E722A87DDF305076B0AFDC/",
+      "tags": []
+    },
+    {
+      "item": "Pants",
+      "short": "pants",
       "name": "GLADIATOR Pants",
       "set": "vip3",
       "setName": "Pack Leader",
       "code": "PL",
       "id": "3824277064",
       "img": "https://images.steamusercontent.com/ugc/12933803740691112884/7A6D4FBBE745A28DE54DB8EBFF815654313146A4/",
+      "tags": []
+    },
+    {
+      "item": "Pants",
+      "short": "pants",
+      "name": "Police Pants",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3301727762",
+      "img": "https://images.steamusercontent.com/ugc/2471998117231613530/8BD5E5A6AC741AA42864C4C65E248163382345EC/",
+      "tags": []
+    },
+    {
+      "item": "Pants",
+      "short": "pants",
+      "name": "Prisoner Pants",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2879588909",
+      "img": "https://images.steamusercontent.com/ugc/1898856088426962706/DDE64093FEB62646D2E8BE9154F13C40D346E2E2/",
       "tags": []
     },
     {
@@ -7159,6 +7447,61 @@
       "tags": []
     },
     {
+      "item": "Pants",
+      "short": "pants",
+      "name": "Yellow Police Pants",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "1313091292",
+      "img": "https://images.steamusercontent.com/ugc/932680143334289743/B55476DEEACC7A1296B3C727AB25FDA2DACA528F/",
+      "tags": []
+    },
+    {
+      "item": "PlayerWearable, Cap",
+      "short": "hat.cap",
+      "name": "Burger Cap",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "616246269",
+      "img": "https://images.steamusercontent.com/ugc/306611821582394341/D75E9AF263CE62B0796B0B42E2401E76675032FF/",
+      "tags": []
+    },
+    {
+      "item": "PlayerWearable, Long TShirt",
+      "short": "tshirt.long",
+      "name": "Burger Shirt",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "616246095",
+      "img": "https://images.steamusercontent.com/ugc/306611821582392852/71E91F1A19FC5E109EBFCF2C23FCCE4ACA3F682D/",
+      "tags": []
+    },
+    {
+      "item": "PlayerWearable, Pants",
+      "short": "pants",
+      "name": "Burger Pants",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "616247856",
+      "img": "https://images.steamusercontent.com/ugc/306611821582406537/1C9683CB2891051D0169E5880AD16D45171B9907/",
+      "tags": []
+    },
+    {
+      "item": "PlayerWearable, Work Boots",
+      "short": "shoes.boots",
+      "name": "POLICE BOOTS",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "826626541",
+      "img": "https://images.steamusercontent.com/ugc/108482634795719177/C9B280DA50D17C1CC6B49441CB4737C28E6D1257/",
+      "tags": []
+    },
+    {
       "item": "Roadsign Pants",
       "short": "roadsign.kilt",
       "name": "GLADIATOR Roadsign Kilt",
@@ -7167,6 +7510,17 @@
       "code": "PL",
       "id": "3824277229",
       "img": "https://images.steamusercontent.com/ugc/18277778219856645429/32274A980F878EA63F7D918BE23CAD03662B1B1C/",
+      "tags": []
+    },
+    {
+      "item": "Sheet Metal Double Door",
+      "short": "door.double.hinged.metal",
+      "name": "Pseudonymous' Glass Double Doors",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "1882567303",
+      "img": "https://images.steamusercontent.com/ugc/787492209419011379/29F13CAF072701AE1A996D93012CEC61CB5D5ADD/",
       "tags": []
     },
     {
@@ -7189,6 +7543,28 @@
       "code": "PL",
       "id": "3820506256",
       "img": "https://images.steamusercontent.com/ugc/14688019949530736258/E4F9C2777558B0A0A3CC6BADB19EA266BCF61307/",
+      "tags": []
+    },
+    {
+      "item": "Work Boots",
+      "short": "shoes.boots",
+      "name": "85 Shoes",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3012957456",
+      "img": "https://images.steamusercontent.com/ugc/2037367141712122447/2A7CA638CDB1907D6D955D58A37CBC82277EC6FC/",
+      "tags": []
+    },
+    {
+      "item": "Work Boots",
+      "short": "shoes.boots",
+      "name": "Amber Honeybee - Work Boots",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3853870013",
+      "img": "https://images.steamusercontent.com/ugc/15930898528971538209/1CD05704B3A9B366FFD15DC27CB524974738FA15/",
       "tags": []
     },
     {
