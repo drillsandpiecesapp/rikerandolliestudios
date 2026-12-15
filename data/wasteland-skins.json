@@ -7260,6 +7260,17 @@
     {
       "item": "Fridge",
       "short": "fridge",
+      "name": "Food Box Fridge",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3371919008",
+      "img": "https://images.steamusercontent.com/ugc/5161572138209405/93CBDE3CA2656F7860DDF40A6EC8FA77F07636FD/",
+      "tags": []
+    },
+    {
+      "item": "Fridge",
+      "short": "fridge",
       "name": "Fridge Phone",
       "set": "vip3",
       "setName": "Pack Leader",
