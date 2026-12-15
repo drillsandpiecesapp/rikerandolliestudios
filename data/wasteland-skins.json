@@ -7071,6 +7071,17 @@
       "tags": []
     },
     {
+      "item": "Bed",
+      "short": "bed",
+      "name": "Sketchpad",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3853476704",
+      "img": "https://images.steamusercontent.com/ugc/10269258576077518475/5010FD123CDE3097A39718AD61B9C78A6DD74691/",
+      "tags": []
+    },
+    {
       "item": "Beenie Hat",
       "short": "hat.beenie",
       "name": "Bluesdank's Beenie",
@@ -7216,12 +7227,34 @@
     {
       "item": "Concrete Barricade",
       "short": "barricade.concrete",
+      "name": "Sketchpad",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3853634812",
+      "img": "https://images.steamusercontent.com/ugc/13713994393102387884/89DD7F58596A5F138D8B06E94E06518A21ED1D89/",
+      "tags": []
+    },
+    {
+      "item": "Concrete Barricade",
+      "short": "barricade.concrete",
       "name": "Warning Deadly Force Permitted",
       "set": "vip3",
       "setName": "Pack Leader",
       "code": "PL",
       "id": "2458215219",
       "img": "https://images.steamusercontent.com/ugc/1760320391479588386/AE0C4D312605AE51442A7C60611431F798D28BD8/",
+      "tags": []
+    },
+    {
+      "item": "Electric Furnace",
+      "short": "electric.furnace",
+      "name": "Sketchpad",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3853658123",
+      "img": "https://images.steamusercontent.com/ugc/9370130698363201964/004E6CD389245914550B894A09393F9B691539E7/",
       "tags": []
     },
     {
@@ -7348,12 +7381,34 @@
     {
       "item": "Hoodie",
       "short": "hoodie",
+      "name": "Sketchpad",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3852999374",
+      "img": "https://images.steamusercontent.com/ugc/9366014692112156390/109F9CE699FA2E519A308C8E43EE3A1425AA3056/",
+      "tags": []
+    },
+    {
+      "item": "Hoodie",
+      "short": "hoodie",
       "name": "Toxic Spill Hoodie",
       "set": "vip3",
       "setName": "Pack Leader",
       "code": "PL",
       "id": "3820506035",
       "img": "https://images.steamusercontent.com/ugc/13333228593062555882/B079DCFD90A57468757CC09625C3784CBEAAD4C6/",
+      "tags": []
+    },
+    {
+      "item": "Large Backpack",
+      "short": "largebackpack",
+      "name": "Sketchpad",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3853464144",
+      "img": "https://images.steamusercontent.com/ugc/11076738794214375286/22888E95AEFC34526C0B83CAACD967CEE4D1EF5C/",
       "tags": []
     },
     {
@@ -7499,6 +7554,17 @@
       "code": "PL",
       "id": "2879588909",
       "img": "https://images.steamusercontent.com/ugc/1898856088426962706/DDE64093FEB62646D2E8BE9154F13C40D346E2E2/",
+      "tags": []
+    },
+    {
+      "item": "Pants",
+      "short": "pants",
+      "name": "Sketchpad",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3853055385",
+      "img": "https://images.steamusercontent.com/ugc/14313739236867831891/BC7B2BA93BBE2D65ED9759B5549B05187F0022FA/",
       "tags": []
     },
     {
@@ -7719,6 +7785,17 @@
       "code": "PL",
       "id": "3824277532",
       "img": "https://images.steamusercontent.com/ugc/15395870112916454920/C0B26104EED388BD0C688B537E3E39F1DD2CCC10/",
+      "tags": []
+    },
+    {
+      "item": "Work Boots",
+      "short": "shoes.boots",
+      "name": "Sketchpad",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3853011383",
+      "img": "https://images.steamusercontent.com/ugc/10231568161969623443/9889A726251E8E41DFA6ECB6D9CE0F12BB245229/",
       "tags": []
     },
     {
