@@ -7249,6 +7249,17 @@
     {
       "item": "Fridge",
       "short": "fridge",
+      "name": "Fridge Phone",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2924349200",
+      "img": "https://images.steamusercontent.com/ugc/2027217558437512148/960ADBE02FF1F3484ED4068D095DC09579E8F6C0/",
+      "tags": []
+    },
+    {
+      "item": "Fridge",
+      "short": "fridge",
       "name": "Toilet | Fridge (Transparent)",
       "set": "vip3",
       "setName": "Pack Leader",
