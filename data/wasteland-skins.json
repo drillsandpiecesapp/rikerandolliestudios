@@ -7348,6 +7348,17 @@
     {
       "item": "Garage Door",
       "short": "wall.frame.garagedoor",
+      "name": "GarageDoorWc-Oz",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3814966435",
+      "img": "https://images.steamusercontent.com/ugc/9796805988036958940/ED9CFFA155D860D7845BA154E7877E9A5C2F917D/",
+      "tags": []
+    },
+    {
+      "item": "Garage Door",
+      "short": "wall.frame.garagedoor",
       "name": "Large Window",
       "set": "vip3",
       "setName": "Pack Leader",
@@ -7557,6 +7568,30 @@
       "tags": []
     },
     {
+      "item": "Metal Shop Front",
+      "short": "wall.frame.shopfront.metal",
+      "name": "Diner Shop Front [Glow]",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3772167220",
+      "img": "https://images.steamusercontent.com/ugc/10311657978587351986/9714CF50DB05127457AF0841EB42479EEFE31E95/",
+      "tags": [
+        "Glow"
+      ]
+    },
+    {
+      "item": "Metal Shop Front",
+      "short": "wall.frame.shopfront.metal",
+      "name": "Shipping Container | Shop Front (Green)",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3749935757",
+      "img": "https://images.steamusercontent.com/ugc/14355937146175194012/19564715795B6B349D7FBF0C6491204D64F70558/",
+      "tags": []
+    },
+    {
       "item": "Pants",
       "short": "pants",
       "name": "Farmer Overalls Pants",
@@ -7620,7 +7655,9 @@
       "code": "PL",
       "id": "3853055385",
       "img": "https://images.steamusercontent.com/ugc/14313739236867831891/BC7B2BA93BBE2D65ED9759B5549B05187F0022FA/",
-      "tags": []
+      "tags": [
+        "Christmas"
+      ]
     },
     {
       "item": "Pants",
@@ -7733,6 +7770,28 @@
       "tags": []
     },
     {
+      "item": "Rug",
+      "short": "rug",
+      "name": "Tool Cabinet Rug",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3851391586",
+      "img": "https://images.steamusercontent.com/ugc/10145932706941968573/52689C4501D2912AC2D7F77E09C3626857F981AC/",
+      "tags": []
+    },
+    {
+      "item": "Sheet Metal Door",
+      "short": "door.hinged.metal",
+      "name": "Chain Gate [Transparent]",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2637030274",
+      "img": "https://images.steamusercontent.com/ugc/1773848676019377783/9FD2C1F65D8B543A75B08D4CC1D32F0ED301A479/",
+      "tags": []
+    },
+    {
       "item": "Sheet Metal Door",
       "short": "door.hinged.metal",
       "name": "Rustmas Wonderland Sheet Metal Door",
@@ -7818,6 +7877,17 @@
       "code": "PL",
       "id": "3820506256",
       "img": "https://images.steamusercontent.com/ugc/14688019949530736258/E4F9C2777558B0A0A3CC6BADB19EA266BCF61307/",
+      "tags": []
+    },
+    {
+      "item": "Wood Storage Box",
+      "short": "box.wooden",
+      "name": "Wooden Crate (Transparent)",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3482913437",
+      "img": "https://images.steamusercontent.com/ugc/16329794918503890733/BCE153A79DC77337911717F7299D50B1D34F3E87/",
       "tags": []
     },
     {
