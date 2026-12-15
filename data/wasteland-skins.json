@@ -7247,6 +7247,17 @@
       "tags": []
     },
     {
+      "item": "Fridge",
+      "short": "fridge",
+      "name": "Toilet | Fridge (Transparent)",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3603296298",
+      "img": "https://images.steamusercontent.com/ugc/12152224299412823586/FAA4BE8144E9624A3E2E8093E3BCB271F8CC5046/",
+      "tags": []
+    },
+    {
       "item": "Hoodie",
       "short": "hoodie",
       "name": "Farmer Overalls Hoodie",
@@ -7510,6 +7521,61 @@
       "code": "PL",
       "id": "3824277229",
       "img": "https://images.steamusercontent.com/ugc/18277778219856645429/32274A980F878EA63F7D918BE23CAD03662B1B1C/",
+      "tags": []
+    },
+    {
+      "item": "Sheet Metal Door",
+      "short": "door.hinged.metal",
+      "name": "Rustmas Wonderland Sheet Metal Door",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3852756849",
+      "img": "https://images.steamusercontent.com/ugc/17085418390251581294/F0B89A9ABE1A7DAD4831BF000B7280B70A92714D/",
+      "tags": []
+    },
+    {
+      "item": "Sheet Metal Door",
+      "short": "door.hinged.metal",
+      "name": "Sheet Metal Baby Toilet Door",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2719368419",
+      "img": "https://images.steamusercontent.com/ugc/1843661703076868795/460036AA985D0837AFA508F8E46A4625B6586F95/",
+      "tags": []
+    },
+    {
+      "item": "Sheet Metal Door",
+      "short": "door.hinged.metal",
+      "name": "Toilet Cubicle Metal Door",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2979074924",
+      "img": "https://images.steamusercontent.com/ugc/2021598201371090720/AFF2654E731532A017A990C5ED95D6A58D3B7539/",
+      "tags": []
+    },
+    {
+      "item": "Sheet Metal Door",
+      "short": "door.hinged.metal",
+      "name": "Toilet SMD",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3762701931",
+      "img": "https://images.steamusercontent.com/ugc/15385481640678847237/3091788C9ED9E89C09D021CDD8E25E3FF78124DC/",
+      "tags": []
+    },
+    {
+      "item": "Sheet Metal Door",
+      "short": "door.hinged.metal",
+      "name": "Xmas Gift Sheet Metal Door",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3852736610",
+      "img": "https://images.steamusercontent.com/ugc/10412590349957389647/224DAE68172D42851BB163CC77A9B2BE9E8FED86/",
       "tags": []
     },
     {
