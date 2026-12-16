@@ -7767,6 +7767,30 @@
     {
       "item": "Locker",
       "short": "locker",
+      "name": "Antique Locker",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3245897217",
+      "img": "https://images.steamusercontent.com/ugc/2474242308008603116/2FA62280D514478D716B040F9D78AB37391F0201/",
+      "tags": []
+    },
+    {
+      "item": "Locker",
+      "short": "locker",
+      "name": "Beverage Cooler Glowing",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "1299230167",
+      "img": "https://images.steamusercontent.com/ugc/927049541550284090/9430EB90EAEBDC428E6F8A34486075D7E45CC3E0/",
+      "tags": [
+        "Glow"
+      ]
+    },
+    {
+      "item": "Locker",
+      "short": "locker",
       "name": "Gamesroom | Locker [GLOW]",
       "set": "vip3",
       "setName": "Pack Leader",
@@ -7786,6 +7810,50 @@
       "code": "PL",
       "id": "3748457117",
       "img": "https://images.steamusercontent.com/ugc/16155562944322874509/B72061148088EA314A886DA341C8D9E82AE8C571/",
+      "tags": []
+    },
+    {
+      "item": "Locker",
+      "short": "locker",
+      "name": "Rootbound Relic Locker",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3848199786",
+      "img": "https://images.steamusercontent.com/ugc/14064277664232471486/6AFE7BCB21765D7081B7D59FE395678AEEE3D743/",
+      "tags": []
+    },
+    {
+      "item": "Locker",
+      "short": "locker",
+      "name": "Rusty Locker",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "899575791",
+      "img": "https://images.steamusercontent.com/ugc/169290637637719092/E7DFCC249D995EF3C0F572C228F9CD9108F55A2E/",
+      "tags": []
+    },
+    {
+      "item": "Locker",
+      "short": "locker",
+      "name": "The Old Locker",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "898982856",
+      "img": "https://images.steamusercontent.com/ugc/82596042381750391/8AC7BB279A294304DC3EBCC4A5F32B1A49D7C312/",
+      "tags": []
+    },
+    {
+      "item": "Locker",
+      "short": "locker",
+      "name": "TOOLS",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3649882788",
+      "img": "https://images.steamusercontent.com/ugc/17843117812527742674/14414728A69451F5D04810E2FC84A061331CC357/",
       "tags": []
     },
     {
