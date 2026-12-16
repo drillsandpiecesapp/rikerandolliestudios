@@ -7262,12 +7262,45 @@
     {
       "item": "Chair",
       "short": "chair",
+      "name": "D.O.A Chair",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "889953034",
+      "img": "https://images.steamusercontent.com/ugc/81469096712274657/22F8ABB523E49B06C8B98A8245207B7D96FB8546/",
+      "tags": []
+    },
+    {
+      "item": "Chair",
+      "short": "chair",
+      "name": "Devilish Chair",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3344359735",
+      "img": "https://images.steamusercontent.com/ugc/2462996625196114096/AA64AAD603CD67E46E5ACFA2F092BFFE00286C27/",
+      "tags": []
+    },
+    {
+      "item": "Chair",
+      "short": "chair",
       "name": "Gilded Rosace — Chair",
       "set": "vip3",
       "setName": "Pack Leader",
       "code": "PL",
       "id": "3838494659",
       "img": "https://images.steamusercontent.com/ugc/13574936273296822724/BBFE09BB18F598E03A2A122265A07E36313A44A3/",
+      "tags": []
+    },
+    {
+      "item": "Chair",
+      "short": "chair",
+      "name": "Keeper’s Chair",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3852351170",
+      "img": "https://images.steamusercontent.com/ugc/13881389353982404412/88CA4303C509FE75D0E4AF5AE6061F755F85D0CB/",
       "tags": []
     },
     {
@@ -7420,6 +7453,17 @@
     {
       "item": "Garage Door",
       "short": "wall.frame.garagedoor",
+      "name": "Church Window",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2549521530",
+      "img": "https://images.steamusercontent.com/ugc/1710789259414655247/90B4CA574AF4A0DFF4E0AACC2B8C96876495F712/",
+      "tags": []
+    },
+    {
+      "item": "Garage Door",
+      "short": "wall.frame.garagedoor",
       "name": "GarageDoorWc-Oz",
       "set": "vip3",
       "setName": "Pack Leader",
@@ -7455,6 +7499,19 @@
     {
       "item": "Garage Door",
       "short": "wall.frame.garagedoor",
+      "name": "Hell Portal Garage Door (Transparent & GLOW)",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3634779021",
+      "img": "https://images.steamusercontent.com/ugc/16672710685101679488/CAA1947402D9A186CA04A209DE03955D9601C655/",
+      "tags": [
+        "Glow"
+      ]
+    },
+    {
+      "item": "Garage Door",
+      "short": "wall.frame.garagedoor",
       "name": "Large Window",
       "set": "vip3",
       "setName": "Pack Leader",
@@ -7466,12 +7523,67 @@
     {
       "item": "Garage Door",
       "short": "wall.frame.garagedoor",
+      "name": "Rusty Iron Gate",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2042440343",
+      "img": "https://images.steamusercontent.com/ugc/1029576916529470170/913FA64781AA633602F944F851A8EE6AB0B301E5/",
+      "tags": []
+    },
+    {
+      "item": "Garage Door",
+      "short": "wall.frame.garagedoor",
+      "name": "Shipping Container Door [blue]",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "1405801926",
+      "img": "https://images.steamusercontent.com/ugc/920304477978094852/81CBCEA5BB27E45FADD2A10A64A018094A8B4A66/",
+      "tags": []
+    },
+    {
+      "item": "Garage Door",
+      "short": "wall.frame.garagedoor",
       "name": "Sketchpad",
       "set": "vip3",
       "setName": "Pack Leader",
       "code": "PL",
       "id": "3853597602",
       "img": "https://images.steamusercontent.com/ugc/10368114082150399297/1518F2FFE1A59222D48D349E3BE48E2464EB1CD8/",
+      "tags": []
+    },
+    {
+      "item": "Garage Door",
+      "short": "wall.frame.garagedoor",
+      "name": "Stone Castle Window - Small",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3446848661",
+      "img": "https://images.steamusercontent.com/ugc/6297700258791524/EAA5D2CA00A23ECBF0F4F7A24A81651FE1767414/",
+      "tags": []
+    },
+    {
+      "item": "Garage Door",
+      "short": "wall.frame.garagedoor",
+      "name": "Stone Castle Window - Small - Stained Glass",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3447481815",
+      "img": "https://images.steamusercontent.com/ugc/6297700261035540/67DE9776EA66AE0F7F4F724C2163BAC57985671C/",
+      "tags": []
+    },
+    {
+      "item": "Garage Door",
+      "short": "wall.frame.garagedoor",
+      "name": "Stone Castle Window - Stained Glass",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3447485505",
+      "img": "https://images.steamusercontent.com/ugc/6297700261050431/645C0ABBDFB7048CEC43668FBDCDAF2E66D9A963/",
       "tags": []
     },
     {
@@ -7956,6 +8068,17 @@
     {
       "item": "Rug",
       "short": "rug",
+      "name": "Red Carpet",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2680615251",
+      "img": "https://images.steamusercontent.com/ugc/1840280897961064143/481841B19D9C74B19AB62B4116744C9693E7F568/",
+      "tags": []
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
       "name": "Rug | Manhole [V2] (w/Drainage Holes)",
       "set": "vip3",
       "setName": "Pack Leader",
@@ -8096,6 +8219,17 @@
       "code": "PL",
       "id": "3852736610",
       "img": "https://images.steamusercontent.com/ugc/10412590349957389647/224DAE68172D42851BB163CC77A9B2BE9E8FED86/",
+      "tags": []
+    },
+    {
+      "item": "Sheet Metal Double Door",
+      "short": "door.double.hinged.metal",
+      "name": "Peacemaker Double Sheet Container Door",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "1877221549",
+      "img": "https://images.steamusercontent.com/ugc/773980614488671658/CC07139E02DAB6DD6DF2E777FF946EA8269DEE92/",
       "tags": []
     },
     {
