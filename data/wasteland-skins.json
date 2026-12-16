@@ -7095,6 +7095,28 @@
     {
       "item": "Bed",
       "short": "bed",
+      "name": "Burned Bed",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3621268647",
+      "img": "https://images.steamusercontent.com/ugc/15083245788076345887/DE4C8A2B979B89CB259E95DE77059EDF79943829/",
+      "tags": []
+    },
+    {
+      "item": "Bed",
+      "short": "bed",
+      "name": "Silent Witness | Bed",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3583010125",
+      "img": "https://images.steamusercontent.com/ugc/10295152728243784030/A73CD72D9DC07F554FD7A44213F5E16285E5135A/",
+      "tags": []
+    },
+    {
+      "item": "Bed",
+      "short": "bed",
       "name": "Sketchpad",
       "set": "vip3",
       "setName": "Pack Leader",
@@ -7102,6 +7124,19 @@
       "id": "3853476704",
       "img": "https://images.steamusercontent.com/ugc/10269258576077518475/5010FD123CDE3097A39718AD61B9C78A6DD74691/",
       "tags": []
+    },
+    {
+      "item": "Bed",
+      "short": "bed",
+      "name": "Terrible Bed(GLOW)(Transparency)",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3582225297",
+      "img": "https://images.steamusercontent.com/ugc/15392200907191760704/9B87E63C117F5292D86009E0E9B1DE295E4A64D7/",
+      "tags": [
+        "Glow"
+      ]
     },
     {
       "item": "Beenie Hat",
@@ -7346,6 +7381,30 @@
       "tags": []
     },
     {
+      "item": "Furnace",
+      "short": "furnace",
+      "name": "Fire God",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3744683493",
+      "img": "https://images.steamusercontent.com/ugc/10351770253596032140/3961CD79D5F898F734FF184F7209160169CECE3D/",
+      "tags": []
+    },
+    {
+      "item": "Furnace",
+      "short": "furnace",
+      "name": "Tree Stump Furnace [Glow] [v2]",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3686202411",
+      "img": "https://images.steamusercontent.com/ugc/12168275314266711167/E72ADFD9A32E5C6F5E948D0090DEF59C1C624610/",
+      "tags": [
+        "Glow"
+      ]
+    },
+    {
       "item": "Garage Door",
       "short": "wall.frame.garagedoor",
       "name": "GarageDoorWc-Oz",
@@ -7469,12 +7528,34 @@
     {
       "item": "Large Wood Box",
       "short": "box.wooden.large",
+      "name": "Arctic Vault",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3569318621",
+      "img": "https://images.steamusercontent.com/ugc/14917755382851334173/617361AA22B170B8E8072A1E10DB272E9237DE2A/",
+      "tags": []
+    },
+    {
+      "item": "Large Wood Box",
+      "short": "box.wooden.large",
       "name": "Farmer's Depository",
       "set": "vip3",
       "setName": "Pack Leader",
       "code": "PL",
       "id": "2042854538",
       "img": "https://images.steamusercontent.com/ugc/1018317838736807727/FFFF83601B3E91F03865DE9B22AC32BCB80D38A6/",
+      "tags": []
+    },
+    {
+      "item": "Large Wood Box",
+      "short": "box.wooden.large",
+      "name": "Witches Table",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3338689669",
+      "img": "https://images.steamusercontent.com/ugc/2443855692529188706/BC9C11AA61F3F24ACA26BD74AB98636A8226E4B2/",
       "tags": []
     },
     {
@@ -7499,6 +7580,17 @@
       "code": "PL",
       "id": "3748457117",
       "img": "https://images.steamusercontent.com/ugc/16155562944322874509/B72061148088EA314A886DA341C8D9E82AE8C571/",
+      "tags": []
+    },
+    {
+      "item": "Locker",
+      "short": "locker",
+      "name": "Witches Locker",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3338610783",
+      "img": "https://images.steamusercontent.com/ugc/2443855692528489391/49C398D06B48300F5A28D8030AD7FCFBE978A952/",
       "tags": []
     },
     {
@@ -7761,6 +7853,61 @@
     {
       "item": "Rug",
       "short": "rug",
+      "name": "Blue  x White | Tiles",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3253655513",
+      "img": "https://images.steamusercontent.com/ugc/2441592570348412720/5BA451A03D8ABF4C472A5AF549D458223C83CBD8/",
+      "tags": []
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
+      "name": "Cursed Floor | Rug",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3580987359",
+      "img": "https://images.steamusercontent.com/ugc/10435738011912063344/BC3BC190F52D74C82D7147DE30CAB9321E6714F8/",
+      "tags": []
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
+      "name": "Hay | Rug (Transparency)",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3785021810",
+      "img": "https://images.steamusercontent.com/ugc/18190523539652538989/725DA202E354E884186A45A2343DCAD95F274C32/",
+      "tags": []
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
+      "name": "HO-HO-HO! | RUG",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3852038711",
+      "img": "https://images.steamusercontent.com/ugc/17731500676274121467/80DF4BB4FFFD1177FF473B77EE7C6062CEB3B319/",
+      "tags": []
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
+      "name": "Manhole | RUG [dark]",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3260193647",
+      "img": "https://images.steamusercontent.com/ugc/2464111110637403319/2162CD6CEFA00D409A6E3B33EFBC7DDDA5966E37/",
+      "tags": []
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
       "name": "Plant Rug",
       "set": "vip3",
       "setName": "Pack Leader",
@@ -7768,6 +7915,74 @@
       "id": "2840775808",
       "img": "https://images.steamusercontent.com/ugc/1931499496404884611/AE3C214A16CF35F7A2F475ADD27CB536C5E9EED3/",
       "tags": []
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
+      "name": "Rug | Manhole [V2] (w/Drainage Holes)",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3466242444",
+      "img": "https://images.steamusercontent.com/ugc/33322383280876719/4E64FABE45CAF7E52E6475A832C288FF7F0FFAED/",
+      "tags": []
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
+      "name": "Service Mat",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3839956786",
+      "img": "https://images.steamusercontent.com/ugc/11552847210747387371/EA928832C30FFB21B3CC3842F94FAF4041E58659/",
+      "tags": []
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
+      "name": "Silent Witness | Rug",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3582066457",
+      "img": "https://images.steamusercontent.com/ugc/17069214227335375625/DF7C7363D932015C415CBBAFB3FB544D904842C9/",
+      "tags": []
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
+      "name": "Silver's Le Ancient Book Rug",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2544663108",
+      "img": "https://images.steamusercontent.com/ugc/1684893064240903718/76620DC24D59357E74B0EE7C3B725E4C6F717665/",
+      "tags": []
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
+      "name": "Silver's Old Bookcase Rug",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2544671517",
+      "img": "https://images.steamusercontent.com/ugc/1684893064240953066/5A883BDAC017C670BB639A61BB23849AB9E229BC/",
+      "tags": []
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
+      "name": "Tomb of Enemies Rug (Glow)",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3074914669",
+      "img": "https://images.steamusercontent.com/ugc/2195002290122732556/0D836DE4D6A5F6BAA8A49A1D014F2322112DF1DE/",
+      "tags": [
+        "Glow"
+      ]
     },
     {
       "item": "Rug",
@@ -7858,6 +8073,17 @@
       "tags": []
     },
     {
+      "item": "Table",
+      "short": "table",
+      "name": "Ritual table",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "1115130925",
+      "img": "https://images.steamusercontent.com/ugc/849346468949553281/C2EC1E6339D2C5470BE08058A5982261E94CC3DB/",
+      "tags": []
+    },
+    {
       "item": "Tactical Gloves",
       "short": "tactical.gloves",
       "name": "GLADIATOR Tactical Gloves",
@@ -7877,6 +8103,17 @@
       "code": "PL",
       "id": "3820506256",
       "img": "https://images.steamusercontent.com/ugc/14688019949530736258/E4F9C2777558B0A0A3CC6BADB19EA266BCF61307/",
+      "tags": []
+    },
+    {
+      "item": "Water Purifier",
+      "short": "water.purifier",
+      "name": "Witches Brew",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3340766333",
+      "img": "https://images.steamusercontent.com/ugc/2443855692547062246/4EAC975684FA845FF517D8A775EAF0045BC9F323/",
       "tags": []
     },
     {
