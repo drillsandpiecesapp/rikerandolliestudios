@@ -7073,6 +7073,17 @@
     {
       "item": "Armored Double Door",
       "short": "door.double.hinged.toptier",
+      "name": "Gothic Double Door",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3690453891",
+      "img": "https://images.steamusercontent.com/ugc/10960066982406670339/A64A45BB0766CA1A4F3F8E4AEC240E000A6A6215/",
+      "tags": []
+    },
+    {
+      "item": "Armored Double Door",
+      "short": "door.double.hinged.toptier",
       "name": "Sketchpad",
       "set": "vip3",
       "setName": "Pack Leader",
@@ -7304,6 +7315,17 @@
       "tags": []
     },
     {
+      "item": "Chair",
+      "short": "chair",
+      "name": "Wrought Iron | Chair (Transparent)",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3714303888",
+      "img": "https://images.steamusercontent.com/ugc/17387974618223883720/09F6811F19E44D24562CA7D069F1B63FEF25A0F5/",
+      "tags": []
+    },
+    {
       "item": "Concrete Barricade",
       "short": "barricade.concrete",
       "name": "Brick [HOPE] Barricade",
@@ -7464,6 +7486,19 @@
     {
       "item": "Garage Door",
       "short": "wall.frame.garagedoor",
+      "name": "Direct Relief Container V2 [GLOW] [Transparent]",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3297504196",
+      "img": "https://images.steamusercontent.com/ugc/2481004682505029136/5E5249CF13B7BE8F694797432E0792C451D86A63/",
+      "tags": [
+        "Glow"
+      ]
+    },
+    {
+      "item": "Garage Door",
+      "short": "wall.frame.garagedoor",
       "name": "GarageDoorWc-Oz",
       "set": "vip3",
       "setName": "Pack Leader",
@@ -7494,6 +7529,17 @@
       "code": "PL",
       "id": "2985558279",
       "img": "https://images.steamusercontent.com/ugc/2036236169022135489/12242EC80E13361E3260C283D88076AA54677F03/",
+      "tags": []
+    },
+    {
+      "item": "Garage Door",
+      "short": "wall.frame.garagedoor",
+      "name": "Gothic Window | Transparent Garage Door",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3766006507",
+      "img": "https://images.steamusercontent.com/ugc/11979815452319614860/A8A75ABDCDE838B16166CB62822DD28437D827B9/",
       "tags": []
     },
     {
@@ -7694,6 +7740,17 @@
       "code": "PL",
       "id": "2042854538",
       "img": "https://images.steamusercontent.com/ugc/1018317838736807727/FFFF83601B3E91F03865DE9B22AC32BCB80D38A6/",
+      "tags": []
+    },
+    {
+      "item": "Large Wood Box",
+      "short": "box.wooden.large",
+      "name": "Stained Glass Sulfur Box",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3845832648",
+      "img": "https://images.steamusercontent.com/ugc/16455937137923264547/2ECF75F7AA676A06F79CFFCD0692863BE2514A51/",
       "tags": []
     },
     {
@@ -8156,6 +8213,17 @@
       "tags": []
     },
     {
+      "item": "Rug",
+      "short": "rug",
+      "name": "Wrought Iron | Rug (Transparent)",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3710853247",
+      "img": "https://images.steamusercontent.com/ugc/16634176748614153488/BFB0CEEE5761BD5F7302CE1022B51C2066610EF2/",
+      "tags": []
+    },
+    {
       "item": "Sheet Metal Door",
       "short": "door.hinged.metal",
       "name": "Chain Gate [Transparent]",
@@ -8224,6 +8292,17 @@
     {
       "item": "Sheet Metal Double Door",
       "short": "door.double.hinged.metal",
+      "name": "Gothic Revival Double Door",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3488332961",
+      "img": "https://images.steamusercontent.com/ugc/18204454746795564356/DE258F8D9AA5DC8EFE84B571AAAA75BF4ACDF951/",
+      "tags": []
+    },
+    {
+      "item": "Sheet Metal Double Door",
+      "short": "door.double.hinged.metal",
       "name": "Peacemaker Double Sheet Container Door",
       "set": "vip3",
       "setName": "Pack Leader",
@@ -8244,6 +8323,28 @@
       "tags": []
     },
     {
+      "item": "Sheet Metal Double Door",
+      "short": "door.double.hinged.metal",
+      "name": "The Hollow Saint",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3817772165",
+      "img": "https://images.steamusercontent.com/ugc/16317032947067429976/DE31B9172E60D225562F335E6A4FE4F2B1A20217/",
+      "tags": []
+    },
+    {
+      "item": "Table",
+      "short": "table",
+      "name": "Church Table",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2549530327",
+      "img": "https://images.steamusercontent.com/ugc/1710789259414697841/C00CF888FEE1850DAB64BBDB83B4A4155B5D19C4/",
+      "tags": []
+    },
+    {
       "item": "Table",
       "short": "table",
       "name": "Ritual table",
@@ -8252,6 +8353,17 @@
       "code": "PL",
       "id": "1115130925",
       "img": "https://images.steamusercontent.com/ugc/849346468949553281/C2EC1E6339D2C5470BE08058A5982261E94CC3DB/",
+      "tags": []
+    },
+    {
+      "item": "Table",
+      "short": "table",
+      "name": "Wrought Iron | Table (Transparent)",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3714300673",
+      "img": "https://images.steamusercontent.com/ugc/9900783662880603047/C28672A836D6A1D712CD4F154D177EA2936B66AF/",
       "tags": []
     },
     {
@@ -8296,6 +8408,17 @@
       "code": "PL",
       "id": "3482913437",
       "img": "https://images.steamusercontent.com/ugc/16329794918503890733/BCE153A79DC77337911717F7299D50B1D34F3E87/",
+      "tags": []
+    },
+    {
+      "item": "Wood Storage Box",
+      "short": "box.wooden",
+      "name": "Wrought Iron | Box (Transparent)",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3701233111",
+      "img": "https://images.steamusercontent.com/ugc/15171332160088376264/FB7BEE1B755A08D0B8F927A28F566CD20475C85A/",
       "tags": []
     },
     {
@@ -8518,17 +8641,6 @@
       "code": "A",
       "id": "3848402470",
       "img": "https://images.steamusercontent.com/ugc/12272271190629114886/C7A8B03898B27244D67155FEB44554D06B52FF32/",
-      "tags": []
-    },
-    {
-      "item": "Chair",
-      "short": "chair",
-      "name": "Wrought Iron | Chair (Transparent)",
-      "set": "admin",
-      "setName": "Admin",
-      "code": "A",
-      "id": "3714303888",
-      "img": "https://images.steamusercontent.com/ugc/17387974618223883720/09F6811F19E44D24562CA7D069F1B63FEF25A0F5/",
       "tags": []
     },
     {
@@ -9067,17 +9179,6 @@
       ]
     },
     {
-      "item": "Rug",
-      "short": "rug",
-      "name": "Wrought Iron | Rug (Transparent)",
-      "set": "admin",
-      "setName": "Admin",
-      "code": "A",
-      "id": "3710853247",
-      "img": "https://images.steamusercontent.com/ugc/16634176748614153488/BFB0CEEE5761BD5F7302CE1022B51C2066610EF2/",
-      "tags": []
-    },
-    {
       "item": "Sheet Metal Door",
       "short": "door.hinged.metal",
       "name": "RO Portal Door v2",
@@ -9154,17 +9255,6 @@
       "code": "A",
       "id": "3848409901",
       "img": "https://images.steamusercontent.com/ugc/10610226692372929857/D051C26A3041107AD93AFAD8038BB0FFDD072524/",
-      "tags": []
-    },
-    {
-      "item": "Table",
-      "short": "table",
-      "name": "Wrought Iron | Table (Transparent)",
-      "set": "admin",
-      "setName": "Admin",
-      "code": "A",
-      "id": "3714300673",
-      "img": "https://images.steamusercontent.com/ugc/9900783662880603047/C28672A836D6A1D712CD4F154D177EA2936B66AF/",
       "tags": []
     },
     {
@@ -9255,17 +9345,6 @@
       "code": "A",
       "id": "3848409441",
       "img": "https://images.steamusercontent.com/ugc/15887494493253984087/A9802777D7A99BA9B7EE0CA200AC121421E64A23/",
-      "tags": []
-    },
-    {
-      "item": "Wood Storage Box",
-      "short": "box.wooden",
-      "name": "Wrought Iron | Box (Transparent)",
-      "set": "admin",
-      "setName": "Admin",
-      "code": "A",
-      "id": "3701233111",
-      "img": "https://images.steamusercontent.com/ugc/15171332160088376264/FB7BEE1B755A08D0B8F927A28F566CD20475C85A/",
       "tags": []
     },
     {
