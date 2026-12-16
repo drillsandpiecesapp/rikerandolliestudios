@@ -7372,6 +7372,19 @@
     {
       "item": "Fridge",
       "short": "fridge",
+      "name": "Gothic Tower - Fridge (Glow)",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3805822330",
+      "img": "https://images.steamusercontent.com/ugc/13598551643561000448/5FA6BA8DD02B94730DDE8D93147A497957CCC38D/",
+      "tags": [
+        "Glow"
+      ]
+    },
+    {
+      "item": "Fridge",
+      "short": "fridge",
       "name": "Toilet | Fridge (Transparent)",
       "set": "vip3",
       "setName": "Pack Leader",
@@ -7413,6 +7426,30 @@
       "code": "PL",
       "id": "3814966435",
       "img": "https://images.steamusercontent.com/ugc/9796805988036958940/ED9CFFA155D860D7845BA154E7877E9A5C2F917D/",
+      "tags": []
+    },
+    {
+      "item": "Garage Door",
+      "short": "wall.frame.garagedoor",
+      "name": "Gothic Castle | Garage Door (Glow)",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3433935217",
+      "img": "https://images.steamusercontent.com/ugc/55836051149829867/8D9E947C20EB8C9E5302E24D2923D8FC3CBF8A75/",
+      "tags": [
+        "Glow"
+      ]
+    },
+    {
+      "item": "Garage Door",
+      "short": "wall.frame.garagedoor",
+      "name": "Gothic Garage Door",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2985558279",
+      "img": "https://images.steamusercontent.com/ugc/2036236169022135489/12242EC80E13361E3260C283D88076AA54677F03/",
       "tags": []
     },
     {
