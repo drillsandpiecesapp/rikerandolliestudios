@@ -8127,12 +8127,36 @@
     {
       "item": "Rug",
       "short": "rug",
+      "name": "Blood rug [GLOW]",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2488365055",
+      "img": "https://images.steamusercontent.com/ugc/1770456280463156946/AAFCC59C948B55B18333A06B77BFC1371EECF60E/",
+      "tags": [
+        "Glow"
+      ]
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
       "name": "Blue  x White | Tiles",
       "set": "vip3",
       "setName": "Pack Leader",
       "code": "PL",
       "id": "3253655513",
       "img": "https://images.steamusercontent.com/ugc/2441592570348412720/5BA451A03D8ABF4C472A5AF549D458223C83CBD8/",
+      "tags": []
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
+      "name": "Bubble Rug | v.2",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3307982972",
+      "img": "https://images.steamusercontent.com/ugc/2487761350989025868/490493346413D32C48164B6A544DE76110BA6FBC/",
       "tags": []
     },
     {
@@ -8160,6 +8184,19 @@
     {
       "item": "Rug",
       "short": "rug",
+      "name": "Helipad Rug (Angular) GLOW",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2868361073",
+      "img": "https://images.steamusercontent.com/ugc/1806529912259050141/C256D044CA21F33F5DB98DCFEEB037B6BC2657F6/",
+      "tags": [
+        "Glow"
+      ]
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
       "name": "HO-HO-HO! | RUG",
       "set": "vip3",
       "setName": "Pack Leader",
@@ -8171,12 +8208,89 @@
     {
       "item": "Rug",
       "short": "rug",
+      "name": "Hopscotch Rug",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "1362493314",
+      "img": "https://images.steamusercontent.com/ugc/2418872573831122900/B2804A04F56B4CF90378D246AD31CB6EF98669F8/",
+      "tags": []
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
+      "name": "Improvised Helipad Rug",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2950559730",
+      "img": "https://images.steamusercontent.com/ugc/2048614695636880630/710B8B1223B255687D453F37A75965B1002E63A0/",
+      "tags": []
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
+      "name": "Industrial Grid (red)",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2991316611",
+      "img": "https://images.steamusercontent.com/ugc/2027230478240259342/3305EEF8F9F1CAB663585F45E735FB14E795D855/",
+      "tags": []
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
+      "name": "Leprechauns Lost Loot Rug",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3441920165",
+      "img": "https://images.steamusercontent.com/ugc/2919521344844297/E4BAA26AAB18BD85DF8DD2514E470D10CE475688/",
+      "tags": []
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
       "name": "Manhole | RUG [dark]",
       "set": "vip3",
       "setName": "Pack Leader",
       "code": "PL",
       "id": "3260193647",
       "img": "https://images.steamusercontent.com/ugc/2464111110637403319/2162CD6CEFA00D409A6E3B33EFBC7DDDA5966E37/",
+      "tags": []
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
+      "name": "Model 2 Home Rug",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "1264954348",
+      "img": "https://images.steamusercontent.com/ugc/933801964690902736/78EEAFF941D61B58CC78D7C647F0D62A155007DF/",
+      "tags": []
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
+      "name": "Money Flex Rug",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3273806838",
+      "img": "https://images.steamusercontent.com/ugc/2467490797798729094/2A8BA233CA7E4C7674BFD95F36B2D6DC32D4B401/",
+      "tags": []
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
+      "name": "Mosquito net | Rug",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3279289639",
+      "img": "https://images.steamusercontent.com/ugc/2544052715630193219/AE95D151362742460456887825E19874ADD37081/",
       "tags": []
     },
     {
@@ -8204,12 +8318,34 @@
     {
       "item": "Rug",
       "short": "rug",
+      "name": "Rubber Mat v2",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2113651914",
+      "img": "https://images.steamusercontent.com/ugc/1039715510740438384/7F1376B1996995390E1476C13FF294A8CF85340E/",
+      "tags": []
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
       "name": "Rug | Manhole [V2] (w/Drainage Holes)",
       "set": "vip3",
       "setName": "Pack Leader",
       "code": "PL",
       "id": "3466242444",
       "img": "https://images.steamusercontent.com/ugc/33322383280876719/4E64FABE45CAF7E52E6475A832C288FF7F0FFAED/",
+      "tags": []
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
+      "name": "Rust Camper Blueprint",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3856235290",
+      "img": "https://images.steamusercontent.com/ugc/10895672082789870381/210CA790DCD08123A864C43D5C8F258386466675/",
       "tags": []
     },
     {
@@ -8259,6 +8395,28 @@
     {
       "item": "Rug",
       "short": "rug",
+      "name": "Skull Circle",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3307276428",
+      "img": "https://images.steamusercontent.com/ugc/2461865653123488388/F83673F80D6CD5F06E969F402EFEEE4050C18ADD/",
+      "tags": []
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
+      "name": "Storm Drain || Rug",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "3173042191",
+      "img": "https://images.steamusercontent.com/ugc/2474235970357895511/EC76E34B2B8E61D061E44A151CC6A3A9559CE0CA/",
+      "tags": []
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
       "name": "Tomb of Enemies Rug (Glow)",
       "set": "vip3",
       "setName": "Pack Leader",
@@ -8278,6 +8436,17 @@
       "code": "PL",
       "id": "3851391586",
       "img": "https://images.steamusercontent.com/ugc/10145932706941968573/52689C4501D2912AC2D7F77E09C3626857F981AC/",
+      "tags": []
+    },
+    {
+      "item": "Rug",
+      "short": "rug",
+      "name": "Welded Rug",
+      "set": "vip3",
+      "setName": "Pack Leader",
+      "code": "PL",
+      "id": "2996484400",
+      "img": "https://images.steamusercontent.com/ugc/2018224307164665844/D448549FAD9A06F60DC9DCF4006239FAF20E5D3A/",
       "tags": []
     },
     {
