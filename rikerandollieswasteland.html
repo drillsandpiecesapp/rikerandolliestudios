@@ -113,6 +113,7 @@ article>section[hidden]{display:none}</style></head>
   <li><a href="#qol">Quality of life</a></li>
   <li><a href="#chat">Chat, PMs and Discord</a></li>
   <li><a href="#trading">Trading with players</a></li>
+  <li><a href="#auction">Auction House</a></li>
   <li><a href="#garage">Vehicle garage</a></li>
   <li><a href="#town">Town and travel</a></li>
   <li><a href="#raids">Raid bases</a></li>
@@ -123,6 +124,8 @@ article>section[hidden]{display:none}</style></head>
   <li><a href="#hot-zone">Hot Zone (Airfield air drop)</a></li>
   <li><a href="#bosses">Bosses and special weapons</a></li>
   <li><a href="#zombies">Zombies</a></li>
+  <li><a href="#zombie-raids">Zombie raids on your base</a></li>
+  <li><a href="#grit-rush">Grit Rush challenges</a></li>
   <li><a href="#commands">All player commands</a></li>
   <li><a href="#links">Links</a></li>
 </ol></details></nav>
@@ -425,6 +428,14 @@ article>section[hidden]{display:none}</style></head>
   <li><b>Quest givers:</b> the <b>Quartermaster</b> stands next to the <code>/town</code> arrival point. Press E on a quest giver to see what they offer. Some quests must be taken and handed in there.</li>
   <li>Chat: <code>/quests daily</code>, <code>weekly</code>, <code>list</code>, <code>info &lt;id&gt;</code>, <code>take &lt;id&gt;</code>, <code>drop &lt;id&gt;</code>, <code>turnin &lt;id&gt;</code>, <code>chat</code>.</li>
 </ul>
+<h4 id="gear">Gatherer's Gear</h4>
+<p>Four quest chains in <b>/menu &gt; Progress &gt; Quests</b>: <b>Forager</b> (wild plants), <b>Farmer</b> (plants you grow), <b>Lumberjack</b> (trees) and <b>Miner</b> (rocks). Finish all four steps of a chain and you get that set's 4-piece outfit.</p>
+<ul>
+  <li>Each piece you wear gives <b>10% more</b> from that activity, and the full set adds another 15%, for <b>55% more</b> in total.</li>
+  <li>For the Farmer chain, harvest your plants at the <b>Mature</b> stage or later, or they don't count.</li>
+  <li><code>/gear</code> shows the sets you're wearing and your bonus.</li>
+  <li>The outfits can't be traded or sold, don't work while you're PvP-active, and are removed at the monthly wipe. Then you can earn them again.</li>
+</ul>
 <h4 id="story">The 12-chapter story</h4>
 <p>One chapter opens each map wipe, so the story runs across the Year. Chapters go in order, so if you miss a month you can catch up. Finishing a chapter pays Scrap Points and is announced. Map wipes never reset story progress; the Year Wipe starts it again from Chapter 1.</p>
 <ol class="chapters">
@@ -510,10 +521,13 @@ article>section[hidden]{display:none}</style></head>
 <h3 id="locks">Free code locks</h3>
 <ul>
   <li>Every door and box you place starts with a free lock for your <b>clan</b>. Nobody is told the code, and it can't be picked up.</li>
-  <li><code>/lock</code> adds a free lock to an existing door or box (or removes yours). <code>/lock private</code> = only you, <code>/lock clan</code> = you and your clan. A <b>LOCK</b> panel with the same choices shows when you open your box.</li>
+  <li><code>/lock</code> opens the lock panel for the door or box you look at: add a free lock, switch it on or off, pick <b>Clan</b>, <b>Private</b> or <b>Everyone</b>, remove it, or do the same for every lock in your base. The panel also shows when you open your box.</li>
+  <li>Without the panel: <code>/lock private</code>, <code>/lock clan</code>, <code>/lock everyone</code> and <code>/lock remove</code>.</li>
 </ul>
 <h3 id="base-extras">More base tools</h3>
 <ul>
+  <li><b>Building skins:</b> <code>/bskin 1-4</code> gives every part of your base at that grade (1 wood, 2 stone, 3 metal, 4 armored) the skin you picked in the TC panel, free.</li>
+  <li><b>Trash box:</b> <code>/trash</code> opens an empty box. Whatever is in it when you close it is destroyed for good.</li>
   <li><b>Workbench range:</b> anywhere in a TC area you're authorized on, you get the level of the best workbench in that building, through walls.</li>
   <li><b>No power needed</b> for CCTV cameras, computer stations and auto turrets you place. Turrets start <b>off</b> (Rust only lets you authorize and load them while off): look at one and type <code>/turret</code> to switch it on or off.</li>
   <li><b>Test generators</b> (Wastelander): ones you place make 2× power, even while you're offline. That's 200 from each of the 3 outputs, 600 in total.</li>
@@ -579,7 +593,15 @@ article>section[hidden]{display:none}</style></head>
 <h3 id="hud">HUD and tracker</h3>
 <ul>
   <li>The <b>HUD</b> in the top right shows your map grid and monument, the weather and temperature, and event chips: <b>Cargo</b>, <b>Lg Rig</b>, <b>Sm Rig</b> (green while that rig's locked crate is waiting) and <b>Heli</b>. <code>/hud</code> hides or shows it.</li>
+  <li><code>/menuhud</code> hides or shows a small row of menu buttons in the top left. It's off for new players.</li>
   <li>The <a href="#quests">quest tracker</a> sits under it. <code>/tracker</code> hides or shows it.</li>
+</ul>
+<h3 id="radio">Radio</h3>
+<ul>
+  <li>Press play on a boombox, or look at one (or hold one) and type <code>/radio</code>, to open the station list. Pick a category, then <b>TUNE IN</b>.</li>
+  <li>A boombox you've placed needs power to play. A handheld one doesn't.</li>
+  <li>You can tune your own boombox, your clan's, and any in a TC area you're authorized on.</li>
+  <li>Missing a station? Send a <b>Radio Station Request</b> from <b>/menu &gt; Info &gt; Help</b>. It needs a direct MP3 stream link.</li>
 </ul>
 <h3 id="nv">Night vision and clear weather</h3>
 <ul>
@@ -635,11 +657,25 @@ article>section[hidden]{display:none}</style></head>
 </ul>
 </section>
 
+<section id="auction"><h2>Auction House</h2>
+<p>Sell items to other players for PawCoins, even while you're offline. <code>/ah</code> (or <code>/auction</code>) opens it.</p>
+<ul>
+  <li><b>Browse:</b> search by item or seller, or sort by newest, cheapest, priciest or ending soon.</li>
+  <li><b>Sell an item</b> (<code>/ah sell</code>): pick an item from your inventory, type the amount and the price for the whole stack. You see the tax and what you'll get before you list it. The server keeps 5% when it sells.</li>
+  <li>A listing lasts <b>3 days</b>. Items that don't sell, or that you take down with a full inventory, wait in <b>Collect</b>.</li>
+  <li>Skins, condition, attachments and loaded ammo stay exactly as they were.</li>
+  <li>You can have 5 listings at once, or more with a higher tier. <a href="#gear">Gatherer's Gear</a> can't be sold.</li>
+  <li>At the monthly wipe, Tier 2 and better gear is removed from listings and Collect, the same as in <a href="#backpack-wipe">backpacks</a>.</li>
+</ul>
+</section>
+
 <section id="garage"><h2>Vehicle garage</h2>
 <p>Buy a vehicle once with PawCoins and it's yours to keep: bring it out when you need it, put it away when you're done. Same prices for everyone.</p>
 <ul>
   <li><code>/buy</code> (or <code>/garage</code>) opens the <b>GARAGE</b> tab in <code>/menu</code>. <code>/buy minicopter</code> buys in chat. Vehicles: minicopter, scrap heli, attack heli, rowboat, RHIB, tugboat, horse (with a saddle), cars with 2, 3 or 4 modules, motorbike, motorbike with sidecar, bicycle and snowmobile. Your coins are only taken once the vehicle is out, and if it doesn't make it, you get them back.</li>
   <li><code>/spawn &lt;name&gt;</code> brings it out near you: boats on water next to you, helis on flat open ground, never inside a building or on someone else's base.</li>
+  <li><b>Cheaper in Town:</b> the <b>Aircraft Broker</b> (minicopter, scrap heli, attack heli) and the <b>Mechanic</b> (cars, motorbikes, bicycle) sell them for 20% less. Your vehicle waits on the pad or parking spot beside them, and it's a normal garage vehicle after that.</li>
+  <li><code>/mymini</code> brings out your minicopter. <code>/fmini</code> finds it and brings it to you from anywhere.</li>
   <li><code>/recall</code> (or <code>/store</code>) puts it back in your garage with its fuel, cargo, car modules and engine parts, ready for next time. <code>/recall all</code> puts everything away. Get everyone off first.</li>
   <li>Only you and your clan can drive it, open its fuel or storage, or push it. <code>/garage allow &lt;name&gt;</code> lets a friend use your vehicles too (<code>/garage unallow &lt;name&gt;</code>). Other players can't damage it, except at the PvP Monument when you're both PvP-active.</li>
   <li>Destroyed? <code>/garage repair &lt;name&gt;</code> (or the Repair button) gets it back for half the price. Whatever was inside drops where it was destroyed.</li>
@@ -788,6 +824,34 @@ article>section[hidden]{display:none}</style></head>
 </ul>
 </section>
 
+<section id="zombie-raids"><h2>Zombie raids on your base</h2>
+<p>Throw a <b>Zombie Flare</b> at your own base and hold off five waves of zombies for PawCoins and a locked crate.</p>
+<div class="tbl"><table><thead><tr><th>Flare</th><th>Price</th><th>PawCoins for winning</th></tr></thead><tbody>
+<tr><td>Tier 1</td><td>500</td><td>600</td></tr>
+<tr><td>Tier 2</td><td>1,500</td><td>1,800</td></tr>
+<tr><td>Tier 3</td><td>4,000</td><td>4,800</td></tr>
+<tr><td>Tier 4</td><td>10,000</td><td>12,000</td></tr>
+</tbody></table></div>
+<ul>
+  <li>Buy flares in <b>/menu &gt; Shop &gt; Events</b>. Locked crates have one 25% of the time.</li>
+  <li>Throw it inside the range of a TC you're authorized on. The base can be up to 4x4 foundations and 2 floors. Smaller is fine on every tier.</li>
+  <li>The first wave comes after 15 seconds. <b>The zombies damage your base</b>, starting with the doors, so bring friends and traps. Your base's own auto turrets, shotgun traps and flame turrets help.</li>
+  <li>Your team and clan can fight, and <code>/zinvite &lt;player&gt;</code> adds a helper. <code>/zraid</code> shows the wave and how many are left.</li>
+  <li>Clear wave 5 to win. The thrower gets a quarter of the PawCoins first; the rest is split by damage between everyone who did at least 5%. Each of them also gets a locked crate of their own outside the base. Chat says where, and it's gone after 15 minutes.</li>
+  <li>Tier 4 ends with the <b>Horde King</b>. You can throw another flare after 30 minutes.</li>
+</ul>
+</section>
+
+<section id="grit-rush"><h2>Grit Rush challenges</h2>
+<p>Every 30 to 60 minutes, when at least 2 players are online, a timed challenge starts for everyone: hunt animals, pick plants, chop trees, mine rocks, fish, loot, or fight zombies, scientists or a boss.</p>
+<ul>
+  <li>A purple bar at the top of your screen shows the goal, your count and the time left.</li>
+  <li>Everyone counts for themselves. Reach the goal in time and you get Grit and PawCoins right away.</li>
+  <li>Keep going after that: the top 3 get a bonus of 50%, 25% and 10% of the reward.</li>
+  <li><code>/challenge</code> (or <code>/gritrush</code>) shows the current one. <code>/challenge off</code> hides the bar and its chat lines (you still get paid), and <code>/challenge on</code> brings them back.</li>
+</ul>
+</section>
+
 <section id="commands"><h2>All player commands</h2>
 <p>Tier marks show who can use a command; no mark means everyone.</p>
 <div class="tbl"><table><thead><tr><th>Command</th><th>What it does</th></tr></thead><tbody>
@@ -812,11 +876,15 @@ article>section[hidden]{display:none}</style></head>
 <tr><td><code>/hz</code> (<code>/hotzone</code>), <code>/hz pvp</code>, <code>/hz pvp confirm</code></td><td>The <a href="#hot-zone">Hot Zone</a>: what's happening, your side and the rewards; opt in to PvP for this event</td></tr>
 <tr><td><code>/raids</code>, <code>/buyraid &lt;tier&gt; [treats]</code>, <code>/inviteraid &lt;player&gt;</code>, <code>/uninviteraid &lt;player&gt;</code></td><td>Raid bases; add or remove a guest</td></tr>
 <tr><td><code>/inviteheli &lt;player&gt;</code>, <code>/uninviteheli &lt;player&gt;</code></td><td>Add or remove a guest on the attack heli you own</td></tr>
+<tr><td><code>/zraid</code>, <code>/zinvite &lt;player&gt;</code></td><td>Your <a href="#zombie-raids">zombie raid</a>; add a helper</td></tr>
+<tr><td><code>/challenge</code> (<code>/gritrush</code>), <code>/challenge off|on</code></td><td>The current <a href="#grit-rush">Grit Rush</a>; hide or show its bar</td></tr>
+<tr><td><code>/gear</code></td><td>The <a href="#gear">Gatherer's Gear</a> you're wearing and its bonus</td></tr>
 <tr><td><code>/tcs</code>, <code>/abandoned</code></td><td>Your team's TCs; abandoned bases</td></tr>
 <tr><td><code>/island ...</code></td><td>Private islands</td></tr>
 <tr><td><code>/remove</code>, <code>/bgrade 0-4</code></td><td>Remove mode; auto-upgrade</td></tr>
 <tr><td><code>/bup</code> <code>/bdown</code> <code>/brepair</code> <code>/tcrange</code></td><td>Whole-base upgrade, downgrade, repair; show TC range</td></tr>
-<tr><td><code>/lock [private|clan]</code>, <code>/turret</code></td><td>Free code locks; switch a turret on or off</td></tr>
+<tr><td><code>/lock</code>, <code>/lock private|clan|everyone|remove</code>, <code>/turret</code></td><td>The <a href="#locks">lock panel</a>, or set a free code lock directly; switch a turret on or off</td></tr>
+<tr><td><code>/bskin 1-4</code>, <code>/trash</code></td><td>Change the skin of your base's parts at that grade; a box that destroys what you leave in it</td></tr>
 <tr><td><code>/stack</code> <span class="tier t-w">W</span> <span class="tier t-t">T</span> <span class="tier t-h">H</span> <span class="tier t-pl">PL</span></td><td>Stack chests</td></tr>
 <tr><td><code>/adaptor</code> <span class="tier t-w">W</span>/<span class="tier t-h">H</span>/<span class="tier t-pl">PL</span></td><td>Attach a Storage Adaptor to more containers (composters, cooking, benches, planters and more)</td></tr>
 <tr><td><code>/float</code> <span class="tier t-w">W</span>, <code>/rec</code> <span class="tier t-w">W</span></td><td>Floating foundation; personal recycler</td></tr>
@@ -829,10 +897,13 @@ article>section[hidden]{display:none}</style></head>
 <tr><td><code>/paper</code>, <code>/paper off</code>, <code>/place</code></td><td>Free wallpaper picker, and place a rug or wallpaper anywhere</td></tr>
 <tr><td><code>/send</code> <span class="tier t-pl">PL</span>, <code>/splitter</code> <span class="tier t-pl">PL</span></td><td>Send to boxes; furnace splitter</td></tr>
 <tr><td><code>/sil</code> <span class="tier t-h">H</span> <span class="tier t-pl">PL</span></td><td>Image signs</td></tr>
-<tr><td><code>/hud</code>, <code>/nv [hour]</code>, <code>/sunny</code></td><td>HUD; personal daylight; personal clear weather</td></tr>
+<tr><td><code>/hud</code>, <code>/menuhud</code>, <code>/nv [hour]</code>, <code>/sunny</code></td><td>HUD; top-left menu buttons; personal daylight; personal clear weather</td></tr>
+<tr><td><code>/radio</code></td><td>Pick a <a href="#radio">station</a> for a boombox</td></tr>
 <tr><td><code>/ammo</code></td><td>Switch Fish Pistol magazine</td></tr>
 <tr><td><code>/pm</code>, <code>/r</code>, <code>/ignore</code></td><td>Private messages and ignore</td></tr>
 <tr><td><code>/trade</code>, <code>/trade &lt;name&gt;</code>, <code>/trade accept|decline|cancel|block|help</code></td><td>Trade items, PawCoins and Treats with a player</td></tr>
+<tr><td><code>/ah</code> (<code>/auction</code>), <code>/ah sell</code></td><td>The <a href="#auction">Auction House</a></td></tr>
+<tr><td><code>/mymini</code>, <code>/fmini</code></td><td>Bring out your minicopter; find it and bring it to you</td></tr>
 <tr><td><code>/buy</code>, <code>/buy &lt;vehicle&gt;</code></td><td>Vehicles for PawCoins (GARAGE tab), or buy one</td></tr>
 <tr><td><code>/spawn &lt;vehicle&gt;</code>, <code>/recall [vehicle|all]</code></td><td>Bring your vehicle out near you, or put it away with its fuel and cargo</td></tr>
 <tr><td><code>/garage</code>, <code>/garage repair|allow|unallow &lt;name&gt;</code></td><td>Your vehicles; repair a destroyed one; let a friend drive</td></tr>
@@ -878,7 +949,7 @@ article>section[hidden]{display:none}</style></head>
 })();
 </script>
 <script src="site.js"></script>
-<script>(function(){var B=[].slice.call(document.querySelectorAll('.tabbar button')),M={"quick-start":0,"rules":0,"wipes":0,"no-drops":0,"pvp-monument":0,"menu":1,"perks":1,"skins":1,"building":2,"qol":2,"chat":2,"trading":2,"garage":2,"blueprints":2,"town":2,"raids":3,"abandoned":3,"islands":3,"oil-rigs":3,"bosses":3,"zombies":3,"commands":4,"links":4},S=[].slice.call(document.querySelectorAll('article>section')).filter(function(x){if(x.id in M){x.dataset.tab=M[x.id];return 1}});
+<script>(function(){var B=[].slice.call(document.querySelectorAll('.tabbar button')),M={"quick-start":0,"rules":0,"wipes":0,"no-drops":0,"pvp-monument":0,"menu":1,"perks":1,"skins":1,"building":2,"qol":2,"chat":2,"trading":2,"garage":2,"auction":2,"blueprints":2,"town":2,"raids":3,"dungeons":3,"hot-zone":3,"abandoned":3,"islands":3,"oil-rigs":3,"bosses":3,"zombies":3,"zombie-raids":3,"grit-rush":3,"commands":4,"links":4},S=[].slice.call(document.querySelectorAll('article>section')).filter(function(x){if(x.id in M){x.dataset.tab=M[x.id];return 1}});
 function show(n,keep){B.forEach(function(b){b.setAttribute('aria-selected',b.dataset.t==n)});S.forEach(function(x){x.hidden=x.dataset.tab!=n});if(!keep)scrollTo(0,0)}
 B.forEach(function(b){b.onclick=function(){show(b.dataset.t)}});
 function fromHash(){var e=location.hash&&document.getElementById(location.hash.slice(1));var sec=e&&e.closest('section[data-tab]');if(sec){show(sec.dataset.tab,1);e.scrollIntoView()}}
