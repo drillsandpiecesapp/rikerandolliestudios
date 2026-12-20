@@ -6222,6 +6222,28 @@
     {
       "item": "Wallpaper Wall",
       "short": "wallpaper.wall",
+      "name": "Renegades Gold Leaf Wallpaper",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3843884973",
+      "img": "https://images.steamusercontent.com/ugc/13676828481059897287/842DEE70B7E9017CAC4DA00E8DBC83BF6A3F8F25/",
+      "tags": []
+    },
+    {
+      "item": "Wallpaper Wall",
+      "short": "wallpaper.wall",
+      "name": "Renegades Luxury Love Wallpaper",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3843880370",
+      "img": "https://images.steamusercontent.com/ugc/11321619872383344705/AEBD5065C748245C098EB77AF548B451B4853269/",
+      "tags": []
+    },
+    {
+      "item": "Wallpaper Wall",
+      "short": "wallpaper.wall",
       "name": "Roselorn",
       "set": "free",
       "setName": "Base",
