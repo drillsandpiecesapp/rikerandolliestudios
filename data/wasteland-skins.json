@@ -6277,6 +6277,17 @@
     {
       "item": "Wallpaper Wall",
       "short": "wallpaper.wall",
+      "name": "Stars Wallpaper",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3585535058",
+      "img": "https://images.steamusercontent.com/ugc/15487585002434880821/E920661351AC2A807CB36F23A5CC107509066A50/",
+      "tags": []
+    },
+    {
+      "item": "Wallpaper Wall",
+      "short": "wallpaper.wall",
       "name": "STONE WALL WITH SKULLS & BONES",
       "set": "free",
       "setName": "Base",
@@ -6441,6 +6452,28 @@
       "code": "Free",
       "id": "3354221031",
       "img": "https://images.steamusercontent.com/ugc/2464124428050733086/1E4B2B84B030AAD0AD434FFFD73AC1A77AEAFCF0/",
+      "tags": []
+    },
+    {
+      "item": "Wallpaper Wall",
+      "short": "wallpaper.wall",
+      "name": "Wallpaper Trees1",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3507252221",
+      "img": "https://images.steamusercontent.com/ugc/15251529903938319460/D6C4DA123A9FE50439BD1745DB956E87782BCE80/",
+      "tags": []
+    },
+    {
+      "item": "Wallpaper Wall",
+      "short": "wallpaper.wall",
+      "name": "Wooden panel Wallpaper",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3502069513",
+      "img": "https://images.steamusercontent.com/ugc/15309098980939650696/F5FA34CE705CB4EFF4BFF7C1CA50391C9C87BCBB/",
       "tags": []
     },
     {
