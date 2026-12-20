@@ -703,21 +703,31 @@ article>section[hidden]{display:none}</style></head>
 </section>
 
 <section id="raids"><h2>Raid bases</h2>
-<p>NPC-guarded bases spawn on flat land around the map, away from Town, islands, monuments and player bases. Each has a grey dome, a coloured map circle with a label, and a banner under the compass showing tier, owner, loot left, guards left and the countdown.</p>
-<div class="tbl"><table><thead><tr><th>Tier</th><th>Building</th><th>Buy price</th><th>Payout</th></tr></thead><tbody>
-<tr><td>Easy</td><td>2x2 wood, wood ring wall</td><td>100 PawCoins or 3 Treats</td><td>50</td></tr>
-<tr><td>Medium</td><td>3x3 stone, 2 storeys</td><td>250 PawCoins or 6 Treats</td><td>125</td></tr>
-<tr><td>Hard</td><td>3x3 metal with a core room, 2 auto turrets</td><td>500 PawCoins or 12 Treats</td><td>250</td></tr>
-<tr><td>Nightmare</td><td>5x5 armored with a core room, 4 auto turrets</td><td>1,000 PawCoins or 25 Treats</td><td>500</td></tr>
+<p>Raid bases are guarded by scientists and zombies and full of loot. Easy and Medium ones appear on flat land around the map. Hard and Nightmare each have their own <a href="#raid-islands">raid island</a>. Each base has a bubble, a coloured map circle with a label, and a banner under the compass showing tier, owner, boxes and guards left, and the countdown.</p>
+<div class="tbl"><table><thead><tr><th>Tier</th><th>Where</th><th>Free</th><th>Buy price</th><th>Payout</th></tr></thead><tbody>
+<tr><td>Easy</td><td>Around the map</td><td>Yes</td><td>100 PawCoins or 3 Treats</td><td>50</td></tr>
+<tr><td>Medium</td><td>Around the map</td><td>Yes</td><td>250 PawCoins or 6 Treats</td><td>125</td></tr>
+<tr><td>Hard</td><td>Pack Leader Point</td><td>Yes</td><td>500 PawCoins or 12 Treats</td><td>250</td></tr>
+<tr><td>Nightmare</td><td>Riker's Rock</td><td>Monday to Friday</td><td>1,000 PawCoins or 25 Treats</td><td>500</td></tr>
 </tbody></table></div>
+<p>The higher the tier, the more rockets it takes to reach the loot, and the better the loot is. Expect shotgun traps and flame turrets in Easy and Medium, and auto turrets in Hard and Nightmare.</p>
 <ul>
-  <li><b>Free bases</b> (Easy and Medium) spawn on their own, more with more players online. The <b>first player to hit or loot one claims it</b>.</li>
+  <li><b>Free bases:</b> the <b>first player to hit or loot one claims it</b>.</li>
   <li><b>Bought raids:</b> <code>/buyraid &lt;tier&gt;</code> (add <code>treats</code> to pay in Treats), or the Shop's Raid Bases category. One bought raid per player at a time; refunded if it can't spawn.</li>
-  <li>The owner, their clan and anyone they <code>/inviteraid &lt;player&gt;</code> can damage the base and guards, loot and build there. Everyone else is blocked.</li>
-  <li>Inside: code-locked doors to break, scientists on guard (some posted at windows and on the roof), zombies, loot boxes and a TC full of resources that raiders are authorized on, so you can place ladders and barricades.</li>
-  <li><b>Timers:</b> 30 minutes to start; once started, no limit while a raider stays within 100 m, but it's abandoned after 10 minutes with nobody near. It despawns 2 minutes after the last box is emptied.</li>
-  <li><b>Payout</b> is split evenly among the raiders nearby when the loot is cleared.</li>
+  <li><b>Your team only:</b> once a base is claimed or bought, only the owner, their team or clan, and anyone they <code>/inviteraid &lt;player&gt;</code> can enter the bubble. Everyone else is put back outside.</li>
+  <li><b>Loot boxes are locked.</b> Break them open and the loot drops in a bag. The TC opens normally, and raiders can authorize on it to place ladders and barricades.</li>
+  <li><b>To finish a raid,</b> destroy every loot box, empty the TC and kill every guard and zombie. The payout is split evenly among the raiders nearby.</li>
+  <li><b>Bonus crate:</b> a finished raid leaves a locked crate with Cargo loot just outside the base, already open and only for the raiders. Chat says where.</li>
+  <li><b>Timers:</b> an unclaimed base around the map leaves after 30 minutes. Once you start there's no limit while a raider stays within 100 m, but it's abandoned after 10 minutes with nobody near. After you finish, the base goes in 2 minutes and the crate in 30.</li>
   <li><code>/raids</code> lists the raid bases on the map.</li>
+</ul>
+<h3 id="raid-islands">Raid islands</h3>
+<ul>
+  <li><b>Getting there is free:</b> <code>/packleader</code> for Hard and <code>/rikers</code> for Nightmare. It's a 10-second countdown and a 2-minute cooldown, with the same <a href="#teleport">teleport blocks</a> as Town. <b>/menu &gt; My Stuff &gt; Travel</b> has buttons for them too, and the map markers show the command.</li>
+  <li><b>There's always a base up</b> while anyone is online (except Nightmare on weekends). It waits until somebody claims it.</li>
+  <li><b>Grab your loot quickly:</b> 3 minutes after a raid is finished, the base, its crate and anything you dropped there are gone, and a new base takes its place.</li>
+  <li><b>Nightmare on weekends:</b> on Saturday and Sunday (US Pacific time) there's no free Nightmare base. Buy one and it goes up on Riker's Rock.</li>
+  <li>Buying a Hard or Nightmare raid replaces a free base that nobody has claimed. If a raid is already going on there, you're told it's busy and not charged.</li>
 </ul>
 </section>
 
@@ -751,7 +761,7 @@ article>section[hidden]{display:none}</style></head>
 </section>
 
 <section id="islands"><h2>Private islands</h2>
-<p>A few private islands (Riker's Rock, Ollie's Isle, Paw Print Cay and Pack Leader Point) are build spots for the whole wipe. Each has a bubble around it and a map marker: green = free, purple = claimed.</p>
+<p>Private islands (Ollie's Isle and Paw Print Cay) are build spots for the whole wipe. Riker's Rock and Pack Leader Point are <a href="#raid-islands">raid islands</a> right now, so they can't be claimed. Each private island has a bubble around it and a map marker: green = free, purple = claimed.</p>
 <ul>
   <li>Get an <b>Island Deed</b> from the store <span class="soon">(coming soon)</span>, then <code>/island claim [number]</code> on a free island. If all are taken, the deed waits for the next wipe.</li>
   <li>One per clan. Islands are freed at every map wipe; an unused deed carries over.</li>
@@ -876,6 +886,7 @@ article>section[hidden]{display:none}</style></head>
 <tr><td><code>/hz</code> (<code>/hotzone</code>), <code>/hz pvp</code>, <code>/hz pvp confirm</code></td><td>The <a href="#hot-zone">Hot Zone</a>: what's happening, your side and the rewards; opt in to PvP for this event</td></tr>
 <tr><td><code>/raids</code>, <code>/buyraid &lt;tier&gt; [treats]</code>, <code>/inviteraid &lt;player&gt;</code>, <code>/uninviteraid &lt;player&gt;</code></td><td>Raid bases; add or remove a guest</td></tr>
 <tr><td><code>/inviteheli &lt;player&gt;</code>, <code>/uninviteheli &lt;player&gt;</code></td><td>Add or remove a guest on the attack heli you own</td></tr>
+<tr><td><code>/rikers</code>, <code>/packleader</code></td><td>Free teleport to the Nightmare or Hard <a href="#raid-islands">raid island</a></td></tr>
 <tr><td><code>/zraid</code>, <code>/zinvite &lt;player&gt;</code></td><td>Your <a href="#zombie-raids">zombie raid</a>; add a helper</td></tr>
 <tr><td><code>/challenge</code> (<code>/gritrush</code>), <code>/challenge off|on</code></td><td>The current <a href="#grit-rush">Grit Rush</a>; hide or show its bar</td></tr>
 <tr><td><code>/gear</code></td><td>The <a href="#gear">Gatherer's Gear</a> you're wearing and its bonus</td></tr>
