@@ -5939,6 +5939,17 @@
     {
       "item": "Wallpaper Wall",
       "short": "wallpaper.wall",
+      "name": "12g wallpaper pattern",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3386672161",
+      "img": "https://images.steamusercontent.com/ugc/10793608720333958/7792C95E65CC5BC0E08A89E294AE8293FA1930BD/",
+      "tags": []
+    },
+    {
+      "item": "Wallpaper Wall",
+      "short": "wallpaper.wall",
       "name": "Abstract Floral Wallpaper",
       "set": "free",
       "setName": "Base",
@@ -6305,6 +6316,17 @@
       "code": "Free",
       "id": "3647853934",
       "img": "https://images.steamusercontent.com/ugc/15160131316150103774/7B475F9ECE13EB3302BB1DE816374C1B60673111/",
+      "tags": []
+    },
+    {
+      "item": "Wallpaper Wall",
+      "short": "wallpaper.wall",
+      "name": "Stained Glass 2 Wallpaper",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3504757123",
+      "img": "https://images.steamusercontent.com/ugc/10130690855671093816/EB8E805BAEC279DE2F607872615A3167E32A7704/",
       "tags": []
     },
     {
