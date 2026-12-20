@@ -6446,6 +6446,17 @@
     {
       "item": "Wallpaper Wall",
       "short": "wallpaper.wall",
+      "name": "Wallpaper - Skull",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3356317715",
+      "img": "https://images.steamusercontent.com/ugc/2464124428057935199/C6719BDDA5D8979B4242E0DF1CACF45BC8AF4398/",
+      "tags": []
+    },
+    {
+      "item": "Wallpaper Wall",
+      "short": "wallpaper.wall",
       "name": "Wallpaper - Wood",
       "set": "free",
       "setName": "Base",
@@ -6463,6 +6474,17 @@
       "code": "Free",
       "id": "3507252221",
       "img": "https://images.steamusercontent.com/ugc/15251529903938319460/D6C4DA123A9FE50439BD1745DB956E87782BCE80/",
+      "tags": []
+    },
+    {
+      "item": "Wallpaper Wall",
+      "short": "wallpaper.wall",
+      "name": "White Wallpaper",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3494334512",
+      "img": "https://images.steamusercontent.com/ugc/15634739459937844325/6CAD691EEFD34568CE78B880E8F336DC193131B0/",
       "tags": []
     },
     {
