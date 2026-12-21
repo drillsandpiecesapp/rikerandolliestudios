@@ -5113,6 +5113,19 @@
     {
       "item": "Wallpaper Ceiling",
       "short": "wallpaper.ceiling",
+      "name": "Ceiling | Galaxy Purple | Glow",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3553359662",
+      "img": "https://images.steamusercontent.com/ugc/14143898153442728887/B91A76577F306912CBDC567D170831B98E57E56D/",
+      "tags": [
+        "Glow"
+      ]
+    },
+    {
+      "item": "Wallpaper Ceiling",
+      "short": "wallpaper.ceiling",
       "name": "ceiling stars glow",
       "set": "free",
       "setName": "Base",
