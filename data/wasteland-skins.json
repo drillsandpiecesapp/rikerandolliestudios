@@ -5412,6 +5412,17 @@
     {
       "item": "Wallpaper Ceiling",
       "short": "wallpaper.ceiling",
+      "name": "Renegades Luxurious Ceiling",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3843872208",
+      "img": "https://images.steamusercontent.com/ugc/9733201690293628483/99693F6912CB0B291FBE3EAA75249A45749235F0/",
+      "tags": []
+    },
+    {
+      "item": "Wallpaper Ceiling",
+      "short": "wallpaper.ceiling",
       "name": "Roof Blue Stars",
       "set": "free",
       "setName": "Base",
