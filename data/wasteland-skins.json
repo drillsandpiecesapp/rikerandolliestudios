@@ -6038,6 +6038,17 @@
     {
       "item": "Wallpaper Wall",
       "short": "wallpaper.wall",
+      "name": "BATHROOM/KITCHEN",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3568406030",
+      "img": "https://images.steamusercontent.com/ugc/9419973717058819716/5F5F4E7E56DA7E68E3E97A64BD511D390F1F06B0/",
+      "tags": []
+    },
+    {
+      "item": "Wallpaper Wall",
+      "short": "wallpaper.wall",
       "name": "BLACK TILES",
       "set": "free",
       "setName": "Base",
@@ -6080,6 +6091,28 @@
       "tags": [
         "Glow"
       ]
+    },
+    {
+      "item": "Wallpaper Wall",
+      "short": "wallpaper.wall",
+      "name": "BRUTALIST WALL WITH CANDLES",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3655071240",
+      "img": "https://images.steamusercontent.com/ugc/10721293523810671594/8456BFAE898B04787BB00B21972B64E9786E8234/",
+      "tags": []
+    },
+    {
+      "item": "Wallpaper Wall",
+      "short": "wallpaper.wall",
+      "name": "BRUTALIST WITH LIGHTS",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3654946177",
+      "img": "https://images.steamusercontent.com/ugc/18107012160415446439/BD7E00190D0DE7A87C426CB0B56D71EBAB392DC6/",
+      "tags": []
     },
     {
       "item": "Wallpaper Wall",
@@ -6696,6 +6729,39 @@
       "code": "Free",
       "id": "3567371275",
       "img": "https://images.steamusercontent.com/ugc/17632981621093435226/EB3B2971284C91525A7B4623217AA7F741484119/",
+      "tags": []
+    },
+    {
+      "item": "Wallpaper Wall",
+      "short": "wallpaper.wall",
+      "name": "WHITE BRICKS",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3647173901",
+      "img": "https://images.steamusercontent.com/ugc/13535697993704898825/1A2D3144DC9BE74107E9FC95CD627C758CE63A62/",
+      "tags": []
+    },
+    {
+      "item": "Wallpaper Wall",
+      "short": "wallpaper.wall",
+      "name": "WHITE BRICKS SHELF 1",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3647175290",
+      "img": "https://images.steamusercontent.com/ugc/17634904653551096779/1CF10F14B980397E9C6723A612D5DBCF1C99260F/",
+      "tags": []
+    },
+    {
+      "item": "Wallpaper Wall",
+      "short": "wallpaper.wall",
+      "name": "WHITE BRICKS SHELF 2",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3647175759",
+      "img": "https://images.steamusercontent.com/ugc/11167569793280427859/A0291345D488E8BB421D35653C79E361C860075D/",
       "tags": []
     },
     {
