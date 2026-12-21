@@ -225,8 +225,8 @@ article>section[hidden]{display:none}</style></head>
 <p>Tabs, left to right: <b>Info · Shop · VIP · Stats · Skills · Kits · Backpack · Teleport · Clan · Quests</b>. Many commands open a tab directly, such as <code>/vip</code>, <code>/stats</code>, <code>/grit</code>, <code>/kit</code>, <code>/homes</code>, <code>/clan</code> and <code>/quests</code>.</p>
 
 <h3 id="info">Info tab</h3>
-<p>Pages: <b>Welcome</b>, <b>Rules</b>, <b>Wipes</b>, <b>Commands</b> and <b>Perks</b> (both with Free, Wastelander, Tracker, Hound and Pack Leader tabs), and <b>Links</b> (copyable Discord, store and website links). It opens by itself on your first join, and again when the rules change.</p>
-<p>Shortcuts: <code>/info</code>, <code>/welcome</code>, <code>/rules</code>, <code>/wipe</code> (or <code>/wipes</code>), <code>/commands</code>, <code>/perks</code>, <code>/link</code> (or <code>/links</code>).</p>
+<p>Pages: <b>Welcome</b>, <b>Features</b>, <b>Rules &amp; Wipes</b>, <b>Commands</b> (tabs by topic: Basics, Building, Travel, Events, Social, Screen), <b>Perks &amp; VIP</b> (your VIP status, the perks table for every tier, and Journey Perks), <b>Links</b> (copyable Discord, store, vote and website links) and <b>Help</b> (tickets). It opens by itself on your first join, and again when the rules change.</p>
+<p>Shortcuts: <code>/info</code>, <code>/welcome</code>, <code>/rules</code>, <code>/wipe</code> (or <code>/wipes</code>), <code>/commands</code>, <code>/perks</code>, <code>/link</code> (or <code>/links</code>), <code>/help</code> (or <code>/tickets</code>), <code>/settings</code> (My Stuff &gt; Settings).</p>
 
 <h3 id="pawcoins">Wallet and PawCoins</h3>
 <p><b>PawCoins</b> are the server's money. The wallet is virtual: coins can't be dropped, stolen or lost, and they're never wiped. Check your balance with <code>/coins</code> (or <code>/pawcoins</code>, <code>/wallet</code>) or the Wallet (the first category in the Shop tab).</p>
@@ -418,7 +418,7 @@ article>section[hidden]{display:none}</style></head>
 <p>On the tab, without a clan you get a create box, your invites and the clan list. In a clan you see members with online dots and roles, buttons for your role, an online-player list to invite from (leaders and officers), a clan chat box and Leave.</p>
 
 <h3 id="quests">Quests and the story</h3>
-<p><code>/quests</code> (or <code>/q</code>) opens the Quests tab: your quests, your daily hand-in, dailies, weeklies, quests you can take, road gates, the Journey trial and the story chapters, with a detail panel and Take, Hand in, Swap, Pin and Drop buttons.</p>
+<p><code>/quests</code> (or <code>/q</code>) opens the Quests tab: your quests, your daily hand-in, dailies, weeklies, quests you can take, road gates, the Journey trial and the story chapters, with a detail panel and Take, Hand in, Swap, Pin and Drop buttons. Story chapters and gear sets show only your next steps (with how many are done), and finished ones fold into one line at the bottom.</p>
 <ul>
   <li><b>Dailies and weeklies:</b> you get 3 of each, picked for you. Dailies reset at 00:00 UTC, weeklies on Monday 00:00 UTC. Finishing all three weeklies pays a bonus Scrap Point and Grit.</li>
   <li id="handin"><b>Daily hand-in:</b> hand in one random item a day for <b>75 PawCoins, 150 Grit and a 10% chance of a Scrap Point</b> (up to 1 hand-in point a week; separate from the weekly bonus). If you miss 14 rolls in a row, the 15th is guaranteed. Once you have the week's point, hand-ins still pay PawCoins and Grit, but don't roll or count as misses. It resets with the dailies, and you can swap the item once a day. The items must be in your inventory or hotbar, not your backpack. Use the Quests tab, or <code>/handin</code>, <code>/handin give</code> and <code>/handin swap</code>. It's the same for everyone, with no VIP bonus.</li>
@@ -464,6 +464,7 @@ article>section[hidden]{display:none}</style></head>
 <tr><td>Floating foundations (<code>/float</code>)</td><td>–</td><td>✓</td><td>–</td><td>–</td><td>–</td></tr>
 <tr><td>Storage adaptors on more containers (<code>/adaptor</code>)</td><td>&ndash;</td><td>Yes</td><td>&ndash;</td><td>Yes</td><td>Yes</td></tr>
 <tr><td>Personal recycler, 2× speed (<code>/rec</code>)</td><td>–</td><td>✓</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Faster cooking: your campfires, BBQs and other cooking fires cook 2× faster</td><td>–</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
 <tr><td>2× power from test generators you place</td><td>–</td><td>✓</td><td>–</td><td>–</td><td>–</td></tr>
 <tr><td><a href="#vq">Virtual quarry or refinery slots</a> (<code>/vq</code>)</td><td>2</td><td>3</td><td>2</td><td>2</td><td>2</td></tr>
 <tr><td>Garage minicopter with no decay</td><td>–</td><td>✓</td><td>–</td><td>–</td><td>–</td></tr>
@@ -635,7 +636,8 @@ article>section[hidden]{display:none}</style></head>
   <li><b>In the menu:</b> <code>/menu</code> &gt; Info &gt; <b>Tickets</b>: pick a type, type what happened and press Enter. The same tab shows your open ticket, lets you add to it and close it.</li>
   <li><b>On Discord:</b> in <b>#open-a-ticket</b>, press the button for your type and fill in the short form.</li>
   <li>Your ticket is a private thread that only you and staff can see. If your Discord is linked (<code>/discord</code>), you're added to it. Staff replies also show in your game chat, and if you're offline you see them when you next log in.</li>
-  <li><code>/tickets</code> (or <code>/support</code>) opens the Tickets page in <code>/menu</code>, the same as the Discord panel.</li>
+  <li><code>/help</code> (or <code>/tickets</code>, <code>/support</code>) opens Info &gt; Help in <code>/menu</code>, the same as the Discord panel.</li>
+  <li><b>Skin Request:</b> on the Help page pick <b>Skin Request</b>, paste a Steam Workshop link (or the number at its end) and press Enter. The skin's picture shows so you can check it's the right one, then press Send. Staff add the ones they like to the skin box. Free Workshop skins only: paid Rust store skins can't be added (Facepunch rules).</li>
 <li><code>/ticket</code> shows your ticket, <code>/ticket &lt;text&gt;</code> adds to it, <code>/ticket close</code> closes it. One open ticket at a time, and a short wait before opening another.</li>
 </ul>
 </section>
@@ -658,7 +660,7 @@ article>section[hidden]{display:none}</style></head>
 </section>
 
 <section id="auction"><h2>Auction House</h2>
-<p>Sell items to other players for PawCoins, even while you're offline. <code>/ah</code> (or <code>/auction</code>) opens it.</p>
+<p>Sell items to other players for PawCoins, even while you're offline. It's the <b>Social &gt; Auction House</b> tab in <code>/menu</code>; <code>/ah</code> (or <code>/auction</code>) opens it.</p>
 <ul>
   <li><b>Browse:</b> search by item or seller, or sort by newest, cheapest, priciest or ending soon.</li>
   <li><b>Sell an item</b> (<code>/ah sell</code>): pick an item from your inventory, type the amount and the price for the whole stack. You see the tax and what you'll get before you list it. The server keeps 5% when it sells.</li>
@@ -919,7 +921,8 @@ article>section[hidden]{display:none}</style></head>
 <tr><td><code>/spawn &lt;vehicle&gt;</code>, <code>/recall [vehicle|all]</code></td><td>Bring your vehicle out near you, or put it away with its fuel and cargo</td></tr>
 <tr><td><code>/garage</code>, <code>/garage repair|allow|unallow &lt;name&gt;</code></td><td>Your vehicles; repair a destroyed one; let a friend drive</td></tr>
 <tr><td><code>/discord</code>, <code>/discord unlink</code></td><td>Link your Discord</td></tr>
-<tr><td><code>/ticket [type] &lt;text&gt;</code>, <code>/ticket close</code>, <code>/tickets</code></td><td>Ask staff for help (<a href="#tickets">Tickets</a>); <code>/tickets</code> opens the Tickets page in <code>/menu</code></td></tr>
+<tr><td><code>/settings</code></td><td>My Stuff &gt; Settings: every screen and comfort switch on one page</td></tr>
+<tr><td><code>/ticket [type] &lt;text&gt;</code>, <code>/ticket close</code>, <code>/help</code> (<code>/tickets</code>)</td><td>Ask staff for help or request a skin (<a href="#tickets">Tickets</a>); <code>/help</code> opens Info &gt; Help in <code>/menu</code></td></tr>
 </tbody></table></div>
 </section>
 
