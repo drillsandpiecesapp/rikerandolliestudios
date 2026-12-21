@@ -4979,6 +4979,28 @@
     {
       "item": "Wallpaper",
       "short": "wallpaper.wall",
+      "name": "BLUE METALLIC",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3452630258",
+      "img": "https://images.steamusercontent.com/ugc/10802482895638420/4D1559C265FDA1A4628E7D6C9B531D4B23CAFBC0/",
+      "tags": []
+    },
+    {
+      "item": "Wallpaper",
+      "short": "wallpaper.wall",
+      "name": "BLUE PATTERN",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3449148265",
+      "img": "https://images.steamusercontent.com/ugc/10802030162284755/303692BDB1FD489774DC79F7524F396C68ED251C/",
+      "tags": []
+    },
+    {
+      "item": "Wallpaper",
+      "short": "wallpaper.wall",
       "name": "christmas1",
       "set": "free",
       "setName": "Base",
