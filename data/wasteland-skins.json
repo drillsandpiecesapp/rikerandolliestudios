@@ -5014,6 +5014,17 @@
     {
       "item": "Wallpaper",
       "short": "wallpaper.wall",
+      "name": "Wall with plants",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3382771341",
+      "img": "https://images.steamusercontent.com/ugc/10792973823025843/4F22EE65E690820F43A5F5810FBB7BEDBD56572B/",
+      "tags": []
+    },
+    {
+      "item": "Wallpaper",
+      "short": "wallpaper.wall",
       "name": "Wallpaper",
       "set": "free",
       "setName": "Base",
@@ -6351,6 +6362,17 @@
       "code": "Free",
       "id": "3666487174",
       "img": "https://images.steamusercontent.com/ugc/16857948861095094983/207186DB55FB3AAEB90DDFB9FD3CEFD2B0C7C4F6/",
+      "tags": []
+    },
+    {
+      "item": "Wallpaper Wall",
+      "short": "wallpaper.wall",
+      "name": "SKULL BORDER",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3647888582",
+      "img": "https://images.steamusercontent.com/ugc/13604543591332979703/641165DEA507F5DAF65E603E64D5A932550461C1/",
       "tags": []
     },
     {
