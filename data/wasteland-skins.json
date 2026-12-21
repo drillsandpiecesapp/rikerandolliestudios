@@ -4990,6 +4990,39 @@
       ]
     },
     {
+      "item": "Wallpaper",
+      "short": "wallpaper.wall",
+      "name": "CHURCH WINDOWS",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3449179677",
+      "img": "https://images.steamusercontent.com/ugc/10802030162372455/EAF113FADDE085DAA830804AC8F2F770D489BBC2/",
+      "tags": []
+    },
+    {
+      "item": "Wallpaper",
+      "short": "wallpaper.wall",
+      "name": "Skulls WallPaper",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3386941486",
+      "img": "https://images.steamusercontent.com/ugc/56955504901749343/2B0A1E9F7552DE0435C85A5CD1F1286CD6246894/",
+      "tags": []
+    },
+    {
+      "item": "Wallpaper",
+      "short": "wallpaper.wall",
+      "name": "Wallpaper",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3438265924",
+      "img": "https://images.steamusercontent.com/ugc/16429450343533109/20D3EBF31F792BF0E16967AAD0A741AF2F95C5A9/",
+      "tags": []
+    },
+    {
       "item": "Wallpaper Ceiling",
       "short": "wallpaper.ceiling",
       "name": "Black Wood Ceiling",
@@ -6200,6 +6233,19 @@
     {
       "item": "Wallpaper Wall",
       "short": "wallpaper.wall",
+      "name": "PIRATE WALL NIGHT GLOW",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3666962839",
+      "img": "https://images.steamusercontent.com/ugc/10826515208889784087/CD77AE7E62BF747467315033599936035ED708B5/",
+      "tags": [
+        "Glow"
+      ]
+    },
+    {
+      "item": "Wallpaper Wall",
+      "short": "wallpaper.wall",
       "name": "PLAIN WOOD",
       "set": "free",
       "setName": "Base",
@@ -6261,6 +6307,17 @@
       "code": "Free",
       "id": "3591334511",
       "img": "https://images.steamusercontent.com/ugc/13209405551922881502/4CCA0AFF2001AF748CEC211EB8E24383E992782A/",
+      "tags": []
+    },
+    {
+      "item": "Wallpaper Wall",
+      "short": "wallpaper.wall",
+      "name": "RUM SHELF",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3667210493",
+      "img": "https://images.steamusercontent.com/ugc/12562710269268890983/155BD231BD88B9F190EF26269EE743278006EFE5/",
       "tags": []
     },
     {
