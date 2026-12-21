@@ -9651,6 +9651,17 @@
       "tags": []
     },
     {
+      "item": "Tactical Gloves",
+      "short": "tactical.gloves",
+      "name": "ROAdmin Gloves",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3844971060",
+      "img": "https://images.steamusercontent.com/ugc/14883446275844364487/DAE2A9BEC23ABA528FF6EDEEE05553E841887B82/",
+      "tags": []
+    },
+    {
       "item": "Tank Top",
       "short": "shirt.tanktop",
       "name": "Fisherman's net",
