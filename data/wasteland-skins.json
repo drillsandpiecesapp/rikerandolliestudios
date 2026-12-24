@@ -2426,6 +2426,17 @@
       ]
     },
     {
+      "item": "Metal Vertical embrasure",
+      "short": "shutter.metal.embrasure.b",
+      "name": "RO Metal Vertical Embrasure Bars",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3862064872",
+      "img": "https://images.steamusercontent.com/ugc/16692022985220503435/B5900ED4043F7173D3782577081E8C5B01AA7C1B/",
+      "tags": []
+    },
+    {
       "item": "Pants",
       "short": "pants",
       "name": "Blood Dragon | Pants",
