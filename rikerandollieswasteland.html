@@ -115,7 +115,7 @@ article>section[hidden]{display:none}</style></head>
   <li><a href="#trading">Trading with players</a></li>
   <li><a href="#auction">Auction House</a></li>
   <li><a href="#garage">Vehicle garage</a></li>
-  <li><a href="#town">Town and travel</a></li>
+  <li><a href="#town">Town and travel</a><ol><li><a href="#stalls">Market stalls</a></li></ol></li>
   <li><a href="#raids">Raid bases</a></li>
   <li><a href="#dungeons">Dungeons</a></li>
   <li><a href="#abandoned">Abandoned bases</a></li>
@@ -585,6 +585,7 @@ article>section[hidden]{display:none}</style></head>
 <ul>
   <li>Every seed or clone you plant after that gets exactly those genes: in planters, hydroponics or the ground, and <a href="#greenhouse">greenhouse strain seeds</a> too (they keep their strain). Plants already growing keep the genes they have.</li>
   <li><code>/setgenes GGGYYH</code> saves a set without the window. <b>Natural</b> (or <code>/setgenes natural</code>) goes back to Rust's random genes.</li>
+  <li>Seeds in your inventory show your genes and stack with the ones you harvest.</li>
   <li>Your set is saved and kept through wipes.</li>
 </ul>
 <h3 id="rec">Personal recycler</h3>
@@ -643,11 +644,11 @@ article>section[hidden]{display:none}</style></head>
 </section>
 
 <section id="trading"><h2>Trading with players</h2>
-<p>Trade items, PawCoins and Treats with another player safely, anywhere on the map. Same for everyone.</p>
+<p>Trade items and PawCoins with another player safely, anywhere on the map. Same for everyone. Treats can't be traded.</p>
 <ol>
   <li><code>/trade</code> on its own opens a list of who's online: players near you first (with how far away they are), then everyone else A&ndash;Z, with a search box. Click a name to send the request. Anyone who can't trade right now is greyed out with the reason. Or look at a player standing right in front of you and type <code>/trade</code>. The PROGRESS > Stats tab in <code>/menu</code> has a <b>Trade a player</b> button too.</li>
   <li><code>/trade &lt;name&gt;</code> sends a request (part of the name is enough). They have 30 seconds to type <code>/trade accept</code> (or <code>/trade decline</code>).</li>
-  <li>You both get a trade window: your own offer box (the loot panel, 12 slots) and, above it, what the other player offers, live. Type PawCoins and Treats into the fields. <b>List in chat</b> prints their offer with condition and skins.</li>
+  <li>You both get a trade window: your own offer box (the loot panel, 12 slots) and, above it, what the other player offers, live. Type PawCoins into the field. <b>List in chat</b> prints their offer with condition and skins.</li>
   <li>When the offer looks right, press <b>Accept</b>. Once you both have, a <b>3 second countdown</b> runs. Any change to either offer clears both accepts and stops the countdown, so nobody can swap something at the last second.</li>
   <li>The swap happens all at once. If one of you doesn't have a free inventory slot for every stack coming in, nothing moves.</li>
 </ol>
@@ -701,7 +702,23 @@ article>section[hidden]{display:none}</style></head>
   <li>The <b>Quartermaster</b> quest giver waits next to the Town arrival point.</li>
   <li>Everyone in Town sees the same time of day, so <a href="#nv"><code>/nv</code></a> is off there.</li>
 </ul>
-<p class="soon">Coming soon: rentable player stalls and PawCoin shops at the market.</p>
+<h3 id="stalls">Market stalls: sell your items in Town</h3>
+<p>Rent a vending machine in Town and sell your items to other players, even while you're offline.</p>
+<p><img src="img/market-stalls.png" alt="The Rent a Stall billboard with green, red and grey stall numbers, and three stall signs: 3 For rent, 2 Bob's stall, 5 Cheap Wood" width="1200" height="826" loading="lazy" style="max-width:min(100%,640px);height:auto;border-radius:14px"><br><small>Example: the billboard, and the signs over the stalls.</small></p>
+<ol>
+  <li>Go to <b>Town</b> (<code>/town</code>) and click the <b>Rent a Stall</b> billboard, or type <code>/stalls</code>.</li>
+  <li>Pick a free stall and pay <b>50 PawCoins or 500 scrap</b>. Scrap comes from your inventory.</li>
+  <li>Go in by the <b>back door</b> behind your machine. It opens for you, no code needed.</li>
+  <li>Open the machine from behind, put your items in, set your prices and name your shop.</li>
+</ol>
+<ul>
+  <li><b>Which are free?</b> Green is free, red is rented and grey is closed, on the billboard and on the sign over each machine. That sign also shows the stall's number and shop name.</li>
+  <li><b>It's yours until the next map wipe.</b> One stall per player.</li>
+  <li><b>Giving it up:</b> empty your machine first, then open the billboard or <code>/stalls</code>. There's no refund.</li>
+  <li><b>No vending machines of your own:</b> they can't be crafted, found, bought or placed. One already in your base stays until the wipe, but don't pick it up, because you can't put it back down.</li>
+  <li>Not in Town? The <a href="#auction">Auction House</a> sells for PawCoins from anywhere.</li>
+</ul>
+<p class="soon">Coming soon: PawCoin shops at the market.</p>
 </section>
 
 <section id="raids"><h2>Raid bases</h2>
@@ -717,6 +734,8 @@ article>section[hidden]{display:none}</style></head>
   <li><b>Free bases:</b> the <b>first player to hit or loot one claims it</b>.</li>
   <li><b>Bought raids:</b> <code>/buyraid &lt;tier&gt;</code> (add <code>treats</code> to pay in Treats), or the Shop's Raid Bases category. One bought raid per player at a time; refunded if it can't spawn.</li>
   <li><b>Your team only:</b> once a base is claimed or bought, only the owner, their team or clan, and anyone they <code>/inviteraid &lt;player&gt;</code> can enter the bubble. Everyone else is put back outside.</li>
+  <li><b>Raid from inside the bubble.</b> Shots and rockets from outside do no damage.</li>
+  <li><b>Raid turrets</b> don't drop their gun.</li>
   <li><b>Loot boxes are locked.</b> Break them open and the loot drops in a bag. The TC opens normally, and raiders can authorize on it to place ladders and barricades.</li>
   <li><b>To finish a raid,</b> destroy every loot box, empty the TC and kill every guard and zombie. The payout is split evenly among the raiders nearby.</li>
   <li><b>Bonus crate:</b> a finished raid leaves a locked crate with Cargo loot just outside the base, already open and only for the raiders. Chat says where.</li>
@@ -882,6 +901,7 @@ article>section[hidden]{display:none}</style></head>
 <tr><td><code>/sethome</code> <code>/home</code> <code>/delhome</code> <code>/homes</code></td><td>Homes</td></tr>
 <tr><td><code>/tpr</code> <code>/tpa</code> <code>/tpc</code> <code>/tpauto off|team|all</code></td><td>Teleport requests</td></tr>
 <tr><td><code>/town</code> (<code>/market</code>), <code>/outpost</code>, <code>/bandit</code></td><td>Teleport to Town, Outpost or Bandit Camp</td></tr>
+<tr><td><code>/stalls</code></td><td><a href="#stalls">Market stalls</a>: see them all, and rent one while you're in Town</td></tr>
 <tr><td><code>/clan ...</code>, <code>/c</code></td><td>Clans and clan chat</td></tr>
 <tr><td><code>/quests</code> (<code>/q</code>), <code>/tracker</code></td><td>Quests; hide or show the tracker</td></tr>
 <tr><td><code>/handin</code>, <code>/handin give</code>, <code>/handin swap</code></td><td><a href="#handin">Daily hand-in</a>; hand it in; get another item</td></tr>
@@ -914,7 +934,7 @@ article>section[hidden]{display:none}</style></head>
 <tr><td><code>/radio</code></td><td>Pick a <a href="#radio">station</a> for a boombox</td></tr>
 <tr><td><code>/ammo</code></td><td>Switch Fish Pistol magazine</td></tr>
 <tr><td><code>/pm</code>, <code>/r</code>, <code>/ignore</code></td><td>Private messages and ignore</td></tr>
-<tr><td><code>/trade</code>, <code>/trade &lt;name&gt;</code>, <code>/trade accept|decline|cancel|block|help</code></td><td>Trade items, PawCoins and Treats with a player</td></tr>
+<tr><td><code>/trade</code>, <code>/trade &lt;name&gt;</code>, <code>/trade accept|decline|cancel|block|help</code></td><td>Trade items and PawCoins with a player</td></tr>
 <tr><td><code>/ah</code> (<code>/auction</code>), <code>/ah sell</code></td><td>The <a href="#auction">Auction House</a></td></tr>
 <tr><td><code>/mymini</code>, <code>/fmini</code></td><td>Bring out your minicopter; find it and bring it to you</td></tr>
 <tr><td><code>/buy</code>, <code>/buy &lt;vehicle&gt;</code></td><td>Vehicles for PawCoins (GARAGE tab), or buy one</td></tr>
@@ -946,7 +966,7 @@ article>section[hidden]{display:none}</style></head>
   <p>Riker &amp; Ollie's Wasteland is an unofficial community server run by Riker &amp; Ollie Studios. It is not affiliated with or endorsed by Facepunch Studios. Rust is a trademark of Facepunch Studios.</p>
   <p>Server values (rates, prices, cooldowns) can be tuned at any time; the in-game <code>/info</code> pages are always current.</p>
   <div class="foot-btns"><a class="btn small" href="./">Studio home</a><a class="btn small" href="#quick-start">Back to top</a></div>
-  <p>© 2026 Riker &amp; Ollie Studios LLC. Page last updated November 27, 2026.</p>
+  <p>© 2026 Riker &amp; Ollie Studios LLC. Page last updated December 25, 2026.</p>
 </div></footer>
 <script>
 (function(){
