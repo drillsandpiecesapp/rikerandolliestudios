@@ -7097,6 +7097,76 @@
       ]
     },
     {
+      "item": "Wooden Double Door",
+      "short": "door.double.hinged.wood",
+      "name": "Cozy - Wooden Double Door v2",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3275002724",
+      "img": "https://images.steamusercontent.com/ugc/2455105898811459347/AC6433821DB2EFE965A2DC8B7A8E3AF9B36B982C/",
+      "tags": []
+    },
+    {
+      "item": "Wooden Double Door",
+      "short": "door.double.hinged.wood",
+      "name": "Golden Bonsai | Wooden Double Door(Glow)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3547083201",
+      "img": "https://images.steamusercontent.com/ugc/14894122108618715491/CCE0D75FA3C2C3071A645F00B353D67BC5EA0C8E/",
+      "tags": [
+        "Glow"
+      ]
+    },
+    {
+      "item": "Wooden Double Door",
+      "short": "door.double.hinged.wood",
+      "name": "Golden Leaf Wooden Double Door",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2811827178",
+      "img": "https://images.steamusercontent.com/ugc/1829036352669146903/45AC345BE4C9E692EA052CBB8C6EBC006935FB79/",
+      "tags": []
+    },
+    {
+      "item": "Wooden Double Door",
+      "short": "door.double.hinged.wood",
+      "name": "Labradoors | Wooden Double Doors",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3551741713",
+      "img": "https://images.steamusercontent.com/ugc/16242373351398680554/C21289DE1FDA2DB2F084419F6B392BC321CF195D/",
+      "tags": []
+    },
+    {
+      "item": "Wooden Double Door",
+      "short": "door.double.hinged.wood",
+      "name": "Polar Lights | Wooden Double Door V1 (Gl",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "3546803182",
+      "img": "https://images.steamusercontent.com/ugc/16020176314312746115/35E145F36A158ABD5D8E4CE631D5EF44698B5B4E/",
+      "tags": []
+    },
+    {
+      "item": "Wooden Double Door",
+      "short": "door.double.hinged.wood",
+      "name": "Secret Room Wooden Double Door (Glow)",
+      "set": "free",
+      "setName": "Base",
+      "code": "Free",
+      "id": "2802899486",
+      "img": "https://images.steamusercontent.com/ugc/1809894273641322199/9C2D9EF8DB1128446D68F6A289AE889876EE5876/",
+      "tags": [
+        "Glow"
+      ]
+    },
+    {
       "item": "Work Boots",
       "short": "shoes.boots",
       "name": "Air Jordan 1 High Chicago",
