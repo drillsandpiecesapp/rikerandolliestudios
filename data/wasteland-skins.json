@@ -9601,6 +9601,17 @@
       "tags": []
     },
     {
+      "item": "Metal Facemask",
+      "short": "metal.facemask",
+      "name": "ROAdmin Mask",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3844974363",
+      "img": "https://images.steamusercontent.com/ugc/17290751887896751844/5985B8EC457495347FE43CD4B6B14CCE543DF80E/",
+      "tags": []
+    },
+    {
       "item": "Metal Shop Front",
       "short": "wall.frame.shopfront.metal",
       "name": "RO Shopfront",
