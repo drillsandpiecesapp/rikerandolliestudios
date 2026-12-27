@@ -9520,6 +9520,17 @@
     {
       "item": "Large Wood Box",
       "short": "box.wooden.large",
+      "name": "RO Event Reward Box",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3864439256",
+      "img": "https://images.steamusercontent.com/ugc/17423299422694447382/3EA6C21B53530E8D816C6FF44102B06EA9FCA19B/",
+      "tags": []
+    },
+    {
+      "item": "Large Wood Box",
+      "short": "box.wooden.large",
       "name": "RO Large Wood Box",
       "set": "admin",
       "setName": "Admin",
