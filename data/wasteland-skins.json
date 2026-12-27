@@ -9487,6 +9487,17 @@
     {
       "item": "Hoodie",
       "short": "hoodie",
+      "name": "RO Admin Set 2 Hoodie",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3864454728",
+      "img": "https://images.steamusercontent.com/ugc/18433304804122012574/AC86132BE349A57D80FAE950A9B284559A0CA6A9/",
+      "tags": []
+    },
+    {
+      "item": "Hoodie",
+      "short": "hoodie",
       "name": "RO Hoodie",
       "set": "admin",
       "setName": "Admin",
@@ -9638,6 +9649,28 @@
     {
       "item": "Metal Chest Plate",
       "short": "metal.plate.torso",
+      "name": "RO Admin Set 2 Chest",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3864451625",
+      "img": "https://images.steamusercontent.com/ugc/15180642759944625297/E12F94240C1554CA646CEA9CEE6B239F4EBC0BA2/",
+      "tags": []
+    },
+    {
+      "item": "Metal Chest Plate",
+      "short": "metal.plate.torso",
+      "name": "RO Admin Set 2 Chestv2",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3864456197",
+      "img": "https://images.steamusercontent.com/ugc/16789215581777774102/947FD84DC447082A813693BBFD0680168422C783/",
+      "tags": []
+    },
+    {
+      "item": "Metal Chest Plate",
+      "short": "metal.plate.torso",
       "name": "RO J1 Chest Plate",
       "set": "admin",
       "setName": "Admin",
@@ -9669,6 +9702,17 @@
       "tags": [
         "Glow"
       ]
+    },
+    {
+      "item": "Metal Facemask",
+      "short": "metal.facemask",
+      "name": "RO Admin Set 2 Facemask",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3864453052",
+      "img": "https://images.steamusercontent.com/ugc/13642460800245826585/3F66D2BCB80BA2FD795E70BCC51E492FAC33FE37/",
+      "tags": []
     },
     {
       "item": "Metal Facemask",
@@ -9726,6 +9770,17 @@
       "tags": [
         "Glow"
       ]
+    },
+    {
+      "item": "Pants",
+      "short": "pants",
+      "name": "RO Admin Set 2 Pants",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3864450249",
+      "img": "https://images.steamusercontent.com/ugc/14924159106516900230/AC793BF518F88845987E097F0363B21CBA292077/",
+      "tags": []
     },
     {
       "item": "Pants",
@@ -9794,6 +9849,17 @@
       "tags": [
         "Glow"
       ]
+    },
+    {
+      "item": "Roadsign Pants",
+      "short": "roadsign.kilt",
+      "name": "RO Admin Set 2 Kilt",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3864466138",
+      "img": "https://images.steamusercontent.com/ugc/16425113378251385993/1D362EBEB29362C71C48F0A40A0D30400EB2426E/",
+      "tags": []
     },
     {
       "item": "Roadsign Pants",
@@ -10013,6 +10079,17 @@
     {
       "item": "Tactical Gloves",
       "short": "tactical.gloves",
+      "name": "RO Admin Set 2 Tactical Gloves",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3864458338",
+      "img": "https://images.steamusercontent.com/ugc/15530955152474394843/EB193A7A572A0CAC149219B0C8C04BA0A03B31C3/",
+      "tags": []
+    },
+    {
+      "item": "Tactical Gloves",
+      "short": "tactical.gloves",
       "name": "RO Mod Gloves",
       "set": "admin",
       "setName": "Admin",
@@ -10132,6 +10209,17 @@
       "tags": [
         "Glow"
       ]
+    },
+    {
+      "item": "Work Boots",
+      "short": "shoes.boots",
+      "name": "RO Admin Set 2 Boots",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3864463736",
+      "img": "https://images.steamusercontent.com/ugc/10329358658527902734/00A9CD8E5F92531973B2E6260E7CA6933375B955/",
+      "tags": []
     },
     {
       "item": "Work Boots",
