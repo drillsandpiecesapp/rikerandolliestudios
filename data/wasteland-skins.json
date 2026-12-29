@@ -9395,6 +9395,28 @@
       "tags": []
     },
     {
+      "item": "Boonie Hat",
+      "short": "hat.boonie",
+      "name": "RO Zombie Outfits Boonie - Mar",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3865480622",
+      "img": "https://images.steamusercontent.com/ugc/11299139666206572941/2293C1F6788DFB7BB82225BE707A50D7E3E393BC/",
+      "tags": []
+    },
+    {
+      "item": "Cap",
+      "short": "hat.cap",
+      "name": "RO Zombie Outfits Cap - Mar",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3865479833",
+      "img": "https://images.steamusercontent.com/ugc/11743220556395119083/5BE8197F06FD2FA1161D1DF3642332ECA362AA60/",
+      "tags": []
+    },
+    {
       "item": "Chair",
       "short": "chair",
       "name": "RO Chair",
@@ -9425,6 +9447,17 @@
       "code": "A",
       "id": "3865424194",
       "img": "https://images.steamusercontent.com/ugc/14061484673174236343/A111856C49C1AE9515BCC2CBD97473A8D20A109F/",
+      "tags": []
+    },
+    {
+      "item": "Collared Shirt",
+      "short": "shirt.collared",
+      "name": "RO Zombie Outfits Collared Shirt - Mar",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3865476428",
+      "img": "https://images.steamusercontent.com/ugc/15914627974075745452/5B63378BE7C511C2462934597AA518EDFA49499D/",
       "tags": []
     },
     {
@@ -9628,6 +9661,28 @@
       "tags": []
     },
     {
+      "item": "Hoodie",
+      "short": "hoodie",
+      "name": "RO Zombie Outfits Boss Hoodie - Mar",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3865481465",
+      "img": "https://images.steamusercontent.com/ugc/12865960220241790447/0D95435AF4967141F985D3A118C620BAF4A5DC3C/",
+      "tags": []
+    },
+    {
+      "item": "Hoodie",
+      "short": "hoodie",
+      "name": "RO Zombie Outfits Hoodie - Mar",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3865478586",
+      "img": "https://images.steamusercontent.com/ugc/9636915748982774272/EEAD28DA5360EB4606277B46A36DDDB9E96EAEF3/",
+      "tags": []
+    },
+    {
       "item": "Large Backpack",
       "short": "largebackpack",
       "name": "RO Large Backpack",
@@ -9739,6 +9794,17 @@
       "code": "A",
       "id": "3865447200",
       "img": "https://images.steamusercontent.com/ugc/12175251169193361903/DC54507615DA1D8C5AC11848E31AB7A7A25B0CCC/",
+      "tags": []
+    },
+    {
+      "item": "Long TShirt",
+      "short": "tshirt.long",
+      "name": "RO Zombie Outfits Long Sleeve- Mar",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3865474270",
+      "img": "https://images.steamusercontent.com/ugc/18294293107335420818/981A071A0D7F659D6D3D742189F70A7C52488402/",
       "tags": []
     },
     {
@@ -9882,6 +9948,17 @@
     {
       "item": "Metal Facemask",
       "short": "metal.facemask",
+      "name": "RO Zombie Outfits Boss Facemask - Mar",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3865482724",
+      "img": "https://images.steamusercontent.com/ugc/11885227699466012061/BC76AD73625848B01E957E5FAD2FBCF3AA7C614E/",
+      "tags": []
+    },
+    {
+      "item": "Metal Facemask",
+      "short": "metal.facemask",
       "name": "ROAdmin Mask",
       "set": "admin",
       "setName": "Admin",
@@ -9978,6 +10055,17 @@
       "code": "A",
       "id": "3865461393",
       "img": "https://images.steamusercontent.com/ugc/10249728826241572295/2C38735B733BEF39599365606AAC8E79E8AC86ED/",
+      "tags": []
+    },
+    {
+      "item": "Pants",
+      "short": "pants",
+      "name": "RO Zombie Outfits Boss Pants - Mar",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3865482081",
+      "img": "https://images.steamusercontent.com/ugc/15096228047375524176/D2BF40773150E886FE6319B745CD4263174B7E9F/",
       "tags": []
     },
     {
@@ -10327,6 +10415,17 @@
       "code": "A",
       "id": "3865451482",
       "img": "https://images.steamusercontent.com/ugc/11100043683368641468/21B41C09E17EF6805F035B603F52F80D7983722A/",
+      "tags": []
+    },
+    {
+      "item": "TShirt",
+      "short": "tshirt",
+      "name": "RO Zombie Outfits Tshirt - Mar",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3865475714",
+      "img": "https://images.steamusercontent.com/ugc/16855228017682870520/21D22C461E486A28499716DD2BBFD515C3C71D91/",
       "tags": []
     },
     {
