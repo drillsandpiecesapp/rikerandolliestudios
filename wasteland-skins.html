@@ -27,6 +27,8 @@ code{font-family:Consolas,"Cascadia Mono","SFMono-Regular",Menlo,monospace;font-
 .ctl{font:inherit;color:var(--ink);background:var(--soft);border:1.5px solid var(--line);border-radius:12px;padding:7px 11px;min-width:0}
 select.ctl{max-width:100%}
 input.ctl{flex:1 1 200px}
+.tags .chip{font-size:.85rem;padding:4px 12px}
+.tags[hidden]{display:none}
 .count{color:var(--muted);font-size:.92rem;margin-left:auto}
 .wiki .topbar{position:sticky;top:0;z-index:60;background:var(--bg-grad);background-attachment:fixed;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 @media(max-width:760px){.wiki .topbar{position:relative}}
@@ -73,6 +75,7 @@ input.ctl{flex:1 1 200px}
     <select id="item" class="ctl" aria-label="Item type"><option value="">All items</option></select>
     <span class="count" id="count" aria-live="polite"></span>
   </div>
+  <div class="chips tags row" id="tags" role="group" aria-label="Tags" hidden></div>
   <div class="chips tabbar" id="tiers" role="tablist" aria-label="Skin tier"></div>
 </div>
 
@@ -488,7 +491,7 @@ input.ctl{flex:1 1 200px}
   function start(data){
   data = {sets: data.sets.filter(function(s){ return s.key !== "admin"; }), skins: data.skins.filter(function(k){ return k.set !== "admin"; })};
   var css = {free:"t-free", wastelander:"t-w", vip1:"t-t", vip2:"t-h", vip3:"t-pl"};
-  var state = {set:"", item:"", q:""};
+  var state = {set:"", item:"", q:"", tag:""};
   var params = new URLSearchParams(location.search);
   state.set = params.get("tier") || ""; if (state.set && !data.sets.some(function(s){ return s.key === state.set; })) state.set = ""; state.item = params.get("item") || "";
 
@@ -517,12 +520,29 @@ input.ctl{flex:1 1 200px}
   var q = document.getElementById("q");
   q.addEventListener("input", function(){ state.q = q.value.trim().toLowerCase(); render(); });
 
+  // Tag buttons (Glow, Christmas...), from the tags staff give skins in game. Click again to clear. Hidden when nothing is tagged.
+  function has(k, tag){ return (k.tags || []).some(function(t){ return t.toLowerCase() === tag; }); }
+  var tagRow = document.getElementById("tags"), tagNames = {};
+  data.skins.forEach(function(k){ (k.tags || []).forEach(function(t){ var key = t.toLowerCase(); if (!tagNames[key]) tagNames[key] = t; }); });
+  Object.keys(tagNames).sort().forEach(function(key){
+    var b = el("button", "chip"); b.type = "button"; b.dataset.tag = key;
+    b.addEventListener("click", function(){ state.tag = state.tag === key ? "" : key; render(); });
+    tagRow.appendChild(b);
+  });
+  tagRow.hidden = !Object.keys(tagNames).length;
+  state.tag = (params.get("tag") || "").toLowerCase(); if (!tagNames[state.tag]) state.tag = "";
+
   function render(){
     tiers.querySelectorAll(".chip").forEach(function(b){ b.setAttribute("aria-pressed", b.dataset.set === state.set ? "true" : "false"); });
-    var list = data.skins.filter(function(k){
+    var found = data.skins.filter(function(k){
       return (!state.set || k.set === state.set) && (!state.item || k.item === state.item)
         && (!state.q || (k.name + " " + k.item).toLowerCase().indexOf(state.q) >= 0);
     });
+    tagRow.querySelectorAll(".chip").forEach(function(b){
+      b.setAttribute("aria-pressed", b.dataset.tag === state.tag ? "true" : "false");
+      b.textContent = tagNames[b.dataset.tag] + " (" + found.filter(function(k){ return has(k, b.dataset.tag); }).length + ")";
+    });
+    var list = state.tag ? found.filter(function(k){ return has(k, state.tag); }) : found;
     var grid = document.getElementById("skins"); grid.textContent = "";
     list.forEach(function(k){
       var set = data.sets.filter(function(s){ return s.key === k.set; })[0] || {key:k.set, code:k.code, name:k.setName};
@@ -532,12 +552,12 @@ input.ctl{flex:1 1 200px}
       else t.appendChild(el("span", null, "No picture yet"));
       var m = el("div", "meta");
       m.appendChild(el("b", null, k.name));
-      var line = el("small"); line.appendChild(badge(set)); line.appendChild(document.createTextNode(" " + k.item)); m.appendChild(line);
+      var line = el("small"); line.appendChild(badge(set)); line.appendChild(document.createTextNode(" " + [k.item].concat(k.tags || []).join(" \u00b7 "))); m.appendChild(line);
       a.appendChild(t); a.appendChild(m); grid.appendChild(a);
     });
     document.getElementById("none").hidden = list.length > 0;
     document.getElementById("count").textContent = list.length + " of " + data.skins.length + " skins";
-    var p = new URLSearchParams(); if (state.set) p.set("tier", state.set); if (state.item) p.set("item", state.item);
+    var p = new URLSearchParams(); if (state.set) p.set("tier", state.set); if (state.item) p.set("item", state.item); if (state.tag) p.set("tag", state.tag);
     history.replaceState(null, "", location.pathname + (p.toString() ? "?" + p : ""));
   }
   render();
