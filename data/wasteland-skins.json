@@ -9551,6 +9551,17 @@
     {
       "item": "Garage Door",
       "short": "wall.frame.garagedoor",
+      "name": "RO Hostel Garage Door roskins.add wall.frame.garagedoor 3866107030 admin RO Floor 1 Garage Door",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3866106941",
+      "img": "https://images.steamusercontent.com/ugc/12554360982088785700/815FA1292A56BF0A5BA4D18C5E7170A9234EF383/",
+      "tags": []
+    },
+    {
+      "item": "Garage Door",
+      "short": "wall.frame.garagedoor",
       "name": "RO Plant Shop Garage Door",
       "set": "admin",
       "setName": "Admin",
