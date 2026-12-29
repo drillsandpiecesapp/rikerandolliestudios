@@ -9562,6 +9562,17 @@
     {
       "item": "Garage Door",
       "short": "wall.frame.garagedoor",
+      "name": "RO The Ranch Garage Door",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3865585939",
+      "img": "https://images.steamusercontent.com/ugc/12714046641452036022/5840E1C1B4CA12B7E6DD31C4A1BD7383CC0F8F42/",
+      "tags": []
+    },
+    {
+      "item": "Garage Door",
+      "short": "wall.frame.garagedoor",
       "name": "Starry Crescent | Garage Door (GLOW)",
       "set": "admin",
       "setName": "Admin",
