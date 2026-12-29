@@ -248,7 +248,7 @@ article>section[hidden]{display:none}</style></head>
   <li>Categories on the left (Resources, Components, Medical, Ammo, Raid Bases, Titles and more), item cards on the right with x1, x5 and x10 buttons.</li>
   <li>Every buy asks you to confirm, and checks your inventory has room before it charges you.</li>
   <li>Some items have a <b>daily limit</b>, which resets at midnight UTC.</li>
-  <li><b>Raid Bases:</b> buy a raid base of any tier (<a href="#raids">see Raid bases</a>), with PawCoins or Treats.</li>
+  <li><b>Raid Bases:</b> buy a raid base of any tier (<a href="#raids">see Raid bases</a>) with PawCoins.</li>
   <li><b>Titles:</b> chat titles you buy with Treats.</li>
   <li><b>Base:</b> <a href="#planters">No-Care planters</a> and the <a href="#greenhouse">Gummy Press</a>, the same price for everyone.</li>
   <li>Some categories are priced in <b>Treats</b> instead of PawCoins.</li>
@@ -269,7 +269,7 @@ article>section[hidden]{display:none}</style></head>
 <tr><td>Alpha</td><td><code>alpha</code></td><td>12 Treats</td><td>14 days</td></tr>
 <tr><td>Wasteland Legend</td><td><code>legend</code></td><td>30 Treats</td><td>30 days</td></tr>
 </tbody></table></div>
-<p><code>/titles</code> lists them, <code>/title buy &lt;id&gt;</code> buys one (buying again adds time), <code>/title &lt;id&gt;</code> shows one you own, and <code>/title off</code> hides it. Titles also sit in the Shop's Titles category. Treats also buy Treat-priced shop items (like a <a href="#base-extras">placeable Recycler</a> for 3 Treats), some kits, and raid bases (Easy 3, Medium 6, Hard 12, Nightmare 25 Treats).</p>
+<p><code>/titles</code> lists them, <code>/title buy &lt;id&gt;</code> buys one (buying again adds time), <code>/title &lt;id&gt;</code> shows one you own, and <code>/title off</code> hides it. Titles also sit in the Shop's Titles category. Treats also buy Treat-priced shop items (like a <a href="#base-extras">placeable Recycler</a> for 3 Treats) and some kits. Raid bases are sold for PawCoins only, but you can trade Treats for PawCoins with <code>/treats trade &lt;number&gt;</code> (1 Treat = 500 PawCoins).</p>
 
 <h3 id="vip-tab">VIP tab</h3>
 <p><code>/vip</code> opens it. It shows your tier and end dates, a preview of your chat name, your <b>Wastelander progress bar</b> (30 hours of active play), the name and chat text colour picker (Hound and Pack Leader), VIP prices with the store link, and the full perks table. An ended VIP tier stays listed in grey for 14 days. See <a href="#perks">Perks by tier</a>.</p>
@@ -732,7 +732,7 @@ article>section[hidden]{display:none}</style></head>
 <p>The higher the tier, the more rockets it takes to reach the loot, and the better the loot is. Expect shotgun traps and flame turrets in Easy and Medium, and auto turrets in Hard and Nightmare.</p>
 <ul>
   <li><b>Free bases:</b> the <b>first player to hit or loot one claims it</b>.</li>
-  <li><b>Bought raids:</b> <code>/buyraid &lt;tier&gt;</code> (add <code>treats</code> to pay in Treats), or the Shop's Raid Bases category. One bought raid per player at a time; refunded if it can't spawn.</li>
+  <li><b>Bought raids:</b> <code>/buyraid &lt;tier&gt;</code> (PawCoins only), or the Shop's Raid Bases category. One bought raid per player at a time; refunded if it can't spawn.</li>
   <li><b>Your team only:</b> once a base is claimed or bought, only the owner, their team or clan, and anyone they <code>/inviteraid &lt;player&gt;</code> can enter the bubble. Everyone else is put back outside.</li>
   <li><b>Raid from inside the bubble.</b> Shots and rockets from outside do no damage.</li>
   <li><b>Raid turrets</b> don't drop their gun.</li>
@@ -906,7 +906,7 @@ article>section[hidden]{display:none}</style></head>
 <tr><td><code>/quests</code> (<code>/q</code>), <code>/tracker</code></td><td>Quests; hide or show the tracker</td></tr>
 <tr><td><code>/handin</code>, <code>/handin give</code>, <code>/handin swap</code></td><td><a href="#handin">Daily hand-in</a>; hand it in; get another item</td></tr>
 <tr><td><code>/hz</code> (<code>/hotzone</code>), <code>/hz pvp</code>, <code>/hz pvp confirm</code></td><td>The <a href="#hot-zone">Hot Zone</a>: what's happening, your side and the rewards; opt in to PvP for this event</td></tr>
-<tr><td><code>/raids</code>, <code>/buyraid &lt;tier&gt; [treats]</code>, <code>/inviteraid &lt;player&gt;</code>, <code>/uninviteraid &lt;player&gt;</code></td><td>Raid bases; add or remove a guest</td></tr>
+<tr><td><code>/raids</code>, <code>/buyraid &lt;tier&gt;</code>, <code>/inviteraid &lt;player&gt;</code>, <code>/uninviteraid &lt;player&gt;</code></td><td>Raid bases; add or remove a guest</td></tr>
 <tr><td><code>/inviteheli &lt;player&gt;</code>, <code>/uninviteheli &lt;player&gt;</code></td><td>Add or remove a guest on the attack heli you own</td></tr>
 <tr><td><code>/rikers</code>, <code>/packleader</code></td><td>Free teleport to the Nightmare or Hard <a href="#raid-islands">raid island</a></td></tr>
 <tr><td><code>/zraid</code>, <code>/zinvite &lt;player&gt;</code></td><td>Your <a href="#zombie-raids">zombie raid</a>; add a helper</td></tr>
