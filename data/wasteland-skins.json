@@ -9496,6 +9496,28 @@
     {
       "item": "Garage Door",
       "short": "wall.frame.garagedoor",
+      "name": "HokuKai",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3752462340",
+      "img": "https://images.steamusercontent.com/ugc/16865075706327186964/3B35FCF6CA8B5F8CBBAF4291C8EBB274E6A1C230/",
+      "tags": []
+    },
+    {
+      "item": "Garage Door",
+      "short": "wall.frame.garagedoor",
+      "name": "HokuKai2",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3752464711",
+      "img": "https://images.steamusercontent.com/ugc/12501227266029980522/50294264DF3C90509BE3333BF38A16A53D1892A4/",
+      "tags": []
+    },
+    {
+      "item": "Garage Door",
+      "short": "wall.frame.garagedoor",
       "name": "Neon Brick Wall Blu",
       "set": "admin",
       "setName": "Admin",
