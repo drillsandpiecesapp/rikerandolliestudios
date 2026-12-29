@@ -1838,17 +1838,6 @@
     {
       "item": "Large Wood Box",
       "short": "box.wooden.large",
-      "name": "RO Gummies Box",
-      "set": "free",
-      "setName": "Base",
-      "code": "Free",
-      "id": "3855935988",
-      "img": "https://images.steamusercontent.com/ugc/9619513605065720797/49D31EEA69FA2477E481B7C132DC29E6483288EF/",
-      "tags": []
-    },
-    {
-      "item": "Large Wood Box",
-      "short": "box.wooden.large",
       "name": "RO Rustic Large Box",
       "set": "free",
       "setName": "Base",
@@ -9702,6 +9691,17 @@
       "code": "A",
       "id": "3864439256",
       "img": "https://images.steamusercontent.com/ugc/17423299422694447382/3EA6C21B53530E8D816C6FF44102B06EA9FCA19B/",
+      "tags": []
+    },
+    {
+      "item": "Large Wood Box",
+      "short": "box.wooden.large",
+      "name": "RO Gummies Box",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3855935988",
+      "img": "https://images.steamusercontent.com/ugc/9619513605065720797/49D31EEA69FA2477E481B7C132DC29E6483288EF/",
       "tags": []
     },
     {
