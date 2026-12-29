@@ -10473,6 +10473,17 @@
       "tags": []
     },
     {
+      "item": "Wallpaper Wall",
+      "short": "wallpaper.wall",
+      "name": "RO Paw Print Wallpaper",
+      "set": "admin",
+      "setName": "Admin",
+      "code": "A",
+      "id": "3865506948",
+      "img": "https://images.steamusercontent.com/ugc/18014553888262935815/ED2616F0694E645FD65CAAA8F3C58318D4AC6964/",
+      "tags": []
+    },
+    {
       "item": "Wood Storage Box",
       "short": "box.wooden",
       "name": "RO Small Box",
