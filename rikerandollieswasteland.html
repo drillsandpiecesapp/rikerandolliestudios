@@ -146,7 +146,7 @@ article>section[hidden]{display:none}</style></head>
   <div><b>150x</b><span>Stack sizes</span></div>
   <div><b>No drops in PvE</b><span>Everything you carry comes back when you respawn. At the PvP Monument, the item in your hands drops</span></div>
   <div><b>Monthly</b><span>Map wipe, first Thursday of the month</span></div>
-  <div><b>Yearly</b><span>Progression wipe (Miles, Grit, Trades)</span></div>
+  <div><b>Yearly</b><span>Progression wipe (Miles, Grit, Skills)</span></div>
   <div><b>PawCoins and Treats</b><span>Two currencies, never wiped</span></div>
   <div><b>US East</b><span>Region</span></div>
 </div>
@@ -190,7 +190,7 @@ article>section[hidden]{display:none}</style></head>
 <tr><td>Clans</td><td>Kept</td><td>Kept</td></tr>
 <tr><td>Garage vehicles</td><td>Kept, back in your garage; the fuel and cargo in them are cleared, destroyed ones come back</td><td>Same as monthly</td></tr>
 <tr><td>Grit and Miles</td><td>Kept</td><td>Reset</td></tr>
-<tr><td>Trades</td><td>Ranks 4 and 5 reset (points refunded); ranks 1 to 3 kept</td><td>All reset, Scrap Points too</td></tr>
+<tr><td>Skills</td><td>Ranks 4 and 5 reset (points refunded); ranks 1 to 3 kept</td><td>All reset, Scrap Points too</td></tr>
 <tr><td>Journeys, badge, title, Year marks</td><td>Kept</td><td>Kept forever</td></tr>
 <tr><td>Story quests</td><td>Kept, and the next chapter opens</td><td>Back to Chapter 1</td></tr>
 <tr><td>Road Marker claims</td><td>Kept</td><td>Reset</td></tr>
@@ -217,7 +217,7 @@ article>section[hidden]{display:none}</style></head>
   <li><b>PvP timer:</b> after you leave the zone you stay PvP-active for 60 seconds, shown on screen. Going back in resets it. Logging out leaves a sleeper that's PvP-active until the timer ends.</li>
   <li><b>Drops:</b> only the item in your hands drops on death. </li>
   <li><b>Building:</b> only sleeping bags and beds can be placed in the zone.</li>
-  <li>While PvP-active: teleports, <code>/rec</code>, backpack "Use items", <code>/nv</code> and <code>/sunny</code> are off, and Fighter Trade damage doesn't apply.</li>
+  <li>While PvP-active: teleports, <code>/rec</code>, backpack "Use items", <code>/nv</code> and <code>/sunny</code> are off, and the Fighter Skill and <a href="#skill-perks">Perks</a> don't apply.</li>
   <li>Worth the risk: the zone has its own zombies and its own boss, the <b>Power Plant Overseer</b>.</li>
 </ul>
 </section>
@@ -281,7 +281,7 @@ article>section[hidden]{display:none}</style></head>
 <p>Stats: zombies, NPCs, bosses, animals, PvP kills, raids cleared, deaths, resources gathered, items crafted, PawCoins earned, trades completed and active play time. In chat: <code>/top &lt;stat&gt; [life]</code>, with <code>zombies</code>, <code>npcs</code>, <code>bosses</code>, <code>animals</code>, <code>pvp</code>, <code>raids</code>, <code>deaths</code>, <code>gathered</code>, <code>crafted</code>, <code>coins</code>, <code>trades</code> or <code>playtime</code>. Each finished trade with another player adds 1 to Trades for both of you. It only counts for stats.</p>
 
 <h3 id="skills">Skills: Grit, Miles and Journeys</h3>
-<p><code>/grit</code> (or <code>/skills</code>) opens the Skills tab. A switch at the bottom picks <b>Road</b>, <b>Markers</b>, <b>Trades</b> or <b>Hall of Fame</b>. We use our own words: <b>Grit</b> (experience), <b>Miles</b> (levels), <b>Journeys</b> (going round again), <b>Scrap Points</b> (skill points) and <b>Trades</b> (skill trees).</p>
+<p>It all lives under <b>Progress</b> in <code>/menu</code>: <b>Road</b> (<code>/grit</code>), <b>Markers</b> (<code>/road</code>), <b>Skills</b> (<code>/skills</code>), <b>Perks</b> (<code>/perks</code>) and <b>Hall of Fame</b> (<code>/hof</code>). We use our own words: <b>Grit</b> (experience), <b>Miles</b> (levels), <b>Journeys</b> (going round again), <b>Scrap Points</b> (skill points), <b>Skills</b> (skill trees, called Trades until December 2026) and <b>Perks</b> (bonuses you pick yourself).</p>
 
 <h4 id="grit">Grit</h4>
 <p>You earn Grit only from things in the world: zombies, scientists and other NPCs, wild animals, bosses, raid bases, felling trees, finishing ore nodes, wild pickups, barrels and crates (first looter only). Nothing a player placed or owns pays Grit, and neither do crafting or recycling. A "+N Grit" popup shows next to your hotbar.</p>
@@ -308,7 +308,7 @@ article>section[hidden]{display:none}</style></head>
 </ul>
 
 <h4 id="journeys">Journeys</h4>
-<p>At Mile 100 you can start a <b>Journey</b>: finish the Journey trial quest, then press the button on the Progress > Skills tab or type <code>/grit journey confirm</code>. Your Miles go back to 1, your Journey count goes up, and the server hears about it. Your Trades and Scrap Points stay. There's no limit.</p>
+<p>At Mile 100 you can start a <b>Journey</b>: finish the Journey trial quest, then press the button on the Progress > Road tab or type <code>/grit journey confirm</code>. Your Miles go back to 1, your Journey count goes up, and the server hears about it. Your Skills and Scrap Points stay, and all your <a href="#skill-perks">Perk</a> slots stay open. There's no limit.</p>
 <p>Each Journey gives a coloured <b>J badge</b> in your chat tag and a title: J1 Drifter, J2 Wanderer, J3 Pathfinder, J4 Roadwarden, J5 Wayfarer, J6 Nomad, J7 Outrider, J8 Waste Walker, J9 Dust Prophet, J10 Legend of the Road, J15+ Myth of the Wastes. Journeys are lifetime: the Year Wipe keeps them. <code>/grit top</code> shows the leaderboard (most Journeys this Year, then Mile, then Year Grit).</p>
 <h4 id="journey-perks">Journey perks</h4>
 <p>Journey perks are earned by playing, never sold. They add up (a J5 player has everything from J1 to J5) and, like Journeys, they're for life. You can also read them in game: <code>/menu</code> &gt; Info &gt; Perks &gt; Journey Perks.</p>
@@ -325,21 +325,37 @@ article>section[hidden]{display:none}</style></head>
 </tbody></table></div>
 <p id="vq"><b>Virtual quarries and refinery</b> (<code>/vq</code>): everyone has 2 slots, Wastelanders get +1, and Journeys 2, 4, 6 and 12 add one each. Each slot is a quarry (stone, metal, sulfur or HQM ore) or a refinery that turns crude oil you put in (<code>/vq crude</code>) into low grade fuel. They work while you're offline, up to 12 hours of output; <code>/vq collect</code> takes it. They reset at the monthly map wipe.</p>
 
-<h4 id="trades">Trades</h4>
-<p><code>/trades</code> opens the Trades view. Spend <b>Scrap Points</b>, which come from story chapters, road gates, the weekly quest bonus and, with a bit of luck, <a href="#handin">daily hand-ins</a>. Five Trades with 5 ranks each; ranks cost 1, 1, 2, 2 and 3 points.</p>
-<div class="tbl"><table><thead><tr><th>Trade</th><th>Ranks 1–5</th></tr></thead><tbody>
-<tr><td>Gatherer</td><td>+5 / 10 / 15 / 22 / 30% yield from trees, ore, corpses and pickups. Rank 5: melee fells trees and ore in 2 hits</td></tr>
+<h4 id="trades">Skills</h4>
+<p><code>/skills</code> opens the Skills page (the old <code>/trades</code> still works). Spend <b>Scrap Points</b>, which come from story chapters, road gates, the weekly quest bonus and, with a bit of luck, <a href="#handin">daily hand-ins</a>. Five Skills with 5 ranks each; ranks cost 1, 1, 2, 2 and 3 points.</p>
+<div class="tbl"><table><thead><tr><th>Skill</th><th>Ranks 1–5</th></tr></thead><tbody>
+<tr><td>Gatherer</td><td>+5 / 10 / 15 / 22 / 30% yield from trees, ore, corpses and pickups. Rank 5: melee fells trees and ore in 2 hits. Ranks 3 / 4 / 5: 10 / 15 / 20% chance that a finished tree or ore node comes back right away (not a second time, and not right next to a base). Rank 5 also takes down up to 2 more of the closest ones within 15 m, with full loot</td></tr>
 <tr><td>Fighter</td><td>+5 / 10 / 15 / 22 / 30% damage to NPCs, zombies and bosses, and +10 / 20 / 30 / 40 / 50% magazine size on rifles, SMGs, pistols, machine guns and the grenade launcher, and +1 / 2 / 3 / 4 / 5 rockets in rocket launchers (not while PvP-active)</td></tr>
 <tr><td>Survivor</td><td>Less hunger and thirst and faster healing (10 / 20 / 30%). Ranks 4–5: 25% / 50% less cold and radiation damage</td></tr>
 <tr><td>Crafter</td><td>10–50% faster crafting, 10–50% less durability loss, none at rank 5</td></tr>
-<tr><td>Scavenger</td><td>+5 / 10 / 15 / 22 / 30% loot from barrels you break and crates you open first</td></tr>
+<tr><td>Scavenger</td><td>+5 / 10 / 15 / 22 / 30% loot from barrels you break and crates you open first, and the same extra explosive damage. Rank 5: <code>/scan</code> shows the boxes left in your raid base</td></tr>
 </tbody></table></div>
-<p>Ranks 4 and 5 reset at every map wipe and the points come back. One respec is free each map wipe, then 1,000 PawCoins each (<code>/trades respec</code>). Chat: <code>/trades list</code>, <code>/trades &lt;trade&gt;</code>.</p>
+<p>Ranks 4 and 5 reset at every map wipe and the points come back. One respec is free each map wipe, then 1,000 PawCoins each (<code>/skills respec</code>). Chat: <code>/skills list</code>, <code>/skills &lt;skill&gt;</code> to buy the next rank.</p>
+
+<h4 id="skill-perks">Perks</h4>
+<p><code>/perks</code> opens the Perks page. Perks are bonuses you pick yourself, on top of your Skills, and they don't cost Scrap Points. Slots open at <b>Miles 10, 30 and 60</b>; once you've done a Journey you have all three.</p>
+<div class="tbl"><table><thead><tr><th>Perk</th><th>What it does</th></tr></thead><tbody>
+<tr><td>Pilot</td><td>Minicopters, scrap helis and attack helis you fly are 25% faster and climb 25% faster</td></tr>
+<tr><td>Soft Landing</td><td>Half the damage from falls</td></tr>
+<tr><td>Diver</td><td>Hold your breath twice as long underwater</td></tr>
+<tr><td>Angler</td><td>25% chance to catch a second fish of the same kind</td></tr>
+<tr><td>Fuel Saver</td><td>Cars, bikes, boats, trains and helicopters you drive use half the fuel</td></tr>
+</tbody></table></div>
+<ul>
+  <li>Switch a perk on or off whenever you like, on the page or with <code>/perks pilot</code>.</li>
+  <li>After you remove a perk, wait 10 minutes before picking a different one.</li>
+  <li>Perks are off during PvP.</li>
+  <li>Wipes don't remove your picks. After a Year Wipe, a pick waits until its slot opens again.</li>
+</ul>
 
 <h4 id="road-markers">Road Markers</h4>
 <p><code>/road</code> opens the Markers view: yearly milestones on your <b>Year Grit</b> (which keeps counting across Journeys). Claim each reward by hand (<code>/road claim</code>, or Claim all on the tab).</p>
-<p><b>Durability perk:</b> every marker you reach makes your gear wear more slowly, and from <b>Watchtower</b> on your gear <b>never loses durability</b>. It covers all weapons (special weapons too), tools and armour, stacks with the Crafter Trade, and starts as soon as you reach the marker (no claim needed). It resets with the Year, like the markers.</p>
-<p><b>Harvest perk:</b> from <b>Rest Stop</b> on, each marker adds extra yield to everything you gather (trees, ore and pickups): +5% at Rest Stop and Old Bridge, +10% at Dust Flats, Toll Gate and Watchtower, +15% at Long Haul and Far Ridge, and <b>+20%</b> at End of the Map. It stacks with the Gatherer Trade, starts as soon as you reach the marker, and resets with the Year.</p>
+<p><b>Durability perk:</b> every marker you reach makes your gear wear more slowly, and from <b>Watchtower</b> on your gear <b>never loses durability</b>. It covers all weapons (special weapons too), tools and armour, stacks with the Crafter Skill, and starts as soon as you reach the marker (no claim needed). It resets with the Year, like the markers.</p>
+<p><b>Harvest perk:</b> from <b>Rest Stop</b> on, each marker adds extra yield to everything you gather (trees, ore and pickups): +5% at Rest Stop and Old Bridge, +10% at Dust Flats, Toll Gate and Watchtower, +15% at Long Haul and Far Ridge, and <b>+20%</b> at End of the Map. It stacks with the Gatherer Skill, starts as soon as you reach the marker, and resets with the Year.</p>
 <div class="tbl"><table><thead><tr><th>#</th><th>Marker</th><th>Year Grit</th><th>Reward</th><th>Less wear</th></tr></thead><tbody>
 <tr><td>1</td><td>Mile Post</td><td>10,000</td><td>250 PawCoins</td><td>10%</td></tr>
 <tr><td>2</td><td>Crossroads</td><td>25,000</td><td>3 Treats</td><td>20%</td></tr>
@@ -354,7 +370,7 @@ article>section[hidden]{display:none}</style></head>
 </tbody></table></div>
 
 <h4 id="the-year">The Year, Year marks and the Hall of Fame</h4>
-<p>Monthly map wipes never touch Miles, Grit, Journeys or Trade ranks 1–3. Once a year the <b>Year Wipe</b> resets Miles, Grit, Trades and Scrap Points, and Year N+1 begins. You keep your Journeys, badge and title, Wastelander, backpack, wallet and cosmetics.</p>
+<p>Monthly map wipes never touch Miles, Grit, Journeys or Skill ranks 1–3. Once a year the <b>Year Wipe</b> resets Miles, Grit, Skills and Scrap Points, and Year N+1 begins. You keep your Journeys, badge and title, Wastelander, backpack, wallet and cosmetics.</p>
 <p>Each past Year you played adds a <b>Year mark</b> (<code>•</code>) after your J badge in chat. The top 10 of each Year enter the <b>Hall of Fame</b>, and their mark for that Year turns gold. <code>/hof</code> (or <code>/halloffame</code>) opens the Hall of Fame view.</p>
 
 <h3 id="kits">Kits</h3>
@@ -928,8 +944,8 @@ article>section[hidden]{display:none}</style></head>
 <tr><td><code>/tags</code>, <code>/tags list|reset</code>, <code>/tags &lt;tag&gt; on|off</code></td><td>Show or hide your chat tags</td></tr>
 <tr><td><code>/vip</code>, <code>/namecolor</code>, <code>/textcolor</code> <span class="tier t-h">H</span> <span class="tier t-pl">PL</span></td><td>VIP tab; your name colour; your chat text colour</td></tr>
 <tr><td><code>/stats</code>, <code>/top &lt;stat&gt; [life]</code></td><td>Your stats; a leaderboard in chat</td></tr>
-<tr><td><code>/grit</code> (<code>/skills</code>), <code>/grit me|top|forecast|journey</code></td><td>Progress > Skills tab; chat summary, Journey leaderboard, forecast, start a Journey</td></tr>
-<tr><td><code>/trades</code>, <code>/road</code>, <code>/hof</code></td><td>Trades, Road Markers, Hall of Fame</td></tr>
+<tr><td><code>/grit</code>, <code>/grit me|top|forecast|journey</code></td><td>Progress > Road tab; chat summary, Journey leaderboard, forecast, start a Journey</td></tr>
+<tr><td><code>/skills</code>, <code>/perks</code>, <code>/road</code>, <code>/hof</code></td><td>Skills, Perks, Road Markers, Hall of Fame</td></tr>
 <tr><td><code>/kit</code>, <code>/kit &lt;name&gt;</code>, <code>/kit list</code></td><td>Kits</td></tr>
 <tr><td><code>/bp</code>, <code>/unload</code>, <code>/bpicon</code></td><td>Backpack; unload fuel from a flamethrower or chainsaw; show or hide the backpack button by the hotbar</td></tr>
 <tr><td><code>/sethome</code> <code>/home</code> <code>/delhome</code> <code>/homes</code></td><td>Homes</td></tr>
