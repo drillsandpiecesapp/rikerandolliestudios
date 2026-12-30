@@ -183,7 +183,7 @@ article>section[hidden]{display:none}</style></head>
 <tbody>
 <tr><td>Map, bases, blueprints, homes</td><td>Wiped</td><td>Wiped</td></tr>
 <tr><td>PawCoin wallet, Treats</td><td>Kept</td><td>Kept</td></tr>
-<tr><td>Backpack</td><td>Kept, except Tier 2+ gear (<a href="#backpack-wipe">details</a>)</td><td>Same as monthly</td></tr>
+<tr><td>Backpack</td><td>Kept, except Tier 2+ gear and decor (<a href="#backpack-wipe">details</a>)</td><td>Same as monthly</td></tr>
 <tr><td>Wastelander status, VIP</td><td>Kept</td><td>Kept</td></tr>
 <tr><td>Clans</td><td>Kept</td><td>Kept</td></tr>
 <tr><td>Garage vehicles</td><td>Kept, back in your garage; the fuel and cargo in them are cleared, destroyed ones come back</td><td>Same as monthly</td></tr>
@@ -386,7 +386,7 @@ article>section[hidden]{display:none}</style></head>
   <li><code>/unload</code> takes the fuel out of the flamethrower or chainsaw you hold.</li>
 </ul>
 <h4 id="backpack-wipe">What a map wipe removes from backpacks</h4>
-<p>At each map wipe, <b>Tier 2 and Tier 3 gear</b> is removed: anything needing a Tier 2+ workbench in the Weapon, Ammunition, Attire, Tool and Traps categories, plus the M249. Attachments are checked on their own. <b>Everything else stays:</b> resources, components, Tier 1 gear, meds, deployables, electrical and building items. Wearable backpacks, parachutes, mannequins, horse shoes and survey charges are never removed. Your first login after a wipe lists what was removed.</p>
+<p>At each map wipe, <b>Tier 2 and Tier 3 gear</b> is removed: anything needing a Tier 2+ workbench in the Weapon, Ammunition, Attire, Tool and Traps categories, plus the M249. Attachments are checked on their own. <b>All decor</b> goes too: furniture, rugs, picture frames, mirrors, signs, lights, holiday items, trophies and plushies. <b>Everything else stays:</b> resources, components, Tier 1 gear, meds, boxes and other deployables, electrical and building items. Wearable backpacks, parachutes, horse shoes and survey charges are never removed. Your first login after a wipe lists what was removed.</p>
 
 <h3 id="teleport">Teleport and homes</h3>
 <p><code>/homes</code> opens the Teleport tab: your homes, today's teleports and cooldowns.</p>
@@ -706,7 +706,7 @@ article>section[hidden]{display:none}</style></head>
 <p>Rent a vending machine in Town and sell your items to other players, even while you're offline.</p>
 <p><img src="img/market-stalls.png" alt="The Rent a Stall billboard with green, red and grey stall numbers, and three stall signs: 3 For rent, 2 Bob's stall, 5 Cheap Wood" width="1200" height="826" loading="lazy" style="max-width:min(100%,640px);height:auto;border-radius:14px"><br><small>Example: the billboard, and the signs over the stalls.</small></p>
 <ol>
-  <li>Go to <b>Town</b> (<code>/town</code>) and click the <b>Rent a Stall</b> billboard, or type <code>/stalls</code>.</li>
+  <li>Go to <b>Town</b> (<code>/town</code>) and click the <b>Rent a Stall</b> billboard.</li>
   <li>Pick a free stall and pay <b>50 PawCoins or 500 scrap</b>. Scrap comes from your inventory.</li>
   <li>Go in by the <b>back door</b> behind your machine. It opens for you, no code needed.</li>
   <li>Open the machine from behind, put your items in, set your prices and name your shop.</li>
@@ -714,7 +714,7 @@ article>section[hidden]{display:none}</style></head>
 <ul>
   <li><b>Which are free?</b> Green is free, red is rented and grey is closed, on the billboard and on the sign over each machine. That sign also shows the stall's number and shop name.</li>
   <li><b>It's yours until the next map wipe.</b> One stall per player.</li>
-  <li><b>Giving it up:</b> empty your machine first, then open the billboard or <code>/stalls</code>. There's no refund.</li>
+  <li><b>Giving it up:</b> empty your machine first, then click the billboard and give it up there. There's no refund.</li>
   <li><b>No vending machines of your own:</b> they can't be crafted, found, bought or placed. One already in your base stays until the wipe, but don't pick it up, because you can't put it back down.</li>
   <li>Not in Town? The <a href="#auction">Auction House</a> sells for PawCoins from anywhere.</li>
 </ul>
@@ -901,7 +901,6 @@ article>section[hidden]{display:none}</style></head>
 <tr><td><code>/sethome</code> <code>/home</code> <code>/delhome</code> <code>/homes</code></td><td>Homes</td></tr>
 <tr><td><code>/tpr</code> <code>/tpa</code> <code>/tpc</code> <code>/tpauto off|team|all</code></td><td>Teleport requests</td></tr>
 <tr><td><code>/town</code> (<code>/market</code>), <code>/outpost</code>, <code>/bandit</code></td><td>Teleport to Town, Outpost or Bandit Camp</td></tr>
-<tr><td><code>/stalls</code></td><td><a href="#stalls">Market stalls</a>: see them all, and rent one while you're in Town</td></tr>
 <tr><td><code>/clan ...</code>, <code>/c</code></td><td>Clans and clan chat</td></tr>
 <tr><td><code>/quests</code> (<code>/q</code>), <code>/tracker</code></td><td>Quests; hide or show the tracker</td></tr>
 <tr><td><code>/handin</code>, <code>/handin give</code>, <code>/handin swap</code></td><td><a href="#handin">Daily hand-in</a>; hand it in; get another item</td></tr>
