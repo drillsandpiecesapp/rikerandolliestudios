@@ -122,6 +122,8 @@ article>section[hidden]{display:none}</style></head>
   <li><a href="#islands">Private islands</a></li>
   <li><a href="#oil-rigs">Oil rigs</a></li>
   <li><a href="#hot-zone">Hot Zone (Airfield air drop)</a></li>
+  <li><a href="#satellite">Satellite Crash</a></li>
+  <li><a href="#launch-site">Launch Site events</a></li>
   <li><a href="#bosses">Bosses and special weapons</a></li>
   <li><a href="#zombies">Zombies</a></li>
   <li><a href="#zombie-raids">Zombie raids on your base</a></li>
@@ -422,7 +424,7 @@ article>section[hidden]{display:none}</style></head>
 <ul>
   <li><b>Dailies and weeklies:</b> you get 3 of each, picked for you. Dailies reset at 00:00 UTC, weeklies on Monday 00:00 UTC. Finishing all three weeklies pays a bonus Scrap Point and Grit.</li>
   <li id="handin"><b>Daily hand-in:</b> hand in one random item a day for <b>75 PawCoins, 150 Grit and a 10% chance of a Scrap Point</b> (up to 1 hand-in point a week; separate from the weekly bonus). If you miss 14 rolls in a row, the 15th is guaranteed. Once you have the week's point, hand-ins still pay PawCoins and Grit, but don't roll or count as misses. It resets with the dailies, and you can swap the item once a day. The items must be in your inventory or hotbar, not your backpack. Use the Quests tab, or <code>/handin</code>, <code>/handin give</code> and <code>/handin swap</code>. It's the same for everyone, with no VIP bonus.</li>
-  <li><b>Quest types:</b> kill zombies, scientists, animals or a boss, finish raid bases, gather, craft, loot crates and barrels, visit monuments, and deliver items.</li>
+  <li><b>Quest types:</b> kill zombies, scientists, animals or a boss, finish raid bases, gather, craft, loot crates and barrels, break road signs, visit monuments, and deliver items.</li>
   <li><b>Rewards:</b> PawCoins, Grit (fixed, not affected by fatigue), Scrap Points, items and unlocks.</li>
   <li><b>Tracker:</b> up to 3 quests on screen, under the HUD in the top right. <code>/tracker</code> hides or shows it, <code>/quests track &lt;id&gt;</code> pins one, or bind a key: <code>bind &lt;key&gt; roquests.tracker</code>.</li>
   <li><b>Quest givers:</b> the <b>Quartermaster</b> stands next to the <code>/town</code> arrival point. Press E on a quest giver to see what they offer. Some quests must be taken and handed in there.</li>
@@ -594,7 +596,7 @@ article>section[hidden]{display:none}</style></head>
 <p><code>/sil &lt;url&gt;</code> (<span class="tier t-h">H</span> 5 signs, <span class="tier t-pl">PL</span> 10) paints a PNG or JPG from the web on the picture frame, sign or banner you look at. <code>/sil &lt;url&gt; raw</code> fits the whole image instead of cropping it, a number picks the frame on multi-frame neon signs, and <code>/sil clear</code> removes yours and frees the slot. Only signs you could paint yourself; 30-second cooldown. Every image is logged for staff, and the rules apply (family friendly).</p>
 <h3 id="hud">HUD and tracker</h3>
 <ul>
-  <li>The <b>HUD</b> in the top right shows your map grid and monument, the weather and temperature, and event chips: <b>Cargo</b>, <b>Lg Rig</b>, <b>Sm Rig</b> (green while that rig's locked crate is waiting) and <b>Heli</b>. <code>/hud</code> hides or shows it.</li>
+  <li>The <b>HUD</b> in the top right shows your map grid and monument, the weather and temperature, and the events that are up right now: Cargo Ship, oil rigs (while that rig's locked crate is waiting), Patrol Heli, Bradley, Deep Sea, Hot Zone, Launch Site and Satellite. <code>/hudall</code> shows all of them, with the others in grey, and <code>/hudchips</code> hides the ones you don't want. The HUD's edge has the color of your menu theme. <code>/hud</code> hides or shows it.</li>
   <li><code>/menuhud</code> hides or shows a small row of menu buttons in the top left. It's off for new players.</li>
   <li>The <a href="#quests">quest tracker</a> sits under it. <code>/tracker</code> hides or shows it.</li>
 </ul>
@@ -698,6 +700,7 @@ article>section[hidden]{display:none}</style></head>
   <li><b>Town</b> is the market: a safe zone on its own island, under a blue dome, with server shops. Nothing can damage players or things inside, and only staff build there. It's marked on the map ("Town: safe zone").</li>
   <li><code>/town</code> (or <code>/market</code>) teleports you there: 10-second countdown, 15-minute cooldown, free.</li>
   <li><code>/outpost</code> and <code>/bandit</code> teleport you to Outpost and Bandit Camp, with the same countdown and cooldown. You arrive at a random safe spot.</li>
+  <li>The vending machines at the Outpost, and the Bandit Camp vendor that buys corn, honey, cloth, small trout and fertilizer, restock 5 times as fast as usual.</li>
   <li>The same <a href="#teleport">teleport blocks</a> apply.</li>
   <li>The <b>Quartermaster</b> quest giver waits next to the Town arrival point.</li>
   <li>Everyone in Town sees the same time of day, so <a href="#nv"><code>/nv</code></a> is off there.</li>
@@ -796,7 +799,7 @@ article>section[hidden]{display:none}</style></head>
 <ul>
   <li>The player who starts the locked-crate hack at the Large Oil Rig or the Oil Rig gets that rig for <b>their team</b> while the crate hacks and for <b>5 minutes after it opens</b>. A purple dome shows while it's locked.</li>
   <li>Anyone else is pushed out past the edge (boats and helis too) and told whose rig it is.</li>
-  <li>The HUD's rig chips are green while a fresh crate is waiting, and go grey once someone starts hacking it. Rig, Cargo Ship and Patrol Heli events are also posted in the Discord.</li>
+  <li>A rig shows on your HUD while a fresh crate is waiting, and goes away once someone starts hacking it. Rig, Cargo Ship and Patrol Heli events are also posted in the Discord.</li>
 </ul>
 </section>
 
@@ -806,7 +809,7 @@ article>section[hidden]{display:none}</style></head>
   <li><b>The drop:</b> a cargo plane flies over and locked crates come down on parachutes. When they land, heavy scientists spawn around them.</li>
   <li><b>Clear it:</b> kill every event enemy and hack open every locked crate. Then everyone who took part is paid at once, and the zone stays open 3 minutes for looting. If it isn't cleared within <b>40 minutes</b>, everything left is removed and nobody is paid.</li>
   <li><b>Who gets paid:</b> anyone who did at least 150 damage to the event's enemies or started hacking one of its crates, and was alive in the zone in the last 10 minutes. If you're in the zone but don't qualify, chat tells you why.</li>
-  <li><b>HUD:</b> an orange bar above the hotbar near the zone shows the countdown, time left, enemies and crates, and whether you're PvE or PvP.</li>
+  <li><b>HUD:</b> an orange bar near the hotbar, when you're near the zone, shows the countdown, time left, enemies and crates, and whether you're PvE or PvP.</li>
 </ul>
 <div class="tbl"><table><thead><tr><th>Tier</th><th>What comes</th><th>Locked crates</th><th>Reward each</th></tr></thead><tbody>
 <tr><td>1 Air Drop</td><td>8 heavy scientists</td><td>3</td><td>250 PawCoins, 150 Grit</td></tr>
@@ -819,6 +822,37 @@ article>section[hidden]{display:none}</style></head>
 <ul>
   <li><b>In return:</b> <b>+50% PawCoins and Grit</b> from the event, plus <b>50 PawCoins and 25 Grit per PvP kill</b> (up to 5 paid kills per event; none for killing a teammate or clanmate, or the same player twice).</li>
 </ul>
+</section>
+
+<section id="satellite"><h2>Satellite Crash</h2>
+<p>Every 2 to 4 hours (when at least 2 players are online) a satellite crashes at a random spot, away from bases, monuments and Town. Chat gives the map grid <b>5 minutes before</b>, and a purple circle marks it on the map. <code>/satellite</code> shows what's going on, or when the next one is due.</p>
+<ul>
+  <li><b>The crash:</b> stay well back until it lands. The impact kills anyone close to it.</li>
+  <li><b>The guards:</b> they come in waves around the wreck, and the crates stay locked until all of them are dead. If time runs out, the wreck is gone and nobody is paid.</li>
+  <li><b>The crates:</b> for the first 2 minutes only players who fought the guards can open them, then anyone can. The wreck is gone after 10 minutes.</li>
+  <li><b>Your own loot box:</b> do at least 100 damage to the guards and you get a box with its own random loot. Place it to open it. If you were offline or dead, you get it when you're back.</li>
+  <li>You can't build within 40 m of the crash while the event is on.</li>
+</ul>
+<div class="tbl"><table><thead><tr><th>Tier</th><th>Guards</th><th>Crates</th><th>Time</th><th>Shared by damage</th></tr></thead><tbody>
+<tr><td>1 Weather Satellite</td><td>1 wave of zombies</td><td>3</td><td>15 min</td><td>750 PawCoins, 200 Grit</td></tr>
+<tr><td>2 Spy Satellite</td><td>2 waves of zombies and scientists</td><td>4</td><td>15 min</td><td>1,500 PawCoins, 450 Grit</td></tr>
+<tr><td>3 Military Satellite</td><td>3 waves with heavy scientists, and a boss at the end</td><td>5, with extra loot</td><td>20 min</td><td>3,000 PawCoins, 900 Grit</td></tr>
+</tbody></table></div>
+<p>You need at least 5% of the damage for a share of the PawCoins and Grit.</p>
+</section>
+
+<section id="launch-site"><h2>Launch Site events</h2>
+<p>Every 3 to 5 hours (when at least 2 players are online) one of two events starts at the <b>Launch Site</b>. They take turns, and chat announces them 5 minutes ahead. <code>/launchsite</code> shows the event and its rewards. The keycard doors of the rocket factory stay open during the event.</p>
+<ul>
+  <li><b>Launch Countdown:</b> hold the top floor of the rocket factory for 8 to 12 minutes against waves of enemies. If nobody is alive up there for 45 seconds, it fails.</li>
+  <li><b>Zombie Outbreak:</b> survive 10 to 20 minutes of growing zombie waves, then kill the boss before its time is up.</li>
+  <li><b>Rewards:</b> PawCoins and Grit shared by damage (at least 5%), and a loot box of your own if you took part.</li>
+</ul>
+<div class="tbl"><table><thead><tr><th>Tier</th><th>Shared by damage</th></tr></thead><tbody>
+<tr><td>1</td><td>1,000 PawCoins, 300 Grit</td></tr>
+<tr><td>2</td><td>2,500 PawCoins, 700 Grit</td></tr>
+<tr><td>3</td><td>5,000 PawCoins, 1,400 Grit</td></tr>
+</tbody></table></div>
 </section>
 
 <section id="bosses"><h2>Bosses and special weapons</h2>
@@ -874,7 +908,7 @@ article>section[hidden]{display:none}</style></head>
 </section>
 
 <section id="grit-rush"><h2>Grit Rush challenges</h2>
-<p>Every 30 to 60 minutes, when at least 2 players are online, a timed challenge starts for everyone: hunt animals, pick plants, chop trees, mine rocks, fish, loot, or fight zombies, scientists or a boss.</p>
+<p>Every 30 to 60 minutes, when at least 2 players are online, a timed challenge starts for everyone: hunt animals, pick plants, chop trees, mine rocks, fish, loot, break road signs, or fight zombies, scientists or a boss.</p>
 <ul>
   <li>A purple bar at the top of your screen shows the goal, your count and the time left.</li>
   <li>Everyone counts for themselves. Reach the goal in time and you get Grit and PawCoins right away.</li>
@@ -905,6 +939,7 @@ article>section[hidden]{display:none}</style></head>
 <tr><td><code>/quests</code> (<code>/q</code>), <code>/tracker</code></td><td>Quests; hide or show the tracker</td></tr>
 <tr><td><code>/handin</code>, <code>/handin give</code>, <code>/handin swap</code></td><td><a href="#handin">Daily hand-in</a>; hand it in; get another item</td></tr>
 <tr><td><code>/hz</code> (<code>/hotzone</code>), <code>/hz pvp</code>, <code>/hz pvp confirm</code></td><td>The <a href="#hot-zone">Hot Zone</a>: what's happening, your side and the rewards; opt in to PvP for this event</td></tr>
+<tr><td><code>/satellite</code>, <code>/launchsite</code></td><td>The <a href="#satellite">Satellite Crash</a> and the <a href="#launch-site">Launch Site event</a>: what's happening, or when the next one is due</td></tr>
 <tr><td><code>/raids</code>, <code>/buyraid &lt;tier&gt;</code>, <code>/inviteraid &lt;player&gt;</code>, <code>/uninviteraid &lt;player&gt;</code></td><td>Raid bases; add or remove a guest</td></tr>
 <tr><td><code>/inviteheli &lt;player&gt;</code>, <code>/uninviteheli &lt;player&gt;</code></td><td>Add or remove a guest on the attack heli you own</td></tr>
 <tr><td><code>/rikers</code>, <code>/packleader</code></td><td>Free teleport to the Nightmare or Hard <a href="#raid-islands">raid island</a></td></tr>
@@ -929,7 +964,7 @@ article>section[hidden]{display:none}</style></head>
 <tr><td><code>/paper</code>, <code>/paper off</code>, <code>/place</code></td><td>Free wallpaper picker, and place a rug or wallpaper anywhere</td></tr>
 <tr><td><code>/send</code> <span class="tier t-pl">PL</span>, <code>/splitter</code> <span class="tier t-pl">PL</span></td><td>Send to boxes; furnace splitter</td></tr>
 <tr><td><code>/sil</code> <span class="tier t-h">H</span> <span class="tier t-pl">PL</span></td><td>Image signs</td></tr>
-<tr><td><code>/hud</code>, <code>/menuhud</code>, <code>/nv [hour]</code>, <code>/sunny</code></td><td>HUD; top-left menu buttons; personal daylight; personal clear weather</td></tr>
+<tr><td><code>/hud</code>, <code>/hudall</code>, <code>/hudchips</code>, <code>/menuhud</code>, <code>/nv [hour]</code>, <code>/sunny</code></td><td>HUD; show events that aren't running too; pick which events it shows; top-left menu buttons; personal daylight; personal clear weather</td></tr>
 <tr><td><code>/radio</code></td><td>Pick a <a href="#radio">station</a> for a boombox</td></tr>
 <tr><td><code>/ammo</code></td><td>Switch Fish Pistol magazine</td></tr>
 <tr><td><code>/pm</code>, <code>/r</code>, <code>/ignore</code></td><td>Private messages and ignore</td></tr>
@@ -965,7 +1000,7 @@ article>section[hidden]{display:none}</style></head>
   <p>Riker &amp; Ollie's Wasteland is an unofficial community server run by Riker &amp; Ollie Studios. It is not affiliated with or endorsed by Facepunch Studios. Rust is a trademark of Facepunch Studios.</p>
   <p>Server values (rates, prices, cooldowns) can be tuned at any time; the in-game <code>/info</code> pages are always current.</p>
   <div class="foot-btns"><a class="btn small" href="./">Studio home</a><a class="btn small" href="#quick-start">Back to top</a></div>
-  <p>© 2026 Riker &amp; Ollie Studios LLC. Page last updated December 25, 2026.</p>
+  <p>© 2026 Riker &amp; Ollie Studios LLC. Page last updated December 29, 2026.</p>
 </div></footer>
 <script>
 (function(){
@@ -982,7 +1017,7 @@ article>section[hidden]{display:none}</style></head>
 })();
 </script>
 <script src="site.js"></script>
-<script>(function(){var B=[].slice.call(document.querySelectorAll('.tabbar button')),M={"quick-start":0,"rules":0,"wipes":0,"no-drops":0,"pvp-monument":0,"menu":1,"perks":1,"skins":1,"building":2,"qol":2,"chat":2,"trading":2,"garage":2,"auction":2,"blueprints":2,"town":2,"raids":3,"dungeons":3,"hot-zone":3,"abandoned":3,"islands":3,"oil-rigs":3,"bosses":3,"zombies":3,"zombie-raids":3,"grit-rush":3,"commands":4,"links":4},S=[].slice.call(document.querySelectorAll('article>section')).filter(function(x){if(x.id in M){x.dataset.tab=M[x.id];return 1}});
+<script>(function(){var B=[].slice.call(document.querySelectorAll('.tabbar button')),M={"quick-start":0,"rules":0,"wipes":0,"no-drops":0,"pvp-monument":0,"menu":1,"perks":1,"skins":1,"building":2,"qol":2,"chat":2,"trading":2,"garage":2,"auction":2,"blueprints":2,"town":2,"raids":3,"dungeons":3,"hot-zone":3,"satellite":3,"launch-site":3,"abandoned":3,"islands":3,"oil-rigs":3,"bosses":3,"zombies":3,"zombie-raids":3,"grit-rush":3,"commands":4,"links":4},S=[].slice.call(document.querySelectorAll('article>section')).filter(function(x){if(x.id in M){x.dataset.tab=M[x.id];return 1}});
 function show(n,keep){B.forEach(function(b){b.setAttribute('aria-selected',b.dataset.t==n)});S.forEach(function(x){x.hidden=x.dataset.tab!=n});if(!keep)scrollTo(0,0)}
 B.forEach(function(b){b.onclick=function(){show(b.dataset.t)}});
 function fromHash(){var e=location.hash&&document.getElementById(location.hash.slice(1));var sec=e&&e.closest('section[data-tab]');if(sec){show(sec.dataset.tab,1);e.scrollIntoView()}}
