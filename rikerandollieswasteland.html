@@ -252,7 +252,7 @@ article>section[hidden]{display:none}</style></head>
   <li>Some items have a <b>daily limit</b>, which resets at midnight UTC.</li>
   <li><b>Raid Bases:</b> buy a raid base of any tier (<a href="#raids">see Raid bases</a>) with PawCoins.</li>
   <li><b>Titles:</b> chat titles you buy with Treats.</li>
-  <li><b>Base:</b> <a href="#planters">No-Care planters</a> and the <a href="#greenhouse">Gummy Press</a>, the same price for everyone.</li>
+  <li><b>Base:</b> <a href="#planters">No-Care planters</a>, the <a href="#dairyfridge">Dairy Fridge</a> and the <a href="#greenhouse">Gummy Press</a>, the same price for everyone.</li>
   <li>Some categories are priced in <b>Treats</b> instead of PawCoins.</li>
 </ul>
 
@@ -583,6 +583,16 @@ article>section[hidden]{display:none}</style></head>
 <h3 id="planters">No-Care planters</h3>
 <p>Buy a <b>No-Care Large Planter</b> (500 PawCoins) or <b>No-Care Small Planter</b> (250) in the SHOP tab, <b>Base</b> category. Plants in them grow as if they always had perfect water, light, warmth and soil: <b>no sprinklers, lamps, heaters or fertilizer needed</b>, and they use no water. They still grow through their normal stages at the best normal speed, and you harvest and take clones as usual. Up to <b>4 per base</b> (per TC, you need building privilege), not at the PvP Monument. Pick one up to get the No-Care planter back. <code>/planters</code> explains it.</p>
 
+<h3 id="dairyfridge">Dairy Fridge</h3>
+<p>One machine that milks your cows and shears your sheep for you. Buy it in the SHOP tab, <b>Base</b> category (1,000 PawCoins), place it in or next to your pen and give it <b>5 power</b>. It looks like a refrigerator.</p>
+<ul>
+  <li>It reaches <b>10 m</b> around it and puts the milk and wool in its own storage, even while you're offline. The milk stays fresh as long as it has power.</li>
+  <li>Milk and wool come at Rust's normal speed. It doesn't use up shears, but shearing by hand with shears gives 25% more wool.</li>
+  <li>It only takes from your own animals, your clan's, and those of a base where you're on the tool cupboard. Calves, lambs, bulls and wild animals are left alone.</li>
+  <li>Full? The milk stays in the cow and the wool on the sheep until you take something out. It holds only milk and wool.</li>
+  <li>You, your clan and anyone on that base's tool cupboard can open it. Look at it and type <code>/milker</code> to see how it's doing.</li>
+</ul>
+
 <h3 id="greenhouse">Greenhouse: strains and gummies</h3>
 <p>Grow four special hemp strains, press their buds into gummies, and eat them for a buff. Every gummy has an upside and a small downside. <code>/gummies</code> shows how it works, your active gummies and every recipe.</p>
 <ul>
@@ -700,6 +710,9 @@ article>section[hidden]{display:none}</style></head>
   <li><code>/mymini</code> brings out your minicopter. <code>/fmini</code> finds it and brings it to you from anywhere.</li>
   <li><code>/recall</code> (or <code>/store</code>) puts it back in your garage with its fuel, cargo, car modules and engine parts, ready for next time. <code>/recall all</code> puts everything away. Get everyone off first.</li>
   <li>Only you and your clan can drive it, open its fuel or storage, or push it. <code>/garage allow &lt;name&gt;</code> lets a friend use your vehicles too (<code>/garage unallow &lt;name&gt;</code>). Other players can't damage it, except at the PvP Monument when you're both PvP-active.</li>
+  <li><b>Give someone a ride:</b> sit in your vehicle, or look at it, and type <code>/share</code>. Everyone can then use its <b>passenger seats</b>. <code>/share &lt;name&gt;</code> is for one player, and <code>/share &lt;name&gt; drive</code> lets that player drive it too. Riders can never open its fuel or storage, or push it.</li>
+  <li><b>With buttons:</b> open <code>/garage</code> and click the card of a vehicle you have out. The share options open on the right: everyone on or off, and <b>Ride</b> or <b>Drive</b> for each player.</li>
+  <li><code>/share list</code> shows who it's shared with, <code>/share off</code> stops it. Nobody is put out while you're moving or in the air. Sharing also ends when the vehicle goes back to your garage and at a server restart.</li>
   <li>Destroyed? <code>/garage repair &lt;name&gt;</code> (or the Repair button) gets it back for half the price. Whatever was inside drops where it was destroyed.</li>
   <li>A vehicle left alone for 30 minutes with nobody near goes back to your garage by itself, with everything still in it.</li>
   <li>No spawning or recalling while PvP-active, at the PvP Monument or in a raid zone. No spawning in Town.</li>
@@ -976,6 +989,7 @@ article>section[hidden]{display:none}</style></head>
 <tr><td><code>/rec pickup</code></td><td>Pick up your placed Recycler</td></tr>
 <tr><td><code>/setgenes</code> (<code>/genes</code>) <span class="tier t-w">W</span>/<span class="tier t-t">T</span>/<span class="tier t-h">H</span>/<span class="tier t-pl">PL</span></td><td><a href="#setgenes">Pick the genes</a> every seed you plant gets; <code>/setgenes GGGYYH</code> or <code>/setgenes natural</code></td></tr>
 <tr><td><code>/gummies</code></td><td>How the <a href="#greenhouse">greenhouse</a> works, your active gummies and every recipe</td></tr>
+<tr><td><code>/milker</code></td><td>How the <a href="#dairyfridge">Dairy Fridge</a> you're looking at is doing</td></tr>
 <tr><td><code>/planters</code></td><td>How <a href="#planters">No-Care planters</a> work, and how many your base has</td></tr>
 <tr><td><code>/sort</code>, <code>/autosort</code>, <code>/autodoor</code>, <code>/qol</code></td><td>Sorting and door closer</td></tr>
 <tr><td><code>/paper</code>, <code>/paper off</code>, <code>/place</code></td><td>Free wallpaper picker, and place a rug or wallpaper anywhere</td></tr>
@@ -991,6 +1005,7 @@ article>section[hidden]{display:none}</style></head>
 <tr><td><code>/buy</code>, <code>/buy &lt;vehicle&gt;</code></td><td>Vehicles for PawCoins (GARAGE tab), or buy one</td></tr>
 <tr><td><code>/spawn &lt;vehicle&gt;</code>, <code>/recall [vehicle|all]</code></td><td>Bring your vehicle out near you, or put it away with its fuel and cargo</td></tr>
 <tr><td><code>/garage</code>, <code>/garage repair|allow|unallow &lt;name&gt;</code></td><td>Your vehicles; repair a destroyed one; let a friend drive</td></tr>
+<tr><td><code>/share [name] [drive]</code>, <code>/share list|off</code></td><td>Let others ride in the <a href="#garage">vehicle</a> you're in, or let one player drive it</td></tr>
 <tr><td><code>/discord</code>, <code>/discord unlink</code></td><td>Link your Discord</td></tr>
 <tr><td><code>/settings</code></td><td>My Stuff &gt; Settings: every screen and comfort switch on one page</td></tr>
 <tr><td><code>/ticket [type] &lt;text&gt;</code>, <code>/ticket close</code>, <code>/help</code> (<code>/tickets</code>)</td><td>Ask staff for help or request a skin (<a href="#tickets">Tickets</a>); <code>/help</code> opens Info &gt; Help in <code>/menu</code></td></tr>
