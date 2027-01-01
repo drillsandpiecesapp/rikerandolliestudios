@@ -224,7 +224,15 @@ article>section[hidden]{display:none}</style></head>
 
 <section id="menu"><h2>The /menu</h2>
 <p>Open it with <code>/menu</code>, or bind a key: F1, then <code>bind f2 romenu.open</code> (press it again to close). The header shows your <b>PawCoins</b> and <b>Treats</b> live, and a <b>Theme</b> button that cycles Green, Gold and Rust (saved for you).</p>
-<p>Tabs, left to right: <b>Info · Shop · VIP · Stats · Skills · Kits · Backpack · Teleport · Clan · Quests</b>. Many commands open a tab directly, such as <code>/vip</code>, <code>/stats</code>, <code>/grit</code>, <code>/kit</code>, <code>/homes</code>, <code>/clan</code> and <code>/quests</code>.</p>
+<p>The headings along the top, and the pages under each:</p>
+<div class="tbl"><table><thead><tr><th>Heading</th><th>Pages</th><th>Command</th></tr></thead><tbody>
+<tr><td><b>Info</b></td><td>Welcome, features, rules, commands, perks and help</td><td><code>/info</code></td></tr>
+<tr><td><b>Shop</b></td><td>Shop, Sell, Auction House, Kits</td><td><code>/shop</code>, <code>/sell</code>, <code>/ah</code>, <code>/kit</code></td></tr>
+<tr><td><b>Progress</b></td><td>Quests, Road, Markers, Skills, Perks, Stats, Hall of Fame</td><td><code>/progress</code> (opens Road)</td></tr>
+<tr><td><b>Social</b></td><td>Clan, Trade, Chat Tags</td><td><code>/social</code></td></tr>
+<tr><td><b>My Stuff</b></td><td>Backpack &amp; BPs (blueprints), Travel, Garage, Quarries, Locker, Skins, Buffs, Settings</td><td><code>/mystuff</code></td></tr>
+</tbody></table></div>
+<p>Many other commands open a page directly, such as <code>/vip</code>, <code>/stats</code>, <code>/grit</code>, <code>/kit</code>, <code>/homes</code>, <code>/clan</code> and <code>/quests</code>.</p>
 
 <h3 id="info">Info tab</h3>
 <p>Pages: <b>Welcome</b>, <b>Features</b>, <b>Rules &amp; Wipes</b>, <b>Commands</b> (tabs by topic: Basics, Building, Travel, Events, Social, Screen), <b>Perks &amp; VIP</b> (your VIP status, the perks table for every tier, and Journey Perks), <b>Links</b> (copyable Discord, store, vote and website links) and <b>Help</b> (tickets). It opens by itself on your first join, and again when the rules change.</p>
@@ -255,6 +263,8 @@ article>section[hidden]{display:none}</style></head>
   <li><b>Base:</b> <a href="#planters">No-Care planters</a>, the <a href="#dairyfridge">Dairy Fridge</a> and the <a href="#greenhouse">Gummy Press</a>, the same price for everyone.</li>
   <li>Some categories are priced in <b>Treats</b> instead of PawCoins.</li>
 </ul>
+<h4 id="sell">Sell</h4>
+<p><b>/menu &gt; Shop &gt; Sell</b>, or <code>/sell</code>: hand in items from your inventory for scrap, or for PawCoins when the server is buying some that way. Each item has a daily limit, which resets at midnight UTC.</p>
 
 <h3 id="treats">Treats, votes and titles</h3>
 <p><b>Treats</b> are the second currency, earned only by voting for the server. Every player earns the same; VIP gives no bonus. Treats are never wiped.</p>
@@ -446,7 +456,7 @@ article>section[hidden]{display:none}</style></head>
 <p>On the tab, without a clan you get a create box, your invites and the clan list. In a clan you see members with online dots and roles, buttons for your role, an online-player list to invite from (leaders and officers), a clan chat box and Leave.</p>
 
 <h3 id="quests">Quests and the story</h3>
-<p><code>/quests</code> (or <code>/q</code>) opens the Quests tab: your quests, your daily hand-in, dailies, weeklies, quests you can take, road gates, the Journey trial and the story chapters, with a detail panel and Take, Hand in, Swap, Pin and Drop buttons. Story chapters and gear sets show only your next steps (with how many are done), and finished ones fold into one line at the bottom.</p>
+<p><code>/quests</code> (or <code>/q</code>) opens the Quests tab: your quests, your daily hand-in, dailies, weeklies, quests you can take, road gates, the Journey trial and the story chapters, with a detail panel and Take, Hand in, Swap, Pin and Drop buttons. The buttons under the tracks show only what's <b>Ready to hand in</b>, <b>In progress</b> or <b>Done</b>. Story chapters and gear sets show only your next steps (with how many are done), and finished ones fold into one line at the bottom.</p>
 <ul>
   <li><b>Dailies and weeklies:</b> you get 3 of each, picked for you. Dailies reset at 00:00 UTC, weeklies on Monday 00:00 UTC. Finishing all three weeklies pays a bonus Scrap Point and Grit.</li>
   <li id="handin"><b>Daily hand-in:</b> hand in one random item a day for <b>75 PawCoins, 150 Grit and a 10% chance of a Scrap Point</b> (up to 1 hand-in point a week; separate from the weekly bonus). If you miss 14 rolls in a row, the 15th is guaranteed. Once you have the week's point, hand-ins still pay PawCoins and Grit, but don't roll or count as misses. It resets with the dailies, and you can swap the item once a day. The items must be in your inventory or hotbar, not your backpack. Use the Quests tab, or <code>/handin</code>, <code>/handin give</code> and <code>/handin swap</code>. It's the same for everyone, with no VIP bonus.</li>
@@ -665,7 +675,7 @@ article>section[hidden]{display:none}</style></head>
 <section id="chat"><h2>Chat, PMs and Discord</h2>
 <p>Chat names look like <code>[W|PL] [Good Pup] [Linked] [TAG] Name: hi</code>: your tier codes (plus staff titles, your J badge and Year marks), your Treat title, a <code>[Booster]</code> tag for Discord boosters, a <code>[Linked]</code> tag if your Discord is linked, and your clan tag.</p>
 <ul>
-  <li id="chat-tags"><b>Pick which tags show:</b> <code>/tags</code> opens <b>/menu &gt; My Stuff &gt; Chat Tags</b>, with a switch for each tag you have and a preview. In chat: <code>/tags list</code>, <code>/tags linked off</code> (or <code>on</code>) and <code>/tags reset</code> to show them all. Hiding a tag only changes how your name looks: you keep its perks. Staff tags always show, and clan chat always shows your clan tag.</li>
+  <li id="chat-tags"><b>Pick which tags show:</b> <code>/tags</code> opens <b>/menu &gt; Social &gt; Chat Tags</b>, with a switch for each tag you have and a preview. In chat: <code>/tags list</code>, <code>/tags linked off</code> (or <code>on</code>) and <code>/tags reset</code> to show them all. Hiding a tag only changes how your name looks: you keep its perks. Staff tags always show, and clan chat always shows your clan tag.</li>
   <li><code>/pm &lt;name&gt; &lt;message&gt;</code> sends a private message; <code>/r &lt;message&gt;</code> replies to your last one.</li>
   <li><code>/ignore &lt;name&gt;</code> ignores or unignores someone (their PMs and chat are hidden from you); <code>/ignore list</code>. Staff can't be ignored.</li>
   <li><code>/c &lt;message&gt;</code> is clan chat.</li>
@@ -709,7 +719,7 @@ article>section[hidden]{display:none}</style></head>
 </section>
 
 <section id="auction"><h2>Auction House</h2>
-<p>Sell items to other players for PawCoins, even while you're offline. It's the <b>Social &gt; Auction House</b> tab in <code>/menu</code>; <code>/ah</code> (or <code>/auction</code>) opens it.</p>
+<p>Sell items to other players for PawCoins, even while you're offline. It's the <b>Shop &gt; Auction House</b> tab in <code>/menu</code>; <code>/ah</code> (or <code>/auction</code>) opens it.</p>
 <ul>
   <li><b>Browse:</b> search by item or seller, or sort by newest, cheapest, priciest or ending soon.</li>
   <li><b>Sell an item</b> (<code>/ah sell</code>): pick an item from your inventory, type the amount and the price for the whole stack. You see the tax and what you'll get before you list it. The server keeps 5% when it sells.</li>
@@ -717,6 +727,16 @@ article>section[hidden]{display:none}</style></head>
   <li>Skins, condition, attachments and loaded ammo stay exactly as they were.</li>
   <li>You can have 5 listings at once, or more with a higher tier. <a href="#gear">Gatherer's Gear</a> can't be sold.</li>
   <li>At the monthly wipe, Tier 2 and better gear is removed from listings and Collect, the same as in <a href="#backpack-wipe">backpacks</a>.</li>
+</ul>
+<h3 id="buy-requests">Buy requests: ask for an item</h3>
+<p>Want something nobody is selling? Open the <b>Buy Requests</b> tab (<code>/ah requests</code>) and ask for it.</p>
+<ul>
+  <li><b>Ask:</b> type the item's name, or click <b>Pick from pictures</b>. Then set how many items are in a lot, what you pay per lot and how many lots you want.</li>
+  <li><b>You pay up front:</b> the PawCoins are taken when you post. Cancel any time, or let it run out after 3 days, and you get back what wasn't used.</li>
+  <li><b>Sell to someone:</b> press <b>Sell</b> on their request. The items come from your inventory and you're paid at once, minus the 5% tax. <b>I can sell</b> shows only the requests you have the items for.</li>
+  <li>What you bought waits in <b>Collect</b>, even if you were offline.</li>
+  <li>Plain items only: no skins, custom names or attachments, and at least 50% condition. DLC and store items can't be asked for.</li>
+  <li>You can have 5 requests at once.</li>
 </ul>
 </section>
 
@@ -741,14 +761,14 @@ article>section[hidden]{display:none}</style></head>
 </section>
 
 <section id="blueprints"><h2>Blueprints for scrap</h2>
-<p>Learn blueprints with scrap instead of researching them: <b>/menu &gt; My Stuff &gt; Blueprints</b> lists every blueprint you're missing with its price (by workbench level), a <b>Learn</b> button for each, and <b>Unlock all</b>. In chat: <code>/learn &lt;item&gt;</code> for one, <code>/sw</code> for all of them (then <code>/sw confirm</code>). Scrap comes from your inventory, and blueprints still wipe with the monthly map wipe.</p>
+<p>Learn blueprints with scrap instead of researching them: <b>/menu &gt; My Stuff &gt; Backpack &amp; BPs</b> (or <code>/blueprints</code>) lists every blueprint you're missing with its price (by workbench level), a <b>Learn</b> button for each, and <b>Unlock all</b>. In chat: <code>/learn &lt;item&gt;</code> for one, <code>/sw</code> for all of them (then <code>/sw confirm</code>). Scrap comes from your inventory, and blueprints still wipe with the monthly map wipe.</p>
 </section>
 
 <section id="town"><h2>Town and travel</h2>
 <ul>
   <li><b>Town</b> is the market: a safe zone on its own island, under a blue dome, with server shops. Nothing can damage players or things inside, and only staff build there. It's marked on the map ("Town: safe zone").</li>
-  <li><code>/town</code> (or <code>/market</code>) teleports you there: 10-second countdown, 15-minute cooldown, free.</li>
-  <li><code>/outpost</code> and <code>/bandit</code> teleport you to Outpost and Bandit Camp, with the same countdown and cooldown. You arrive at a random safe spot.</li>
+  <li><code>/town</code> (or <code>/market</code>) teleports you there for free: a 10-second countdown, <b>no cooldown</b>, and it never uses up your daily teleports.</li>
+  <li><code>/outpost</code> and <code>/bandit</code> teleport you to Outpost and Bandit Camp, with the same countdown and a 15-minute cooldown. You arrive at a random safe spot.</li>
   <li>The vending machines at the Outpost, and the Bandit Camp vendor that buys corn, honey, cloth, small trout and fertilizer, restock 5 times as fast as usual.</li>
   <li>The same <a href="#teleport">teleport blocks</a> apply.</li>
   <li>The <b>Quartermaster</b> quest giver waits next to the Town arrival point.</li>
@@ -971,6 +991,8 @@ article>section[hidden]{display:none}</style></head>
 <div class="tbl"><table><thead><tr><th>Command</th><th>What it does</th></tr></thead><tbody>
 <tr><td><code>/menu</code>, <code>/info</code></td><td>Open the menu (<code>bind f2 romenu.open</code>)</td></tr>
 <tr><td><code>/welcome</code> <code>/rules</code> <code>/wipe</code> <code>/commands</code> <code>/journeyperks</code> <code>/link</code></td><td>Open that Info page</td></tr>
+<tr><td><code>/progress</code>, <code>/social</code>, <code>/mystuff</code></td><td>Open that part of the <a href="#menu">menu</a>: Road, Clan, or Backpack &amp; BPs</td></tr>
+<tr><td><code>/sell</code></td><td><a href="#sell">Sell items</a> for scrap or PawCoins</td></tr>
 <tr><td><code>/coins</code> (<code>/pawcoins</code>, <code>/wallet</code>)</td><td>Your PawCoin balance</td></tr>
 <tr><td><code>/vote</code>, <code>/treats</code></td><td>Collect your vote reward; your Treats and streak</td></tr>
 <tr><td><code>/titles</code>, <code>/title buy|&lt;id&gt;|off</code></td><td>Chat titles bought with Treats</td></tr>
@@ -983,7 +1005,7 @@ article>section[hidden]{display:none}</style></head>
 <tr><td><code>/bp</code>, <code>/unload</code>, <code>/bpicon</code></td><td>Backpack; unload fuel from a flamethrower or chainsaw; show or hide the backpack button by the hotbar</td></tr>
 <tr><td><code>/sethome</code> <code>/home</code> <code>/delhome</code> <code>/homes</code></td><td>Homes</td></tr>
 <tr><td><code>/tpr</code> <code>/tpa</code> <code>/tpc</code> <code>/tpauto off|team|all</code></td><td>Teleport requests</td></tr>
-<tr><td><code>/town</code> (<code>/market</code>), <code>/outpost</code>, <code>/bandit</code></td><td>Teleport to Town, Outpost or Bandit Camp</td></tr>
+<tr><td><code>/town</code> (<code>/market</code>), <code>/outpost</code>, <code>/bandit</code></td><td>Teleport to Town (no cooldown), Outpost or Bandit Camp</td></tr>
 <tr><td><code>/clan ...</code>, <code>/c</code></td><td>Clans and clan chat</td></tr>
 <tr><td><code>/quests</code> (<code>/q</code>), <code>/tracker</code></td><td>Quests; hide or show the tracker</td></tr>
 <tr><td><code>/handin</code>, <code>/handin give</code>, <code>/handin swap</code></td><td><a href="#handin">Daily hand-in</a>; hand it in; get another item</td></tr>
@@ -1019,7 +1041,7 @@ article>section[hidden]{display:none}</style></head>
 <tr><td><code>/ammo</code></td><td>Switch Fish Pistol magazine</td></tr>
 <tr><td><code>/pm</code>, <code>/r</code>, <code>/ignore</code></td><td>Private messages and ignore</td></tr>
 <tr><td><code>/trade</code>, <code>/trade &lt;name&gt;</code>, <code>/trade accept|decline|cancel|block|help</code></td><td>Trade items and PawCoins with a player</td></tr>
-<tr><td><code>/ah</code> (<code>/auction</code>), <code>/ah sell</code></td><td>The <a href="#auction">Auction House</a></td></tr>
+<tr><td><code>/ah</code> (<code>/auction</code>), <code>/ah sell</code>, <code>/ah requests</code></td><td>The <a href="#auction">Auction House</a>; sell an item; <a href="#buy-requests">buy requests</a></td></tr>
 <tr><td><code>/mymini</code>, <code>/fmini</code></td><td>Bring out your minicopter; find it and bring it to you</td></tr>
 <tr><td><code>/buy</code>, <code>/buy &lt;vehicle&gt;</code></td><td>Vehicles for PawCoins (GARAGE tab), or buy one</td></tr>
 <tr><td><code>/spawn &lt;vehicle&gt;</code>, <code>/recall [vehicle|all]</code></td><td>Bring your vehicle out near you, or put it away with its fuel and cargo</td></tr>
@@ -1051,7 +1073,7 @@ article>section[hidden]{display:none}</style></head>
   <p>Riker &amp; Ollie's Wasteland is an unofficial community server run by Riker &amp; Ollie Studios. It is not affiliated with or endorsed by Facepunch Studios. Rust is a trademark of Facepunch Studios.</p>
   <p>Server values (rates, prices, cooldowns) can be tuned at any time; the in-game <code>/info</code> pages are always current.</p>
   <div class="foot-btns"><a class="btn small" href="./">Studio home</a><a class="btn small" href="#quick-start">Back to top</a></div>
-  <p>© 2026 Riker &amp; Ollie Studios LLC. Page last updated December 29, 2026.</p>
+  <p>© 2026 Riker &amp; Ollie Studios LLC. Page last updated December 31, 2026.</p>
 </div></footer>
 <script>
 (function(){
