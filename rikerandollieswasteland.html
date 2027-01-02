@@ -305,18 +305,8 @@ article>section[hidden]{display:none}</style></head>
 <p>Miles run from 1 to 100 and come from your Grit. Early Miles come fast, later ones slower. A Mile never goes down. Every 10th Mile is announced to the server. <code>/grit me</code> gives a chat summary, and <code>/grit forecast</code> shows how long the road takes for casual, regular and hardcore players.</p>
 <p><b>Road gates:</b> at Miles 10, 25, 50 and 75 your Mile stops until you finish that gate's quest. Your Grit keeps counting, so the Miles catch up at once when it opens.</p>
 
-<h4 id="fatigue">Fatigue</h4>
-<p>Your Grit rate depends on how much you've actively played in the last 24 hours (a rolling window, kept through relogs and restarts). Chat warns you 10 minutes before a step down. It also scales Grit from bosses and raids.</p>
-<div class="tbl"><table><thead><tr><th>Active play, last 24 h</th><th>State</th><th>Grit rate</th></tr></thead><tbody>
-<tr><td>0–4 h</td><td>Fresh</td><td>100%</td></tr>
-<tr><td>4–5 h</td><td>Winded</td><td>75%</td></tr>
-<tr><td>5–6 h</td><td>Weary</td><td>50%</td></tr>
-<tr><td>6 h+</td><td>Exhausted</td><td>25%</td></tr>
-</tbody></table></div>
-<ul>
-  <li><b>Second Wind:</b> each hour offline gives 10 boosted minutes (up to 120). They give +50% Grit and are used only while you're Fresh.</li>
-  <li><b>Trailblazer:</b> players behind the server's average for the Year get bonus Grit while Fresh. The bonus grows through the Year, so late joiners can still catch up. Together with Second Wind it's capped at +200%.</li>
-</ul>
+<h4 id="catch-up">Catch-up bonus</h4>
+<p id="fatigue"><b>Trailblazer:</b> players behind the server's average for the Year get bonus Grit, so late joiners can still catch up. The bonus grows through the Year. <code>/grit</code> shows yours. How long you play or rest doesn't matter: Grit always pays in full.</p>
 
 <h4 id="journeys">Journeys</h4>
 <p>At Mile 100 you can start a <b>Journey</b>: finish the Journey trial quest, then press the button on the Progress > Road tab or type <code>/grit journey confirm</code>. Your Miles go back to 1, your Journey count goes up, and the server hears about it. Your Skills and Scrap Points stay, and all your <a href="#skill-perks">Perk</a> slots stay open. There's no limit.</p>
@@ -462,7 +452,7 @@ article>section[hidden]{display:none}</style></head>
   <li><b>Dailies and weeklies:</b> you get 3 of each, picked for you. Dailies reset at 00:00 UTC, weeklies on Monday 00:00 UTC. Finishing all three weeklies pays a bonus Scrap Point and Grit.</li>
   <li id="handin"><b>Daily hand-in:</b> hand in one random item a day for <b>75 PawCoins, 150 Grit and a 10% chance of a Scrap Point</b> (up to 1 hand-in point a week; separate from the weekly bonus). If you miss 14 rolls in a row, the 15th is guaranteed. Once you have the week's point, hand-ins still pay PawCoins and Grit, but don't roll or count as misses. It resets with the dailies, and you can swap the item once a day. The items must be in your inventory or hotbar, not your backpack. Use the Quests tab, or <code>/handin</code>, <code>/handin give</code> and <code>/handin swap</code>. It's the same for everyone, with no VIP bonus.</li>
   <li><b>Quest types:</b> kill zombies, scientists, animals or a boss, finish raid bases, gather, craft, loot crates and barrels, break road signs, visit monuments, and deliver items.</li>
-  <li><b>Rewards:</b> PawCoins, Grit (fixed, not affected by fatigue), Scrap Points, items and unlocks.</li>
+  <li><b>Rewards:</b> PawCoins, Grit (fixed), Scrap Points, items and unlocks.</li>
   <li><b>Tracker:</b> up to 3 quests on screen, under the HUD in the top right. <code>/tracker</code> hides or shows it, <code>/quests track &lt;id&gt;</code> pins one, or bind a key: <code>bind &lt;key&gt; roquests.tracker</code>.</li>
   <li><b>Quest givers:</b> the <b>Quartermaster</b> stands next to the <code>/town</code> arrival point. Press E on a quest giver to see what they offer. Some quests must be taken and handed in there; the menu tells you who to go to.</li>
   <li>Chat: <code>/quests daily</code>, <code>weekly</code>, <code>list</code>, <code>info &lt;id&gt;</code>, <code>take &lt;id&gt;</code>, <code>drop &lt;id&gt;</code>, <code>turnin &lt;id&gt;</code>, <code>chat</code>.</li>
@@ -521,6 +511,7 @@ article>section[hidden]{display:none}</style></head>
 <tr><td>Teleports a day</td><td>10</td><td>15</td><td>20</td><td>30</td><td>50</td></tr>
 <tr><td>Stacking chests (<code>/stack</code>)</td><td>–</td><td>2 high</td><td>2 high</td><td>3 high</td><td>4 high</td></tr>
 <tr><td>Chat code</td><td>–</td><td>W, bronze name</td><td>T, sky-blue name</td><td>H, pick a name colour</td><td>PL, two-colour gradient name</td></tr>
+<tr><td>Custom crosshair (<code>/crosshair</code>)</td><td>Dot</td><td>Dot</td><td>Full editor</td><td>Full editor</td><td>Full editor</td></tr>
 <tr><td>Chat text colour (<code>/textcolor</code>)</td><td>–</td><td>–</td><td>–</td><td>Solid</td><td>Gradient or solid</td></tr>
 <tr><td>Wastelander kit</td><td>–</td><td>✓</td><td>–</td><td>–</td><td>–</td></tr>
 <tr><td>Refrigerator backpack (food in backpack doesn't spoil)</td><td>&ndash;</td><td>Yes</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td></tr>
@@ -680,6 +671,9 @@ article>section[hidden]{display:none}</style></head>
 <h3 id="hud">HUD and tracker</h3>
 <ul>
   <li>The <b>HUD</b> in the top right shows your map grid and monument, the weather and temperature, and the events that are up right now: Cargo Ship, oil rigs (while that rig's locked crate is waiting), Patrol Heli, Bradley, Deep Sea, Hot Zone, Launch Site and Satellite. <code>/hudall</code> shows all of them, with the others in grey, and <code>/hudchips</code> hides the ones you don't want. The HUD's edge has the color of your menu theme. <code>/hud</code> hides or shows it.</li>
+  <li>The <b>rank box</b> on the left shows your rank name, your Mile and how far you are to the next one, and your catch-up bonus when you have one. Ranks go by Mile: Stray, Scrounger (10), Scrapper (25), Road Dog (50), Ironpaw (75) and Wasteland Veteran (90). From your first Journey it shows your Journey title. <code>/rankhud</code> hides or shows it.</li>
+  <li><code>/layout</code> (or <code>/menu</code> &gt; My Stuff &gt; <b>Layout</b>) lets you <b>drag the boxes</b> where you want them, make them lighter or darker, change their size or hide them. It has presets (Minimal, Streamer and more), a switch that hides boxes in a fight, and a code to share your layout. The Default button (or <code>/layout reset</code>) puts everything back.</li>
+  <li><code>/crosshair</code> (or <code>/menu</code> &gt; My Stuff &gt; <b>Crosshair</b>) gives you <b>your own crosshair</b>: a dot in a few colors and sizes for everyone, and with VIP more shapes, any color, size and gap, and three saved ones. It shows with a gun or bow in hand and hides while you aim down sights. Rust's own crosshair stays under it.</li>
   <li><code>/menuhud</code> hides or shows a small row of menu buttons in the top left. It's off for new players.</li>
   <li>The <a href="#quests">quest tracker</a> sits under it. <code>/tracker</code> hides or shows it.</li>
 </ul>
@@ -717,6 +711,7 @@ article>section[hidden]{display:none}</style></head>
 <p>Linking gives you the Linked role, syncs your Wastelander and VIP roles, and gives you a <code>[Linked]</code> tag in game (Server Boosters also get <code>[Booster]</code>). You can hide either one with <code>/tags</code>. <code>/discord unlink</code> undoes it. Global chat is shared both ways with the Discord's in-game chat channel.</p>
 <h3 id="tickets">Tickets: asking staff for help (and sharing ideas)</h3>
 <ul>
+  <li><b>Quick answers first:</b> <code>/ask &lt;question&gt;</code> (or <code>/menu</code> &gt; Info &gt; <b>Ask a question</b>) searches the server's answers in game, in English. If none fits, one click sends your question to staff as a ticket.</li>
   <li><b>Not just for problems:</b> tickets also take your <b>suggestions and feedback</b>. Use the <code>feedback</code> type (or <code>idea</code>), for example <code>/ticket feedback more decor for the kitchen</code>, or the 💡 <b>Feedback &amp; ideas</b> button in Discord.</li>
   <li><b>In game:</b> <code>/ticket &lt;what happened&gt;</code>. Start with a type if you like: <code>bug</code>, <code>report</code> (a player), <code>vip</code> (VIP or the store), <code>feedback</code> (an idea or feedback) or <code>other</code>, for example <code>/ticket bug my furnace vanished after the restart</code>.</li>
   <li><b>In the menu:</b> <code>/menu</code> &gt; Info &gt; <b>Tickets</b>: pick a type, type what happened and press Enter. The same tab shows your open ticket, lets you add to it and close it.</li>
@@ -1093,6 +1088,9 @@ article>section[hidden]{display:none}</style></head>
 <tr><td><code>/share [name] [drive]</code>, <code>/share list|off</code></td><td>Let others ride in the <a href="#garage">vehicle</a> you're in, or let one player drive it</td></tr>
 <tr><td><code>/discord</code>, <code>/discord unlink</code></td><td>Link your Discord</td></tr>
 <tr><td><code>/settings</code></td><td>My Stuff &gt; Settings: every screen and comfort switch on one page</td></tr>
+<tr><td><code>/crosshair</code>, <code>/crosshair on|off</code></td><td>Your own crosshair: a dot for everyone, the full editor for VIP</td></tr>
+<tr><td><code>/ask &lt;question&gt;</code></td><td>Search the server's answers, or send your question to staff</td></tr>
+<tr><td><code>/layout</code>, <code>/layout reset</code>, <code>/rankhud</code></td><td>Move, fade, resize or hide the boxes on your screen; put them all back; hide or show the rank box</td></tr>
 <tr><td><code>/ticket [type] &lt;text&gt;</code>, <code>/ticket close</code>, <code>/help</code> (<code>/tickets</code>)</td><td>Ask staff for help or request a skin (<a href="#tickets">Tickets</a>); <code>/help</code> opens Info &gt; Help in <code>/menu</code></td></tr>
 </tbody></table></div>
 </section>
