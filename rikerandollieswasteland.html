@@ -229,11 +229,11 @@ article>section[hidden]{display:none}</style></head>
 <div class="tbl"><table><thead><tr><th>Heading</th><th>Pages</th><th>Command</th></tr></thead><tbody>
 <tr><td><b>Info</b></td><td>Welcome, features, rules, commands, perks and help</td><td><code>/info</code></td></tr>
 <tr><td><b>Shop</b></td><td>Shop, Sell, Auction House, Kits</td><td><code>/shop</code>, <code>/sell</code>, <code>/ah</code>, <code>/kit</code></td></tr>
-<tr><td><b>Progress</b></td><td>Quests, Monthly, Road, Markers, Skills, Perks, Stats, Hall of Fame</td><td><code>/progress</code> (opens Road)</td></tr>
+<tr><td><b>Progress</b></td><td>Quests, Monthly, Road, Markers, Skills, Perks, Stats, Ranks, Hall of Fame</td><td><code>/progress</code> (opens Road)</td></tr>
 <tr><td><b>Social</b></td><td>Clan, Trade, Chat Tags</td><td><code>/social</code></td></tr>
 <tr><td><b>My Stuff</b></td><td>Backpack &amp; BPs (blueprints), Travel, Garage, Quarries, Locker, Skins, Buffs, Settings</td><td><code>/mystuff</code></td></tr>
 </tbody></table></div>
-<p>Many other commands open a page directly, such as <code>/vip</code>, <code>/stats</code>, <code>/grit</code>, <code>/kit</code>, <code>/homes</code>, <code>/clan</code> and <code>/quests</code>.</p>
+<p>Many other commands open a page directly, such as <code>/vip</code>, <code>/stats</code>, <code>/ranks</code>, <code>/grit</code>, <code>/kit</code>, <code>/homes</code>, <code>/clan</code> and <code>/quests</code>.</p>
 
 <h3 id="info">Info tab</h3>
 <p>Pages: <b>Welcome</b>, <b>Features</b>, <b>Rules &amp; Wipes</b>, <b>Commands</b> (tabs by topic: Basics, Building, Travel, Events, Social, Screen), <b>Perks &amp; VIP</b> (your VIP status, the perks table for every tier, and Journey Perks), <b>Links</b> (copyable Discord, store, vote and website links) and <b>Help</b> (tickets). It opens by itself on your first join, and again when the rules change.</p>
@@ -288,8 +288,26 @@ article>section[hidden]{display:none}</style></head>
 <p><code>/vip</code> opens it. It shows your tier and end dates, a preview of your chat name, your <b>Wastelander progress bar</b> (30 hours of active play), the name and chat text colour picker (Hound and Pack Leader), VIP prices with the store link, and the full perks table. An ended VIP tier stays listed in grey for 14 days. See <a href="#perks">Perks by tier</a>.</p>
 
 <h3 id="stats">Stats and leaderboards</h3>
-<p><code>/stats</code> opens the Stats tab: your stats this wipe and lifetime on the left, a top-10 leaderboard on the right with a button per stat and a This wipe / Lifetime switch. Your row is highlighted and your rank shown. Other players' stats only show on leaderboards.</p>
-<p>Stats: zombies, NPCs, bosses, animals, PvP kills, raids cleared, deaths, resources gathered, items crafted, PawCoins earned, trades completed and active play time. In chat: <code>/top &lt;stat&gt; [life]</code>, with <code>zombies</code>, <code>npcs</code>, <code>bosses</code>, <code>animals</code>, <code>pvp</code>, <code>raids</code>, <code>deaths</code>, <code>gathered</code>, <code>crafted</code>, <code>coins</code>, <code>trades</code> or <code>playtime</code>. Each finished trade with another player adds 1 to Trades for both of you. It only counts for stats.</p>
+<p><code>/stats</code> opens <b>Progress &gt; Stats</b>: your own numbers by category, for this wipe and your lifetime.</p>
+<p><code>/ranks</code> (or <code>/top</code>) opens <b>Progress &gt; Ranks</b>, the leaderboards. Pick a category on the left and a stat on top, and switch between <b>This wipe</b> and <b>Lifetime</b>. The top 3 stand on a podium, everyone else is listed below, and your own rank is at the bottom.</p>
+<div class="tbl"><table><thead><tr><th>Category</th><th>Stats</th></tr></thead><tbody>
+<tr><td><b>Combat</b></td><td>Zombies, NPCs and bosses killed, headshot kills, longest NPC kill, PvP kills</td></tr>
+<tr><td><b>Raiding &amp; events</b></td><td>Raids cleared, attack helis, Bradleys, dungeons, zombie raids, Launch Site, satellites, Hot Zones</td></tr>
+<tr><td><b>Hunting &amp; fishing</b></td><td>Animals killed, fish caught</td></tr>
+<tr><td><b>Gathering</b></td><td>Everything gathered, and wood, stone, metal and sulfur on their own</td></tr>
+<tr><td><b>Building &amp; crafting</b></td><td>Blocks placed, blocks upgraded, items crafted</td></tr>
+<tr><td><b>Economy</b></td><td>PawCoins earned, trades, quests finished, votes</td></tr>
+<tr><td><b>Survival</b></td><td>Active play time, deaths</td></tr>
+<tr><td><b>The Road</b></td><td>Grit this Year, Mile, Journeys</td></tr>
+</tbody></table></div>
+<ul>
+  <li><b>New stats start at 0:</b> headshots, longest kill, dungeons, events, fish, single resources, blocks, quests and votes have only been counted since January 1, 2027.</li>
+  <li><b>Past wipes:</b> when a wipe ends, the top 3 of every stat are saved and stay on this page, starting with the wipe that ends on January 7, 2027.</li>
+  <li><b>Other players:</b> type a name in <b>Find a player</b>, or click <b>View</b> on a board, to see their stats (without deaths).</li>
+  <li><b>Hide your page:</b> <code>/statspage</code>, or My Stuff &gt; Settings &gt; Stats page. You still show on the leaderboards.</li>
+  <li><b>One board in chat:</b> <code>/top &lt;stat&gt; [life]</code>, for example <code>/top zombies</code> or <code>/top fish life</code>.</li>
+  <li><b>Trades:</b> each finished trade with another player adds 1 for both of you. It only counts for stats.</li>
+</ul>
 
 <h3 id="skills">Skills: Grit, Miles and Journeys</h3>
 <p>It all lives under <b>Progress</b> in <code>/menu</code>: <b>Road</b> (<code>/grit</code>), <b>Markers</b> (<code>/road</code>), <b>Skills</b> (<code>/skills</code>), <b>Perks</b> (<code>/perks</code>) and <b>Hall of Fame</b> (<code>/hof</code>). We use our own words: <b>Grit</b> (experience), <b>Miles</b> (levels), <b>Journeys</b> (going round again), <b>Scrap Points</b> (skill points), <b>Skills</b> (skill trees, called Trades until December 2026) and <b>Perks</b> (bonuses you pick yourself).</p>
@@ -1037,7 +1055,8 @@ article>section[hidden]{display:none}</style></head>
 <tr><td><code>/titles</code>, <code>/title buy|&lt;id&gt;|off</code></td><td>Chat titles bought with Treats</td></tr>
 <tr><td><code>/tags</code>, <code>/tags list|reset</code>, <code>/tags &lt;tag&gt; on|off</code></td><td>Show or hide your chat tags</td></tr>
 <tr><td><code>/vip</code>, <code>/namecolor</code>, <code>/textcolor</code> <span class="tier t-h">H</span> <span class="tier t-pl">PL</span></td><td>VIP tab; your name colour; your chat text colour</td></tr>
-<tr><td><code>/stats</code>, <code>/top &lt;stat&gt; [life]</code></td><td>Your stats; a leaderboard in chat</td></tr>
+<tr><td><code>/stats</code>, <code>/ranks</code>, <code>/top &lt;stat&gt; [life]</code></td><td>Your stats; the leaderboards; one leaderboard in chat</td></tr>
+<tr><td><code>/statspage</code></td><td>Hide or show your stats page for other players</td></tr>
 <tr><td><code>/grit</code>, <code>/grit me|top|forecast|journey</code></td><td>Progress > Road tab; chat summary, Journey leaderboard, forecast, start a Journey</td></tr>
 <tr><td><code>/skills</code>, <code>/perks</code>, <code>/road</code>, <code>/hof</code></td><td>Skills, Perks, Road Markers, Hall of Fame</td></tr>
 <tr><td><code>/kit</code>, <code>/kit &lt;name&gt;</code>, <code>/kit list</code></td><td>Kits</td></tr>
