@@ -229,7 +229,7 @@ article>section[hidden]{display:none}</style></head>
 <div class="tbl"><table><thead><tr><th>Heading</th><th>Pages</th><th>Command</th></tr></thead><tbody>
 <tr><td><b>Info</b></td><td>Welcome, features, rules, commands, perks and help</td><td><code>/info</code></td></tr>
 <tr><td><b>Shop</b></td><td>Shop, Sell, Auction House, Kits</td><td><code>/shop</code>, <code>/sell</code>, <code>/ah</code>, <code>/kit</code></td></tr>
-<tr><td><b>Progress</b></td><td>Quests, Monthly, Road, Markers, Skills, Perks, Stats, Ranks, Hall of Fame</td><td><code>/progress</code> (opens Road)</td></tr>
+<tr><td><b>Progress</b></td><td>Quests, Monthly, Bases, Road, Markers, Skills, Perks, Stats, Ranks, Hall of Fame</td><td><code>/progress</code> (opens Road)</td></tr>
 <tr><td><b>Social</b></td><td>Clan, Trade, Chat Tags</td><td><code>/social</code></td></tr>
 <tr><td><b>My Stuff</b></td><td>Backpack &amp; BPs (blueprints), Travel, Garage, Quarries, Locker, Skins, Buffs, Settings</td><td><code>/mystuff</code></td></tr>
 </tbody></table></div>
@@ -868,7 +868,8 @@ article>section[hidden]{display:none}</style></head>
   <li><b>To finish a raid,</b> destroy every loot box, empty the TC and kill every guard and zombie. The payout is split evenly among the raiders nearby.</li>
   <li><b>Bonus crate:</b> a finished raid leaves a locked crate with Cargo loot just outside the base, already open and only for the raiders. Chat says where.</li>
   <li><b>Timers:</b> an unclaimed base around the map leaves after 30 minutes. Once you start there's no limit while a raider stays within 100 m, but it's abandoned after 10 minutes with nobody near. After you finish, the base goes in 2 minutes and the crate in 30.</li>
-  <li><code>/raids</code> lists the raid bases on the map.</li>
+  <li><b>Easter eggs:</b> a base can hold painted eggs (Easy, Medium), bronze and silver eggs (Hard) or a silver or gold egg (Nightmare).</li>
+  <li><code>/bases</code> (or <b>/menu &gt; Progress &gt; Bases</b>) shows every raid base and abandoned base on the map, who claimed it and when it goes. <code>/raids</code> lists the raid bases in chat.</li>
 </ul>
 <h3 id="raid-islands">Raid islands</h3>
 <ul>
@@ -902,7 +903,7 @@ article>section[hidden]{display:none}</style></head>
 <ul>
   <li>If nobody who keeps a base alive (the TC owner, their clan, and anyone authorized on the TC) logs in for <b>5 days</b>, the base becomes a <b>PvE raidable base</b>. Warnings go out on day 3 and day 4 (in Discord, and by DM if you linked your account).</li>
   <li><b>Wastelander and paid VIP are exempt:</b> bases they keep alive get no warnings and never become raid bases from inactivity.</li>
-  <li>It gets a purple map marker. <code>/abandoned</code> lists them with their claim status.</li>
+  <li>It gets a pink map marker. <code>/bases</code> shows them all with their claim status; <code>/abandoned</code> lists them in chat.</li>
   <li><b>The first raider claims it</b> (damage, loot or authorize on its TC) for themselves, their clan and anyone they <code>/inviteraid</code>. The claim drops after 10 minutes with no claimer within 100 m.</li>
   <li><b>The old locks stay locked</b>, so raiders break in like a real raid. Everything inside is loot (backpacks are safe anyway).</li>
   <li>If an owner logs back in, the base is protected again.</li>
@@ -1095,7 +1096,8 @@ article>section[hidden]{display:none}</style></head>
 <tr><td><code>/zraid</code>, <code>/zinvite &lt;player&gt;</code></td><td>Your <a href="#zombie-raids">zombie raid</a>; add a helper</td></tr>
 <tr><td><code>/challenge</code> (<code>/gritrush</code>), <code>/challenge off|on</code></td><td>The current <a href="#grit-rush">Grit Rush</a>; hide or show its bar</td></tr>
 <tr><td><code>/gear</code></td><td>The <a href="#gear">Gatherer's Gear</a> you're wearing and its bonus</td></tr>
-<tr><td><code>/tcs</code>, <code>/abandoned</code></td><td>Your team's TCs; abandoned bases</td></tr>
+<tr><td><code>/tcs</code></td><td>Your team's TCs</td></tr>
+<tr><td><code>/bases</code>, <code>/abandoned</code></td><td>Raid bases and abandoned bases, and who claimed them; the abandoned ones in chat</td></tr>
 <tr><td><code>/island ...</code></td><td>Private islands</td></tr>
 <tr><td><code>/remove</code>, <code>/bgrade 0-4</code></td><td>Remove mode; auto-upgrade</td></tr>
 <tr><td><code>/bup</code> <code>/bdown</code> <code>/brepair</code> <code>/tcrange</code></td><td>Whole-base upgrade, downgrade, repair; show TC range</td></tr>
